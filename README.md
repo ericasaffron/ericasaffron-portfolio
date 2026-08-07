@@ -47,7 +47,7 @@ All images currently referenced by the site live in `images/`, including thumbna
 
 ## Blog
 
-`blog.html` fetches Erica's Medium feed (`medium.com/feed/@ericasaffron`) client-side via the `rss2json` proxy and renders the latest 9 articles as cards (thumbnail, tags, title, date, excerpt), reusing the same card styles as the case studies grid. Shows a loading skeleton while fetching and falls back to a "read on Medium" link if the feed can't be reached. New Medium posts appear automatically — no rebuild needed.
+`blog.html` fetches the Medium feed (`medium.com/feed/@ericasaffron`) client-side via the `rss2json` proxy and renders the latest 9 articles as cards (thumbnail, tags, title, date, excerpt), reusing the same card styles as the case studies grid. Shows a loading skeleton while fetching and falls back to a "read on Medium" link if the feed can't be reached. New Medium posts appear automatically — no rebuild needed.
 
 ## Contact form
 
