@@ -8,6 +8,7 @@ Personal portfolio website. Pure HTML + CSS + vanilla JS. No frameworks, no buil
 ericasaffron/
 ├── index.html                     # Home
 ├── portfolio.html                 # Case studies listing (filterable grid)
+├── blog.html                      # Blog, pulls articles live from Medium
 ├── about.html                     # About
 ├── contact.html                   # Contact, Web3Forms + hCaptcha
 ├── kindness-box.html              # Case study: The Kindness Box
@@ -43,6 +44,10 @@ Cards can be filtered by category (All, UX Research, Interaction Design, UI/UX, 
 ## Images
 
 All images currently referenced by the site live in `images/`, including thumbnails for the project cards, the about page portrait, and the figures used inside each case study (domain model, sitemap, user journeys, wireframes, personas, and the Kindness Box prototype shots). Cards degrade gracefully, the coloured background shows if an image fails to load.
+
+## Blog
+
+`blog.html` fetches Erica's Medium feed (`medium.com/feed/@ericasaffron`) client-side via the `rss2json` proxy and renders the latest 9 articles as cards (thumbnail, tags, title, date, excerpt), reusing the same card styles as the case studies grid. Shows a loading skeleton while fetching and falls back to a "read on Medium" link if the feed can't be reached. New Medium posts appear automatically — no rebuild needed.
 
 ## Contact form
 
