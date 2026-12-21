@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Japanese Localisation: This Website | Erica Saffron</title>
+<meta name="description" content="Localising my portfolio website into Japanese: preparing the code, defining a style guide and glossary, post-editing machine translation in OmegaT, and adapting the design for Japanese readers.">
+<link rel="alternate" hreflang="en" href="https://ericasaffron.com/website-localisation.html">
+<link rel="alternate" hreflang="ja" href="https://ericasaffron.com/ja/website-localisation.html">
+<link rel="alternate" hreflang="x-default" href="https://ericasaffron.com/website-localisation.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --black: #0a0a0a;
+    --gray-600: #555;
+    --gray-400: #767676;
+    --gray-200: #e8e8e8;
+    --gray-100: #f5f5f5;
+    --white: #fff;
+    --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --max: 1100px;
+    --content: 700px;
+  }
+
+  html { font-size: 16px; }
+  body { font-family: var(--font); background: var(--white); color: var(--black); -webkit-font-smoothing: antialiased; }
+
+  .page { max-width: var(--max); margin: 0 auto; padding: 0 40px; }
+  .content { max-width: var(--content); }
+
+  .hero { padding: 60px 0 48px; border-bottom: 1px solid var(--gray-200); }
+  .back-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--gray-600); text-decoration: none; margin-bottom: 28px; transition: color 0.15s; }
+  .back-link:hover { color: var(--black); }
+  .back-link::before { content: '←'; }
+  .hero-layout { display: grid; grid-template-columns: 1fr 220px; gap: 48px; align-items: start; }
+  .hero h1 { font-size: clamp(32px, 5vw, 48px); font-weight: 700; letter-spacing: -1px; line-height: 1.1; margin-bottom: 16px; }
+  .hero-desc { font-size: 16px; color: var(--gray-600); line-height: 1.7; }
+  .meta-table { width: 100%; border-top: 1px solid var(--gray-200); padding-top: 20px; }
+  .meta-row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--gray-200); font-size: 13px; }
+  .meta-label { color: var(--gray-400); }
+  .meta-value { color: var(--black); font-weight: 500; text-align: right; }
+
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+  .tag { font-size: 12px; border: 1px solid var(--gray-200); color: var(--gray-600); padding: 4px 12px; border-radius: 100px; }
+
+  .sections { padding: 60px 0; }
+  .section { margin-bottom: 56px; }
+  .section h2 { font-size: 22px; font-weight: 600; letter-spacing: -0.3px; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--gray-200); }
+  .section h3 { font-size: 16px; font-weight: 600; margin: 24px 0 8px; }
+  .section p { font-size: 15px; line-height: 1.75; color: var(--gray-600); margin-bottom: 14px; }
+  .section p:last-child { margin-bottom: 0; }
+
+  .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 1px; background: var(--gray-200); border: 1px solid var(--gray-200); border-radius: 8px; overflow: hidden; margin: 20px 0 28px; }
+  .stat { background: var(--white); padding: 20px 16px; }
+  .stat-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gray-400); margin-bottom: 6px; }
+  .stat-value { font-size: 28px; font-weight: 700; letter-spacing: -1px; color: var(--black); line-height: 1; }
+  .stat-desc { font-size: 12px; color: var(--gray-600); margin-top: 4px; line-height: 1.4; }
+
+  .deliverable-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 16px 0 8px; }
+  .deliverable { border: 1px solid var(--gray-200); border-radius: 8px; padding: 16px; }
+  .deliverable-title { font-size: 13px; font-weight: 600; color: var(--black); margin-bottom: 4px; }
+  .deliverable-desc { font-size: 12px; color: var(--gray-600); line-height: 1.5; }
+
+  .insight { border-left: 3px solid var(--black); padding: 12px 0 12px 20px; margin: 20px 0; }
+  .insight-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-400); margin-bottom: 6px; }
+  .insight p { font-size: 14px; color: var(--gray-600); line-height: 1.65; margin: 0; }
+
+  /* English → Japanese pairs */
+  .term-table { width: 100%; border-collapse: collapse; margin: 16px 0 8px; font-size: 14px; }
+  .term-table th { text-align: left; font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gray-400); padding: 0 12px 10px 0; border-bottom: 1px solid var(--gray-200); }
+  .term-table td { padding: 12px 12px 12px 0; border-bottom: 1px solid var(--gray-200); vertical-align: top; color: var(--gray-600); line-height: 1.6; }
+  .term-table td:first-child { width: 45%; }
+  .term-table.three td:first-child { width: 24%; }
+  .term-table.three td:nth-child(2) { width: 30%; }
+  .term-table td.why { font-size: 13px; }
+  .term-table td[lang="ja"] { color: var(--black); font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', 'Yu Gothic', Meiryo, sans-serif; }
+
+  .code { background: #1e1e1e; color: #d4d4d4; border-radius: 8px; padding: 16px 18px; margin: 16px 0 8px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.7; overflow-x: auto; white-space: pre; }
+  .code .c { color: #6a9955; }
+  .code .s { color: #ce9178; }
+
+  .reflections { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+  .reflection { background: var(--gray-100); border-radius: 8px; padding: 20px 24px; }
+  .reflection-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-400); margin-bottom: 8px; }
+  .reflection p { font-size: 14px; color: var(--gray-600); line-height: 1.7; margin: 0; }
+
+  /* DRAFT ONLY: remove once Erica has filled these in */
+  .todo { background: #fff4c2; border: 1px dashed #c9a400; border-radius: 6px; padding: 10px 14px; font-size: 13px; color: #5c4a00; margin: 12px 0; }
+
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .skill-tag { font-size: 13px; background: var(--gray-100); color: var(--gray-600); padding: 6px 14px; border-radius: 100px; }
+
+  footer { border-top: 1px solid var(--gray-200); padding: 60px 40px 40px; }
+  .footer-inner { max-width: var(--max); margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 32px; }
+  .footer-cta { text-align: center; }
+  .footer-cta h2 { font-size: clamp(28px, 4vw, 40px); font-weight: 700; letter-spacing: -0.5px; margin-bottom: 20px; }
+  .footer-cta a { display: inline-block; background: var(--black); color: var(--white); text-decoration: none; font-size: 14px; font-weight: 500; padding: 14px 28px; border-radius: 100px; transition: opacity 0.15s; }
+  .footer-cta a:hover { opacity: 0.8; }
+  .footer-nav { display: flex; gap: 32px; list-style: none; }
+  .footer-nav a { font-size: 13px; color: var(--gray-600); text-decoration: none; }
+  .footer-nav a:hover { color: var(--black); }
+  .footer-copy { font-size: 12px; color: var(--gray-400); }
+
+  @media (max-width: 680px) {
+    nav { padding: 0 20px; }
+    .page { padding: 0 20px; }
+    .hero-layout { grid-template-columns: 1fr; }
+    .term-table td:first-child { width: auto; }
+    footer { padding: 40px 20px; }
+    .footer-nav { flex-wrap: wrap; gap: 20px; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+  <div><a href="#main" class="skip-link">Skip to main content</a></div>
+
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Erica Saffron home">
+        <img src="../images/logo-black.jpg" alt="Erica Saffron" style="width:40px;height:40px;border-radius:999px;object-fit:cover;display:block;">
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Case studies</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav__lang" data-translate-ignore><a class="lang-switch" href="../website-localisation.html" hreflang="en" lang="en">English</a></li>
+      </ul>
+      <button class="nav__toggle" id="navToggle" type="button" aria-label="Open navigation menu" data-label-close="Close navigation menu" aria-controls="navLinks" aria-expanded="false" aria-haspopup="true">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+    </div>
+  </nav>
+
+<main id="main" class="page">
+
+  <div class="hero">
+    <a href="portfolio.html" class="back-link">All case studies</a>
+    <div class="hero-layout">
+      <div>
+        <div class="tags">
+          <span class="tag">Localisation</span> <span class="tag">Japanese Translation</span> <span class="tag">MTPE</span> <span class="tag">Internationalisation</span>
+        </div>
+        <h1>Japanese Localisation: This Website</h1>
+        <p class="hero-desc">Making my portfolio work for Japanese recruiters and design teams: preparing the site for translation, setting a style guide and glossary, post-editing machine translation, and adapting the design where Japanese conventions differ.</p>
+        <div class="about-hero__image-wrap" style="margin-top:28px;width:100%;">
+          <img src="../images/website-localisation-hero.png" alt="The homepage hero in English and Japanese side by side. The English version leads with the name Erica Saffron; the Japanese version shows 和久井えりか smaller and leads with the catchphrase 直感的な体験をつくる。" style="width:100%;height:auto;border-radius:24px;display:block;">
+        </div>
+      </div>
+      <div class="meta-table">
+        <div class="meta-row"><span class="meta-label">Role</span><span class="meta-value">Translator, Localiser &amp; Designer</span></div>
+        <div class="meta-row"><span class="meta-label">Timeline</span><span class="meta-value">Dec 2026</span></div>
+        <div class="meta-row"><span class="meta-label">Tools</span><span class="meta-value">OmegaT, Google Cloud Translation API, Translate Toolkit, Claude</span></div>
+        <div class="meta-row"><span class="meta-label">Languages</span><span class="meta-value">English → Japanese</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sections content">
+
+    <div class="section">
+      <h2>Overview</h2>
+      <p>My portfolio was written in English. As I'm also eligible to work in Japan, I wanted a Japanese version so that Japanese-speaking teams could read about my work in their own language. Rather than translating pages by hand and keeping two copies in sync, I treated the site like a product being localised: the English pages stay the single source, the text is extracted for translation, and the Japanese pages are generated from the source and the translations.</p>
+      <p>The goal was a Japanese site that reads as if it had been written in Japanese, not as a translation, for recruiters, hiring managers and design teams.</p>
+      <div class="stat-grid">
+        <div class="stat"><div class="stat-label">Pages</div><div class="stat-value">8</div><div class="stat-desc">Localised from one English source</div></div>
+        <div class="stat"><div class="stat-label">Source words</div><div class="stat-value">5.7k</div><div class="stat-desc">Across the site</div></div>
+        <div class="stat"><div class="stat-label">Glossary</div><div class="stat-value">38</div><div class="stat-desc">Terms fixed before translating</div></div>
+        <div class="stat"><div class="stat-label">Style rules</div><div class="stat-value">13</div><div class="stat-desc">Decided up front</div></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Workflow</h2>
+      <p>The workflow follows standard localisation practice, so it would scale to more languages or a larger site.</p>
+      <div class="deliverable-grid">
+        <div class="deliverable"><div class="deliverable-title">1. Extract</div><div class="deliverable-desc">Every translatable string is pulled from the English HTML into translation files</div></div>
+        <div class="deliverable"><div class="deliverable-title">2. Translate</div><div class="deliverable-desc">Google's machine translation inside OmegaT, a CAT tool, with the glossary loaded</div></div>
+        <div class="deliverable"><div class="deliverable-title">3. Post-edit</div><div class="deliverable-desc">Every segment reviewed and rewritten against the style guide</div></div>
+        <div class="deliverable"><div class="deliverable-title">4. Build</div><div class="deliverable-desc">Japanese pages generated, then checked in the browser</div></div>
+      </div>
+      <h3>Machine translation through the Google API</h3>
+      <p>I connected OmegaT to Google's Cloud Translation API with my own API key, restricted so it could only be used for translation. For each segment I open, OmegaT fetches Google's suggestion and shows it next to the glossary terms for that sentence; I insert it with a shortcut and post-edit from there. The whole site fits well within the API's free monthly allowance.</p>
+      <p>When an English page changes, extracting again keeps every existing translation and flags only the new or changed text, so the two languages never drift apart.</p>
+      <p>I built the extract-and-build scripts with Claude, an AI coding assistant, using the open-source Translate Toolkit. I defined the workflow, the style guide and every translation decision, and I post-edited every segment myself.</p>
+    </div>
+
+    <div class="section">
+      <h2>Preparing the site</h2>
+      <p>Before any translation, the site itself had to be ready for another language. This step, internationalisation, uncovered text that a translator would never have seen.</p>
+      <div class="deliverable-grid">
+        <div class="deliverable"><div class="deliverable-title">Hidden text</div><div class="deliverable-desc">Form messages and menu labels moved out of JavaScript so they could be translated</div></div>
+        <div class="deliverable"><div class="deliverable-title">Accessibility</div><div class="deliverable-desc">Screen-reader labels and placeholders included in the translation</div></div>
+        <div class="deliverable"><div class="deliverable-title">Dates</div><div class="deliverable-desc">Blog dates follow the page language: 2026年12月21日</div></div>
+        <div class="deliverable"><div class="deliverable-title">Typography</div><div class="deliverable-desc">Japanese fonts, line-breaking rules and line height</div></div>
+      </div>
+      <div class="insight">
+        <div class="insight-label">Finding what's missed</div>
+        <p>A pseudo-localised copy of the site replaced every translatable string with marked placeholder text. Anything still in plain English was hard-coded and would have stayed English on the Japanese site.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Style guide and glossary</h2>
+      <p>I made the key decisions before translating, so the machine translation could be post-edited against fixed rules instead of decided segment by segment.</p>
+      <table class="term-table">
+        <thead><tr><th>Decision</th><th>Choice</th></tr></thead>
+        <tbody>
+          <tr><td>Register</td><td>Polite です/ます throughout</td></tr>
+          <tr><td>First person</td><td>Left out where possible, as is natural in Japanese</td></tr>
+          <tr><td>Job title</td><td lang="ja">UXデザイナー/リサーチャー</td></tr>
+          <tr><td>Game and project titles</td><td>Kept in English, so recruiters can search for them</td></tr>
+          <tr><td>Katakana compounds</td><td>No separator: <span lang="ja">ユーザーリサーチ</span></td></tr>
+        </tbody>
+      </table>
+      <p>The glossary fixed 38 terms, from discipline names such as <span lang="ja">情報アーキテクチャ</span> and <span lang="ja">参加型デザイン</span> to small distinctions: <span lang="ja">カードソーティング</span> for the method and <span lang="ja">カードソート</span> for a single session.</p>
+    </div>
+
+    <div class="section">
+      <h2>Post-editing</h2>
+      <p>Machine translation got the meaning across, but often in a form no Japanese website would use. Post-editing was less about fixing errors and more about choosing what a Japanese reader expects to see. The middle column shows Google's raw output from the v2 API; the right column is the post-edited version on the site.</p>
+      <table class="term-table three">
+        <thead><tr><th>English</th><th>Google Translate (v2 API)</th><th>After post-editing</th></tr></thead>
+        <tbody>
+          <tr><td>Why choose me</td><td lang="ja">私を選ぶ理由</td><td lang="ja">私の強み</td></tr>
+          <tr><td>Have an idea? Let's connect.</td><td lang="ja">何かアイデアはありますか？繋がりましょう。</td><td lang="ja">アイデアをお持ちですか？お気軽にご連絡ください。</td></tr>
+          <tr><td>Schedule a call</td><td lang="ja">電話予約をする</td><td lang="ja">オンライン面談を予約する</td></tr>
+          <tr><td>Find me online</td><td lang="ja">オンラインで私を見つけてください</td><td lang="ja">SNS・各種リンク</td></tr>
+          <tr><td>Subject</td><td lang="ja">主題</td><td lang="ja">件名</td></tr>
+          <tr><td>Independent</td><td lang="ja">独立した</td><td lang="ja">個人事業</td></tr>
+        </tbody>
+      </table>
+      <div class="insight">
+        <div class="insight-label">Why they changed</div>
+        <p>"Why choose me" became a statement of strengths, because asking the reader to choose you sounds pushy in Japanese. 繋がりましょう sounds like social networking, so the contact page uses the standard お気軽にご連絡ください. 電話 means a phone call, but the booking is a video call. And 主題 is the theme of a novel; on a form, the subject line is 件名.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Beyond translation</h2>
+      <p>Some changes were about the design, not the words.</p>
+      <h3>Leading with the message, not the name</h3>
+      <p>The English homepage opens with my name in very large type. Japanese portfolio sites usually lead with a catchphrase and show the name smaller, like a signature, so on the Japanese site the name is a third of the size and <span lang="ja">直感的な体験をつくる。</span> is the headline.</p>
+      <h3>Rewriting, not translating</h3>
+      <p>The hero subtitle translated accurately but read like a CV. I rewrote it around what makes my background different, the playfulness of games and a user-centred view, rather than listing qualifications that already appear further down the page.</p>
+      <table class="term-table">
+        <thead><tr><th>Post-edited translation</th><th>Rewritten</th></tr></thead>
+        <tbody>
+          <tr><td lang="ja">ゲーム業界での豊富な経験と、ヒューマンコンピューターインタラクションデザインの修士号を活かし、あらゆるプロジェクトで創造性と技術力を発揮します。</td><td lang="ja">ゲーム業界で育んだ遊び心と、ヒューマンコンピューターインタラクションデザインで培ったユーザー視点。その両方を活かして、ひとつひとつのプロジェクトに丁寧に向き合い、使う人の心に残る体験をつくります。</td></tr>
+        </tbody>
+      </table>
+      <h3>Layout and forms</h3>
+      <p>Full-width Japanese characters take more space than Latin letters, so a heading that fitted in English left a single character on its own line; Japanese headings now use a slightly smaller size. The contact form follows Japanese conventions, with <span lang="ja">お名前</span> and an example subject (<span lang="ja">例：プロジェクトのご相談</span>), and its captcha always appears in Japanese, whatever language the visitor's browser uses.</p>
+    </div>
+
+    <div class="section">
+      <h2>Quality checks</h2>
+      <p>After each round of post-editing, the translations were checked automatically before building: for broken HTML tags, missing <code>{n}</code> placeholders, the wrong name, missing long vowels such as コンピューター, and stray characters. Then every page was reviewed in the browser, which caught problems no check could, such as a paragraph that had been pasted twice and commas inside the skill tags on the homepage.</p>
+    </div>
+
+    <div class="section">
+      <h2>What I learned</h2>
+      <div class="reflections">
+        <div class="reflection">
+          <div class="reflection-label">On machine translation's real weakness</div>
+          <p>Machine translation rarely got the meaning wrong. What it got wrong was what a Japanese website would actually say: 主題 instead of 件名 for a form's subject line, or 繋がりましょう, which sounds like social networking, for "Let's connect". Post-editing was mostly about recognising text that was correct but unnatural, and replacing it with what a Japanese reader expects.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Skills demonstrated</h2>
+      <div class="skill-tags">
+        <span class="skill-tag">English → Japanese translation</span> <span class="skill-tag">Machine translation post-editing</span> <span class="skill-tag">OmegaT</span> <span class="skill-tag">Style guide &amp; glossary</span> <span class="skill-tag">Internationalisation</span> <span class="skill-tag">Website localisation</span> <span class="skill-tag">Transcreation</span> <span class="skill-tag">Localisation QA</span>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-cta">
+      <h2>Let's create your next big idea.</h2>
+      <a href="https://calendly.com/ericasaffron/initial-consultation">Schedule a call →</a>
+    </div>
+    <ul class="footer-nav">
+      <li><a href="https://ericasaffron.com/index.html">Home</a></li>
+      <li><a href="https://ericasaffron.com/portfolio.html">Case studies</a></li>
+      <li><a href="https://ericasaffron.com/blog.html">Blog</a></li>
+      <li><a href="https://ericasaffron.com/about.html">About</a></li>
+      <li><a href="https://ericasaffron.com/contact.html">Contact</a></li>
+    </ul>
+    <p class="footer-copy">© 2026 Erica Saffron</p>
+  </div>
+</footer>
+
+<script src="../js/nav.js"></script>
+
+</body>
+</html>

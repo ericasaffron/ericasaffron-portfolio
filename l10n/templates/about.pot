@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 19:13+0100\n"
+"POT-Creation-Date: 2026-12-21 19:50+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -123,37 +123,35 @@ msgid "Experience"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div:79-13
-msgid "Nov 2017 to Aug 2026"
+msgid "Aug 2026 to Dec 2026"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:81-15
-msgid "Freelance Designer"
+msgid "Research Assistant (Contract)"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:82-15
-msgid "Independent"
+msgid "Player Research"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div:86-13
-msgid "Aug 2024 to June 2025"
+msgid "Nov 2017 to Aug 2026"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:88-15
-msgid "UX Designer"
+msgid "Freelance Designer"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:89-15
-msgctxt "about.html+main.section.div.div.div.div.div:51-12"
-msgid "Lively Studio"
+msgid "Independent"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div:93-13
-msgid "Jan 2024 to Jul 2025"
+msgid "Aug 2024 to June 2025"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:95-15
-msgctxt "about.html+main.section.div.div.div.div.div:57-12"
-msgid "UX/UI Designer"
+msgid "UX Designer"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:96-15
@@ -162,11 +160,12 @@ msgid "Lively Studio"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div:100-13
-msgid "Feb 2023 to Jan 2024"
+msgid "Jan 2024 to Jul 2025"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:102-15
-msgid "UX/UI Designer (Part-time)"
+msgctxt "about.html+main.section.div.div.div.div.div:64-12"
+msgid "UX/UI Designer"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:103-15
@@ -175,31 +174,44 @@ msgid "Lively Studio"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div:107-13
-msgid "May 2022 to Jan 2023"
+msgid "Feb 2023 to Jan 2024"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:109-15
-msgctxt "about.html+main.section.div.div.div.div.div:71-12"
-msgid "UX/UI Designer"
+msgid "UX/UI Designer (Part-time)"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:110-15
+msgctxt "about.html+main.section.div.div.div.div.div:72-12"
+msgid "Lively Studio"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:114-13
+msgid "May 2022 to Jan 2023"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:116-15
+msgctxt "about.html+main.section.div.div.div.div.div:78-12"
+msgid "UX/UI Designer"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:117-15
 msgid "Electric Square"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div:121-9
+#: about.html%2Bhtml.body.main.section.div.div:128-9
 msgid "Why choose me"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.p:122-9
+#: about.html%2Bhtml.body.main.section.div.p:129-9
 msgid "I'm passionate about making an impact through design."
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:125-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:132-13
 msgid "Working globally"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:129-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:136-13
 msgid ""
 "Fluent in English and Japanese, I've worked with clients and teams across "
 "the United States, Australia, and Singapore, enabling me to collaborate "
@@ -207,55 +219,55 @@ msgid ""
 "zones."
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:132-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:139-13
 msgid "Latest technology"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:136-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:143-13
 msgid ""
 "I am passionate about continuous learning and staying up to date with "
 "evolving design practices, emerging technologies, and AI-powered tools that "
 "can enhance the design process and improve outcomes."
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:139-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:146-13
 msgid "Human-centred design"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:143-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:150-13
 msgid ""
 "With a Master’s in Human-Computer Interaction Design and a background in "
 "Computer Science and Artificial Intelligence, I bridge the gap between user "
 "needs, design, and technology."
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:146-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:153-13
 msgid "Project quality"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:150-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:157-13
 msgid ""
 "I am committed to delivering high-quality work and building strong client "
 "relationships through clear communication, collaboration, and attention to "
 "detail."
 msgstr ""
 
-#: about.html%2Bhtml.body.main.div.div.h2:158-9
+#: about.html%2Bhtml.body.main.div.div.h2:165-9
 msgid "Interested in my<br>experience?"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.div.div.div:159-9
-msgctxt "about.html+main.div.div.div:121-6"
+#: about.html%2Bhtml.body.main.div.div.div:166-9
+msgctxt "about.html+main.div.div.div:128-6"
 msgid "Read CV →"
 msgstr ""
 
-#: about.html%2Bhtml.body.footer.div.nav:169-7
+#: about.html%2Bhtml.body.footer.div.nav:176-7
 msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
 "href=\"contact.html\">Contact</a>"
 msgstr ""
 
-#: about.html%2Bhtml.body.footer.div.p:176-7
+#: about.html%2Bhtml.body.footer.div.p:183-7
 msgid "© 2026 Erica Saffron"
 msgstr ""
