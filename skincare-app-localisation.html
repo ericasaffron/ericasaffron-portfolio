@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Japanese Localisation: Skincare Routine App | Erica Saffron</title>
+<meta name="description" content="Translating and localising the Skincare Routine app from English to Japanese: the app interface, website, App Store screenshots and launch copy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --black: #0a0a0a;
+    --gray-600: #555;
+    --gray-400: #767676;
+    --gray-200: #e8e8e8;
+    --gray-100: #f5f5f5;
+    --white: #fff;
+    --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --max: 1100px;
+    --content: 700px;
+  }
+
+  html { font-size: 16px; }
+  body { font-family: var(--font); background: var(--white); color: var(--black); -webkit-font-smoothing: antialiased; }
+
+  .page { max-width: var(--max); margin: 0 auto; padding: 0 40px; }
+  .content { max-width: var(--content); }
+
+  .hero { padding: 60px 0 48px; border-bottom: 1px solid var(--gray-200); }
+  .back-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--gray-600); text-decoration: none; margin-bottom: 28px; transition: color 0.15s; }
+  .back-link:hover { color: var(--black); }
+  .back-link::before { content: '←'; }
+  .hero-layout { display: grid; grid-template-columns: 1fr 220px; gap: 48px; align-items: start; }
+  .hero h1 { font-size: clamp(32px, 5vw, 48px); font-weight: 700; letter-spacing: -1px; line-height: 1.1; margin-bottom: 16px; }
+  .hero-desc { font-size: 16px; color: var(--gray-600); line-height: 1.7; }
+  .meta-table { width: 100%; border-top: 1px solid var(--gray-200); padding-top: 20px; }
+  .meta-row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--gray-200); font-size: 13px; }
+  .meta-label { color: var(--gray-400); }
+  .meta-value { color: var(--black); font-weight: 500; text-align: right; }
+
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+  .tag { font-size: 12px; border: 1px solid var(--gray-200); color: var(--gray-600); padding: 4px 12px; border-radius: 100px; }
+
+  .sections { padding: 60px 0; }
+  .section { margin-bottom: 56px; }
+  .section h2 { font-size: 22px; font-weight: 600; letter-spacing: -0.3px; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--gray-200); }
+  .section h3 { font-size: 16px; font-weight: 600; margin: 24px 0 8px; }
+  .section p { font-size: 15px; line-height: 1.75; color: var(--gray-600); margin-bottom: 14px; }
+  .section p:last-child { margin-bottom: 0; }
+
+  .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 1px; background: var(--gray-200); border: 1px solid var(--gray-200); border-radius: 8px; overflow: hidden; margin: 20px 0 28px; }
+  .stat { background: var(--white); padding: 20px 16px; }
+  .stat-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gray-400); margin-bottom: 6px; }
+  .stat-value { font-size: 28px; font-weight: 700; letter-spacing: -1px; color: var(--black); line-height: 1; }
+  .stat-desc { font-size: 12px; color: var(--gray-600); margin-top: 4px; line-height: 1.4; }
+
+  .deliverable-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 16px 0 8px; }
+  .deliverable { border: 1px solid var(--gray-200); border-radius: 8px; padding: 16px; }
+  .deliverable-title { font-size: 13px; font-weight: 600; color: var(--black); margin-bottom: 4px; }
+  .deliverable-desc { font-size: 12px; color: var(--gray-600); line-height: 1.5; }
+
+  .insight { border-left: 3px solid var(--black); padding: 12px 0 12px 20px; margin: 20px 0; }
+  .insight-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-400); margin-bottom: 6px; }
+  .insight p { font-size: 14px; color: var(--gray-600); line-height: 1.65; margin: 0; }
+
+  /* English → Japanese pairs */
+  .term-table { width: 100%; border-collapse: collapse; margin: 16px 0 8px; font-size: 14px; }
+  .term-table th { text-align: left; font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gray-400); padding: 0 12px 10px 0; border-bottom: 1px solid var(--gray-200); }
+  .term-table td { padding: 12px 12px 12px 0; border-bottom: 1px solid var(--gray-200); vertical-align: top; color: var(--gray-600); line-height: 1.6; }
+  .term-table td:first-child { width: 45%; }
+  .term-table td[lang="ja"] { color: var(--black); font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', 'Yu Gothic', Meiryo, sans-serif; }
+
+  .code { background: #1e1e1e; color: #d4d4d4; border-radius: 8px; padding: 16px 18px; margin: 16px 0 8px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.7; overflow-x: auto; white-space: pre; }
+  .code .c { color: #6a9955; }
+  .code .s { color: #ce9178; }
+
+  .reflections { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+  .reflection { background: var(--gray-100); border-radius: 8px; padding: 20px 24px; }
+  .reflection-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-400); margin-bottom: 8px; }
+  .reflection p { font-size: 14px; color: var(--gray-600); line-height: 1.7; margin: 0; }
+
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .skill-tag { font-size: 13px; background: var(--gray-100); color: var(--gray-600); padding: 6px 14px; border-radius: 100px; }
+
+  footer { border-top: 1px solid var(--gray-200); padding: 60px 40px 40px; }
+  .footer-inner { max-width: var(--max); margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 32px; }
+  .footer-cta { text-align: center; }
+  .footer-cta h2 { font-size: clamp(28px, 4vw, 40px); font-weight: 700; letter-spacing: -0.5px; margin-bottom: 20px; }
+  .footer-cta a { display: inline-block; background: var(--black); color: var(--white); text-decoration: none; font-size: 14px; font-weight: 500; padding: 14px 28px; border-radius: 100px; transition: opacity 0.15s; }
+  .footer-cta a:hover { opacity: 0.8; }
+  .footer-nav { display: flex; gap: 32px; list-style: none; }
+  .footer-nav a { font-size: 13px; color: var(--gray-600); text-decoration: none; }
+  .footer-nav a:hover { color: var(--black); }
+  .footer-copy { font-size: 12px; color: var(--gray-400); }
+
+  @media (max-width: 680px) {
+    nav { padding: 0 20px; }
+    .page { padding: 0 20px; }
+    .hero-layout { grid-template-columns: 1fr; }
+    .term-table td:first-child { width: auto; }
+    footer { padding: 40px 20px; }
+    .footer-nav { flex-wrap: wrap; gap: 20px; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Erica Saffron home">
+        <img src="images/logo-black.jpg" alt="Erica Saffron" style="width:40px;height:40px;border-radius:999px;object-fit:cover;display:block;">
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Case studies</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav__toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-controls="navLinks" aria-expanded="false" aria-haspopup="true">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+    </div>
+  </nav>
+
+<main id="main" class="page">
+
+  <div class="hero">
+    <a href="portfolio.html" class="back-link">All case studies</a>
+    <div class="hero-layout">
+      <div>
+        <div class="tags">
+          <span class="tag">Localisation</span>
+          <span class="tag">Japanese Translation</span>
+          <span class="tag">Mobile App</span>
+          <span class="tag">App Store</span>
+        </div>
+        <h1>Japanese Localisation: Skincare Routine App</h1>
+        <p class="hero-desc">Translating and localising a skincare routine app from English to Japanese, covering the app interface, the website and the App Store screenshots.</p>
+        <div class="about-hero__image-wrap" style="margin-top:28px;width:100%;">
+          <img src="images/skincare-app-ja-site.png" alt="The Japanese Skincare Routine website, with the app description and eight App Store screenshots captioned in Japanese" style="width:100%;height:auto;border-radius:24px;display:block;">
+        </div>
+      </div>
+      <div class="meta-table">
+        <div class="meta-row"><span class="meta-label">Role</span><span class="meta-value">Japanese Translator &amp; Localiser</span></div>
+        <div class="meta-row"><span class="meta-label">Client</span><span class="meta-value">Skincare Routine app</span></div>
+        <div class="meta-row"><span class="meta-label">Timeline</span><span class="meta-value">Jan to Mar 2020, remote</span></div>
+        <div class="meta-row"><span class="meta-label">Languages</span><span class="meta-value">English → Japanese</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sections content">
+
+    <div class="section">
+      <h2>Overview</h2>
+      <p>Skincare Routine is an iOS and Android app that helps people organise their morning and evening skincare. Users add their products, and the app puts them in the right layering order, warns about products that shouldn't be used together, and tracks how their skin changes over time. It comes pre-loaded with over 100 DECIEM products and supports products from any brand.</p>
+      <p>As the app expanded into more languages, I was hired to create the Japanese version. Over three months I translated and localised everything a Japanese user would see, from the app interface to the website and the App Store listing.</p>
+      <div class="stat-grid">
+        <div class="stat"><div class="stat-label">Duration</div><div class="stat-value">3</div><div class="stat-desc">Months, paid, remote</div></div>
+        <div class="stat"><div class="stat-label">Platforms</div><div class="stat-value">3</div><div class="stat-desc">iOS, Android and the website</div></div>
+        <div class="stat"><div class="stat-label">Screenshots</div><div class="stat-value">8</div><div class="stat-desc">App Store captions localised</div></div>
+        <div class="stat"><div class="stat-label">App languages</div><div class="stat-value">16</div><div class="stat-desc">Japanese among them</div></div>
+      </div>
+      <div class="deliverable-grid">
+        <div class="deliverable"><div class="deliverable-title">App interface</div><div class="deliverable-desc">Every string in the iOS and Android app</div></div>
+        <div class="deliverable"><div class="deliverable-title">Website</div><div class="deliverable-desc">The full Japanese site, including features and privacy text</div></div>
+        <div class="deliverable"><div class="deliverable-title">App Store</div><div class="deliverable-desc">Screenshot captions and the update description</div></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Workflow</h2>
+      <p>I translated the app's interface text directly in its strings file, leaving the code around it untouched. Each string came with a comment from the developer explaining where it appeared and what it did.</p>
+      <p>Not every string needed changing: brand and product names such as The Ordinary stay in English in Japanese too, so part of the job was deciding which strings should be left as they were.</p>
+      <div class="insight">
+        <div class="insight-label">Why context matters</div>
+        <p>Interface strings are short and often ambiguous on their own. "Open dates", for example, refers to when a product was opened, so the Japanese is 開封日 ("date of opening a package"), not a form of 開く ("to open" a screen or a door). The developer's comments made decisions like this possible without seeing every screen.</p>
+      </div>
+      <p>The comments also separated terms that look like synonyms in English but needed different words in Japanese:</p>
+<pre class="code" aria-label="Excerpt from the Japanese strings file"><span class="c">// Fine lines are smaller/thinner/milder wrinkles</span>
+target_lines: <span class="s">'小じわ'</span>,
+target_wrinkles: <span class="s">'シワ'</span>,
+
+<span class="c">// Similar to dullness</span>
+target_lackluster: <span class="s">'光沢のないトーン'</span>,
+target_dullness: <span class="s">'くすみ'</span>,</pre>
+      <p>I translated everything by hand, without machine translation. For a consumer app with a friendly, personal tone, I wanted every string to read as if it had been written in Japanese from the start.</p>
+    </div>
+
+    <div class="section">
+      <h2>Terminology</h2>
+      <p>Skincare has its own vocabulary in Japanese, and an app that uses literal translations quickly feels foreign. These are some of the terms the app and website rely on.</p>
+      <table class="term-table">
+        <thead><tr><th>English</th><th>Japanese</th></tr></thead>
+        <tbody>
+          <tr><td>Layering advice</td><td lang="ja">重ねづけのアドバイス</td></tr>
+          <tr><td>Open dates</td><td lang="ja">開封日</td></tr>
+          <tr><td>Track your skin's progress</td><td lang="ja">肌の状態の経過を確認する</td></tr>
+          <tr><td>Add custom products</td><td lang="ja">カスタム製品を追加する</td></tr>
+          <tr><td>Reminders &amp; timers</td><td lang="ja">通知とリマインダー</td></tr>
+        </tbody>
+      </table>
+      <h3>Skin concerns</h3>
+      <p>The app lets users tag what each product targets. These labels describe people's own skin, so their tone mattered as much as their accuracy.</p>
+      <table class="term-table">
+        <thead><tr><th>English</th><th>Japanese</th></tr></thead>
+        <tbody>
+          <tr><td>Signs of ageing</td><td lang="ja">老化のサイン</td></tr>
+          <tr><td>Uneven skin tone</td><td lang="ja">肌のトーンが不均一</td></tr>
+          <tr><td>Hyperpigmentation</td><td lang="ja">色素沈着</td></tr>
+          <tr><td>Redness</td><td lang="ja">赤み</td></tr>
+          <tr><td>Inflammation</td><td lang="ja">炎症</td></tr>
+          <tr><td>Pores</td><td lang="ja">毛穴</td></tr>
+          <tr><td>Sagging</td><td lang="ja">たるみ</td></tr>
+        </tbody>
+      </table>
+      <div class="insight">
+        <div class="insight-label">Tone for skin concerns</div>
+        <p>I wrote about skin concerns in a clinical, neutral way, rather than with words that could feel personal or judgemental. The app should feel like a professional diagnosing a problem so it can be fixed, not like something pointing out flaws, so that nobody feels bad about their skin while using it.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>App Store screenshots</h2>
+      <p>The App Store screenshots are generated from the app's translations, so their captions had to work as marketing headlines as well as interface text. Each one is short enough to sit on top of a phone screenshot.</p>
+      <table class="term-table">
+        <thead><tr><th>English</th><th>Japanese</th></tr></thead>
+        <tbody>
+          <tr><td>Organize your daily skincare regimen</td><td lang="ja">あなたの毎日のスキンケア習慣を管理</td></tr>
+          <tr><td>Add products from any brand!</td><td lang="ja">どのブランドからでも製品を追加可能</td></tr>
+          <tr><td>Pre-loaded with over 100 DECIEM products</td><td lang="ja">100以上のDECIEM製品が導入済み</td></tr>
+          <tr><td>Follow the daily routine to avoid conflicts</td><td lang="ja">毎日のスキンケア習慣を使ってコンフリクトを回避</td></tr>
+          <tr><td>View detailed info for each product</td><td lang="ja">各製品の詳細の閲覧</td></tr>
+          <tr><td>Easy to follow guide</td><td lang="ja">わかりやすいガイド</td></tr>
+          <tr><td>Customize products in your regimen</td><td lang="ja">カスタム製品をルーティンに追加可能</td></tr>
+          <tr><td>Track your skin's progress</td><td lang="ja">肌の状態の経過を観察</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2>Beyond the app</h2>
+      <p>Localisation didn't stop at the interface. A Japanese user might first meet the app on the App Store or on the website, so each of those needed to read naturally too.</p>
+      <p>I translated the full website, including the feature descriptions and the privacy information, and the App Store update description announcing the Japanese version.</p>
+    </div>
+
+    <div class="section">
+      <h2>What I learned</h2>
+      <div class="reflections">
+        <div class="reflection">
+          <div class="reflection-label">On natural but professional terminology</div>
+          <p>The hardest part was checking that the skincare terminology was correct in Japanese. A literal translation can be accurate and still sound foreign, while everyday wording can sound too casual for an app that gives advice about skincare products. Each term had to sound natural to Japanese users and professional enough for them to trust the app.</p>
+        </div>
+        <div class="reflection">
+          <div class="reflection-label">On one voice across every touchpoint</div>
+          <p>The same feature appeared in the app, on the website and in the App Store screenshots, often in slightly different English. I made sure a Japanese user would meet the same term in every place, so the app felt like one product rather than three separate translations.</p>
+        </div>
+        <div class="reflection">
+          <div class="reflection-label">On words as part of the interface</div>
+          <p>Working from short strings and the developer's comments, rather than finished screens, showed me how much meaning depends on context. Choosing between 小じわ and シワ, or between a clinical word and a casual one, changed how the app felt to use. That's where my interest in UX began: the words in an interface are part of the design, and a label only works if you understand where and how the user will see it.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Skills demonstrated</h2>
+      <div class="skill-tags">
+        <span class="skill-tag">English → Japanese translation</span>
+        <span class="skill-tag">Software localisation</span>
+        <span class="skill-tag">UI string translation</span>
+        <span class="skill-tag">Skincare terminology</span>
+        <span class="skill-tag">App Store localisation</span>
+        <span class="skill-tag">Website localisation</span>
+        <span class="skill-tag">Working with developers</span>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-cta">
+      <h2>Let's create your next big idea.</h2>
+      <a href="https://calendly.com/ericasaffron/initial-consultation">Schedule a call →</a>
+    </div>
+    <ul class="footer-nav">
+      <li><a href="https://ericasaffron.com/index.html">Home</a></li>
+      <li><a href="https://ericasaffron.com/portfolio.html">Case studies</a></li>
+      <li><a href="https://ericasaffron.com/blog.html">Blog</a></li>
+      <li><a href="https://ericasaffron.com/about.html">About</a></li>
+      <li><a href="https://ericasaffron.com/contact.html">Contact</a></li>
+    </ul>
+    <p class="footer-copy">© 2026 Erica Saffron</p>
+  </div>
+</footer>
+
+<script src="js/nav.js"></script>
+
+</body>
+</html>
