@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 19:50+0100\n"
+"POT-Creation-Date: 2026-12-21 19:53+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -180,7 +180,6 @@ msgid "Jan 2024 to Jul 2025"
 msgstr "2024年1月から2025年7月まで"
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:102-15
-msgctxt "about.html+main.section.div.div.div.div.div:64-12"
 msgid "UX/UI Designer"
 msgstr "UX/UIデザイナー"
 
@@ -207,9 +206,8 @@ msgid "May 2022 to Jan 2023"
 msgstr "2022年5月から2023年1月まで"
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:116-15
-msgctxt "about.html+main.section.div.div.div.div.div:78-12"
-msgid "UX/UI Designer"
-msgstr "UX/UIデザイナー"
+msgid "UX/UI Designer (Contract)"
+msgstr "UX/UIデザイナー（契約）"
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:117-15
 msgid "Electric Square"
@@ -302,6 +300,10 @@ msgstr ""
 #: about.html%2Bhtml.body.footer.div.p:183-7
 msgid "© 2026 Erica Saffron"
 msgstr "© 2026 和久井えりか"
+
+#~ msgctxt "about.html+main.section.div.div.div.div.div:78-12"
+#~ msgid "UX/UI Designer"
+#~ msgstr "UX/UIデザイナー"
 
 #~ msgctxt "about.html+main.section.div.div.div.div.div:71-12"
 #~ msgid "UX/UI Designer"

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 19:50+0100\n"
+"POT-Creation-Date: 2026-12-21 19:53+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -164,7 +164,6 @@ msgid "Jan 2024 to Jul 2025"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:102-15
-msgctxt "about.html+main.section.div.div.div.div.div:64-12"
 msgid "UX/UI Designer"
 msgstr ""
 
@@ -191,8 +190,7 @@ msgid "May 2022 to Jan 2023"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:116-15
-msgctxt "about.html+main.section.div.div.div.div.div:78-12"
-msgid "UX/UI Designer"
+msgid "UX/UI Designer (Contract)"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:117-15
