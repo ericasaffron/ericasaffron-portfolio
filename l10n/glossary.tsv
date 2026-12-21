@@ -1,37 +1,37 @@
 Interaction design	インタラクションデザイン	Discipline name (17 uses). Shown as a pre-filled example: confirm or replace.
-User research		Discipline name (8 uses). Also a marquee and service item on the homepage.
-Information architecture		Discipline name and a case study title (14 uses). Consider whether to keep "IA" as an abbreviation.
-Participatory design		Discipline name and part of a case study title (10 uses).
-Usability testing		Marquee item (2 uses).
-Prototype		14 uses, as both a noun and a verb (prototyping).
-Wireframe		19 uses, as both a noun and a verb (wireframing).
-High-fidelity		8 uses, usually "high-fidelity prototype". Decide whether to write it as 高忠実度 or ハイファイ.
-Low-fidelity		1 use. Keep consistent with high-fidelity.
-User journey		16 uses. Also appears in image captions.
-Journey map		3 uses.
-Persona		13 uses.
-Sitemap		13 uses.
-Card sort		12 uses (card sorting, open/closed card sort).
-Domain model		7 uses.
-Insight		8 uses. Research sense, not general "understanding".
-Stakeholder		4 uses.
-Field research		3 uses.
-Pain point		2 uses.
-Ideation		2 uses.
-Co-design		2 uses.
-Human-centred design		2 uses.
-Human-Computer Interaction Design		Degree name (MSc HCID). Decide whether to translate the degree name, keep the English with a gloss, or both.
-Case study		28 uses. Nav label "Case studies" and page headings.
-Workshop		25 uses.
-Community		31 uses. Mostly in the Magical Farm case study.
-Navigation		28 uses. Mostly information architecture content (site navigation), not the menu.
-UX Designer & Researcher		Job title in the hero and page titles. Japanese job titles are often kept in katakana: decide the form once.
+User research	ユーザーリサーチ	Discipline name (8 uses). Also a marquee and service item on the homepage.
+Information architecture	情報アーキテクチャ	Discipline name and a case study title (14 uses). Write 情報アーキテクチャ（IA） on first use on a page; IA alone after that.
+Participatory design	参加型デザイン	Discipline name and part of a case study title (10 uses).
+Usability testing	ユーザビリティテスト	Marquee item (2 uses).
+Prototype	プロトタイプ	14 uses, as a noun. For the verb or activity (prototyping) use プロトタイピング.
+Wireframe	ワイヤーフレーム	19 uses. For the activity (wireframing) use ワイヤーフレーム作成.
+High-fidelity	ハイファイ	8 uses, usually "high-fidelity prototype" → ハイファイプロトタイプ.
+Low-fidelity	ローファイ	1 use. Matches ハイファイ.
+User journey	ユーザージャーニー	16 uses. Also appears in image captions.
+Journey map	ジャーニーマップ	3 uses.
+Persona	ペルソナ	13 uses.
+Sitemap	サイトマップ	13 uses.
+Card sort	カードソート	12 uses. Open/closed card sort → オープンカードソート／クローズドカードソート.
+Domain model	ドメインモデル	7 uses.
+Insight	インサイト	8 uses. Research sense, not general "understanding".
+Stakeholder	ステークホルダー	4 uses.
+Field research	フィールドリサーチ	3 uses.
+Pain point	ペインポイント	2 uses.
+Ideation	アイデア創出	2 uses.
+Co-design	コ・デザイン	2 uses. Exception to the no-separator rule: コ・デザイン is the established spelling.
+Human-centred design	人間中心設計	2 uses.
+Human-Computer Interaction Design	ヒューマンコンピューターインタラクションデザイン修士コース	Degree name (MSc HCID). Keep the course code as it is.
+Case study	ケーススタディ	28 uses. Nav label "Case studies" → ケーススタディ.
+Workshop	ワークショップ	25 uses.
+Community	コミュニティ	31 uses. Mostly in the Magical Farm case study.
+Navigation	ナビゲーション	28 uses. Mostly information architecture content (site navigation), not the menu.
+UX Designer & Researcher	UXデザイナー／リサーチャー	Job title in the hero and page titles.
 Lego Serious Play	Lego Serious Play	Do not translate: trademarked method name. Consider adding the katakana reading on first use.
-The Kindness Box		Project title. Decide: translate, transliterate, or keep English with a Japanese subtitle.
-The Magical Farm Workshop		Project title. Same decision as The Kindness Box.
-Spitalfields City Farm		Place name. Usually transliterated in katakana.
-King's Cross Station		Place name (24 uses). Usually キングス・クロス駅.
-Erica Saffron		Your name. Decide: Latin letters, katakana, or both (for example on the about page only).
+The Kindness Box	The Kindness Box	Project title. Keep in English; add a Japanese subtitle where the title is introduced.
+The Magical Farm Workshop	The Magical Farm Workshop	Project title. Keep in English; add a Japanese subtitle where the title is introduced.
+Spitalfields City Farm	スピタルフィールズ・シティファーム	Place name. Usually transliterated in katakana.
+King's Cross Station	キングス・クロス駅	Place name (24 uses). Usually キングス・クロス駅.
+Erica Saffron	和久井えりか	Name. Always 和久井えりか on Japanese pages, including titles, alt text and the footer.
 Medium	Medium	Do not translate: platform name.
 LinkedIn	LinkedIn	Do not translate: platform name.
 ArtStation	ArtStation	Do not translate: platform name.
