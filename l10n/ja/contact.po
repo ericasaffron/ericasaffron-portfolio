@@ -1,7 +1,8 @@
 msgid ""
-msgstr "Project-Id-Version: ericasaffron.com\n"
+msgstr ""
+"Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 15:10+0100\n"
+"POT-Creation-Date: 2026-12-21 19:02+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -23,7 +24,9 @@ msgstr "お問い合わせ | 和久井えりか"
 msgid ""
 "Get in touch with Erica Saffron, UX Designer and Researcher based in "
 "Brighton."
-msgstr "ブライトンを拠点とするUXデザイナー/リサーチャー、和久井えりかにご連絡ください。"
+msgstr ""
+"ブライトンを拠点とするUXデザイナー/リサーチャー、和久井えりかにご連絡ください"
+"。"
 
 #: contact.html%2Bhtml.body.div:18-3
 msgid "Skip to main content"
@@ -93,7 +96,9 @@ msgstr "オンライン面談を予約する。"
 msgid ""
 "Book a free 30-minute consultation via Calendly. I'll reply to booking "
 "requests within 12 hours."
-msgstr "Calendlyから30分の無料相談をご予約いただけます。予約リクエストには12時間以内に返信いたします。"
+msgstr ""
+"Calendlyから30分の無料相談をご予約いただけます。予約リクエストには12時間以内"
+"に返信いたします。"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.div:58-114
 msgid "Book a meeting →"
@@ -107,7 +112,9 @@ msgstr " SNS・各種リンク"
 msgid ""
 "Connect with me on LinkedIn or see my graphic design and illustration work "
 "on ArtStation."
-msgstr "LinkedInのプロフィールもぜひご覧ください。グラフィックデザインやイラストの作品は、ArtStationで公開しています。"
+msgstr ""
+"LinkedInのプロフィールもぜひご覧ください。グラフィックデザインやイラストの作"
+"品は、ArtStationで公開しています。"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.div:65-15
 msgid ""
@@ -127,7 +134,23 @@ msgid ""
 "002-2V8z\" /><polyline points=\"14 2 14 8 20 8\" /><line x1=\"16\" y1=\"13\" "
 "x2=\"8\" y2=\"13\" /><line x1=\"16\" y1=\"17\" x2=\"8\" y2=\"17\" /></svg> "
 "Download CV </a>"
-msgstr "<a href=\"https://www.linkedin.com/in/ericasaffron\" target=\"_blank\" rel=\"noopener\" class=\"contact-link\"><svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"2\" y=\"2\" width=\"20\" height=\"20\" rx=\"3\" /><path d=\"M7 10v7M7 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7\" /></svg> LinkedIn</a> <a href=\"https://www.artstation.com/ericasaffron\" target=\"_blank\" rel=\"noopener\" class=\"contact-link\"><svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"12\" cy=\"12\" r=\"10\" /><path d=\"M8 17l4-10 4 10M9.5 14h5\" /></svg>ArtStation</a><a href=\"https://drive.google.com/file/d/12uPx04TxaGbDtDjp97G-N8EeiYUukvZS/view?usp=drive_link\" target=\"_blank\" rel=\"noopener\" class=\"contact-link\"><svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z\" /><polyline points=\"14 2 14 8 20 8\" /><line x1=\"16\" y1=\"13\" x2=\"8\" y2=\"13\" /><line x1=\"16\" y1=\"17\" x2=\"8\" y2=\"17\" /></svg>履歴書をダウンロード</a>"
+msgstr ""
+"<a href=\"https://www.linkedin.com/in/ericasaffron\" target=\"_blank\" "
+"rel=\"noopener\" class=\"contact-link\"><svg viewbox=\"0 0 24 24\" "
+"fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"2\" "
+"y=\"2\" width=\"20\" height=\"20\" rx=\"3\" /><path d=\"M7 10v7M7 7v.01M12 "
+"17v-4a2 2 0 014 0v4M12 10v7\" /></svg> LinkedIn</a> <a href=\"https://"
+"www.artstation.com/ericasaffron\" target=\"_blank\" rel=\"noopener\" "
+"class=\"contact-link\"><svg viewbox=\"0 0 24 24\" fill=\"none\" "
+"stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"12\" cy=\"12\" "
+"r=\"10\" /><path d=\"M8 17l4-10 4 10M9.5 14h5\" /></svg>ArtStation</a><a "
+"href=\"https://drive.google.com/file/d/12uPx04TxaGbDtDjp97G-N8EeiYUukvZS/"
+"view?usp=drive_link\" target=\"_blank\" rel=\"noopener\" class=\"contact-"
+"link\"><svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" "
+"stroke-width=\"1.5\"><path d=\"M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 "
+"002-2V8z\" /><polyline points=\"14 2 14 8 20 8\" /><line x1=\"16\" y1=\"13\" "
+"x2=\"8\" y2=\"13\" /><line x1=\"16\" y1=\"17\" x2=\"8\" y2=\"17\" /></svg>履"
+"歴書をダウンロード</a>"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.h3:85-13
 msgid "Send a message"
@@ -194,7 +217,9 @@ msgstr "メッセージを送信 →"
 #. Shown if the visitor submits without completing hCaptcha. Use the wording of the checkbox as the visitor sees it in their language.
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.p:115-15
 msgid "Please tick the \"I'm not a robot\" box before sending."
-msgstr "送信する前に、ロボットではないことの確認（チェックボックス）を完了してください。"
+msgstr ""
+"送信する前に、ロボットではないことの確認（チェックボックス）を完了してくださ"
+"い。"
 
 #. Button text while the message is being sent.
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.p:116-15
@@ -214,7 +239,9 @@ msgstr "✓ メッセージが送信されました！12時間以内に返信い
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.p:119-15
 msgid ""
 "Something went wrong — please email me directly at ericasaffron@outlook.com"
-msgstr "何らかの問題が発生しました。お手数ですが、ericasaffron@outlook.comまで直接メールでご連絡ください。"
+msgstr ""
+"何らかの問題が発生しました。お手数ですが、ericasaffron@outlook.comまで直接"
+"メールでご連絡ください。"
 
 #: contact.html%2Bhtml.body.main.div.div.h2:129-9
 msgid "Let's create your<br>next big idea."
@@ -229,7 +256,10 @@ msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
 "href=\"contact.html\">Contact</a>"
-msgstr "<a href=\"index.html\">ホーム</a><a href=\"portfolio.html\">ケーススタディ</a><a href=\"blog.html\">ブログ</a><a href=\"about.html\">プロフィール</a><a href=\"contact.html\">お問い合わせ</a>"
+msgstr ""
+"<a href=\"index.html\">ホーム</a><a href=\"portfolio.html\">ケーススタディ</"
+"a><a href=\"blog.html\">ブログ</a><a href=\"about.html\">プロフィール</a><a "
+"href=\"contact.html\">お問い合わせ</a>"
 
 #: contact.html%2Bhtml.body.footer.div.p:145-7
 msgid "© 2026 Erica Saffron"

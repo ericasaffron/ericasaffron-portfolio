@@ -1,7 +1,8 @@
 msgid ""
-msgstr "Project-Id-Version: ericasaffron.com\n"
+msgstr ""
+"Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 15:10+0100\n"
+"POT-Creation-Date: 2026-12-21 19:02+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -23,7 +24,11 @@ msgstr "和久井えりか、UXデザイナー/リサーチャー"
 msgid ""
 "UX Designer and Researcher based in Brighton, specialising in human-centred "
 "design, interaction design, and user research."
-msgstr "ブライトンを拠点に活動するUXデザイナー/リサーチャーです。City St George's, University of London（ロンドン大学シティ・セントジョージズ校）でヒューマンコンピューターインタラクションデザインの修士号を取得し、コンピューターサイエンスとAIのバックグラウンドを持っています。"
+msgstr ""
+"ブライトンを拠点に活動するUXデザイナー/リサーチャーです。City St George's, "
+"University of London（ロンドン大学シティ・セントジョージズ校）で"
+"ヒューマンコンピューターインタラクションデザインの修士号を取得し、"
+"コンピューターサイエンスとAIのバックグラウンドを持っています。"
 
 #: index.html%2Bhtml.body.div:17-3
 msgid "Skip to main content"
@@ -104,7 +109,14 @@ msgid ""
 "hidden\"> (opens in new tab)</span></a> <a href=\"https://github.com/"
 "ericasaffron\" target=\"_blank\" rel=\"noopener\">GitHub<span "
 "class=\"visually-hidden\"> (opens in new tab)</span></a>"
-msgstr "<a href=\"https://www.linkedin.com/in/erica-saffron\" target=\"_blank\" rel=\"noopener\">LinkedIn <span class=\"visually-hidden\">（新しいタブで開きます）</span></a> <a href=\"https://www.artstation.com/ericasaffron\" target=\"_blank\" rel=\"noopener\">ArtStation <span class=\"visually-hidden\">（新しいタブで開きます）</span></a> <a href=\"https://github.com/ericasaffron\" target=\"_blank\" rel=\"noopener\">GitHub <span class=\"visually-hidden\">（新しいタブで開きます）</span></a>"
+msgstr ""
+"<a href=\"https://www.linkedin.com/in/erica-saffron\" target=\"_blank\" "
+"rel=\"noopener\">LinkedIn <span class=\"visually-hidden\">（新しいタブで開き"
+"ます）</span></a> <a href=\"https://www.artstation.com/ericasaffron\" "
+"target=\"_blank\" rel=\"noopener\">ArtStation <span class=\"visually-"
+"hidden\">（新しいタブで開きます）</span></a> <a href=\"https://github.com/"
+"ericasaffron\" target=\"_blank\" rel=\"noopener\">GitHub <span "
+"class=\"visually-hidden\">（新しいタブで開きます）</span></a>"
 
 #: index.html%2Bhtml.body.main.div.div:63-7
 msgid ""
@@ -164,7 +176,9 @@ msgstr "UIデザイン"
 msgid ""
 "High-fidelity interfaces and design systems for web, mobile, and mixed "
 "reality platforms."
-msgstr "ウェブ、モバイル、MR（複合現実）向けのハイファイなインターフェースやデザインシステムをデザインします。"
+msgstr ""
+"ウェブ、モバイル、MR（複合現実）向けのハイファイなインターフェースや"
+"デザインシステムをデザインします。"
 
 #: index.html%2Bhtml.body.main.section.div.div.div.div:121-13
 msgid "User Research"
@@ -198,7 +212,9 @@ msgstr "ウェブアクセシビリティ診断"
 #: index.html%2Bhtml.body.main.section.div.div.div.div:141-13
 msgid ""
 "Comprehensive audits to ensure digital products are accessible to all users."
-msgstr "デジタルプロダクトを誰もが利用しやすいものにするため、包括的な診断を行います。"
+msgstr ""
+"デジタルプロダクトを誰もが利用しやすいものにするため、包括的な診断を行います"
+"。"
 
 #: index.html%2Bhtml.body.main.section.div.div.div.div:150-13
 msgid "Web Design"
@@ -208,7 +224,9 @@ msgstr "ウェブデザイン"
 msgid ""
 "Responsive and visually appealing websites designed to provide an excellent "
 "user experience."
-msgstr "優れたユーザー体験を届ける、レスポンシブでデザイン性の高いウェブサイトを制作します。"
+msgstr ""
+"優れたユーザー体験を届ける、レスポンシブでデザイン性の高いウェブサイトを制作"
+"します。"
 
 #: index.html%2Bhtml.body.main.section.div.div:160-9
 msgid "Selected Works"
@@ -232,7 +250,9 @@ msgstr ""
 msgid ""
 "UI/UX design for FIFA Heroes, the officially licensed FIFA 5v5 mobile "
 "football game."
-msgstr "FIFA公式ライセンスを取得した5対5のモバイルサッカーゲーム『FIFA Heroes』のUI/UXデザイン。"
+msgstr ""
+"FIFA公式ライセンスを取得した5対5のモバイルサッカーゲーム『FIFA Heroes』のUI/"
+"UXデザイン。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:175-15
 msgctxt "index.html+main.section.div.div.a.div.div:136-12"
@@ -247,7 +267,9 @@ msgstr "Warped Kart Racers（Apple Vision Pro版）"
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:185-15
 msgid ""
 "<span class=\"tag\">UI/UX</span> <span class=\"tag\">Mixed Reality</span>"
-msgstr "<span class=\"tag\">UI/UX</span><span class=\"tag\">ミックスドリアリティ</span>"
+msgstr ""
+"<span class=\"tag\">UI/UX</span><span class=\"tag\">ミックスドリアリティ</"
+"span>"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:189-15
 msgctxt "index.html+main.section.div.div.a.div.div:150-12"
@@ -311,13 +333,17 @@ msgstr "プロジェクトを見る↗"
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:231-15
 msgid ""
 "The Kindness Box — an iridescent vending machine installation at King's Cross"
-msgstr "The Kindness Box ― キングス・クロス駅に設置された、虹色に輝く自動販売機のインスタレーション"
+msgstr ""
+"The Kindness Box ― キングス・クロス駅に設置された、虹色に輝く自動販売機の"
+"インスタレーション"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:234-15
 msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Interaction "
 "Design</span>"
-msgstr "<span class=\"tag\">UXリサーチ</span><span class=\"tag\">インタラクションデザイン</span>"
+msgstr ""
+"<span class=\"tag\">UXリサーチ</span><span class=\"tag\">"
+"インタラクションデザイン</span>"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:238-15
 msgid "The Kindness Box"
@@ -327,7 +353,9 @@ msgstr "親切ボックス"
 msgid ""
 "Designing an interactive vending machine to promote acts of kindness at "
 "King's Cross Station."
-msgstr "キングス・クロス駅で親切な行動を促す、インタラクティブな自動販売機のデザイン。"
+msgstr ""
+"キングス・クロス駅で親切な行動を促す、インタラクティブな自動販売機のデザイン"
+"。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:240-15
 msgctxt "index.html+main.section.div.div.a.div.div:201-12"
@@ -342,7 +370,9 @@ msgstr "スキンケアウェブサイトの情報アーキテクチャサイト
 msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Information "
 "Architecture</span>"
-msgstr "<span class=\"tag\">UXリサーチ</span><span class=\"tag\">情報アーキテクチャ</span>"
+msgstr ""
+"<span class=\"tag\">UXリサーチ</span><span class=\"tag\">情報アーキテクチャ</"
+"span>"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:254-15
 msgid "Skincare Website Architecture"
@@ -352,7 +382,9 @@ msgstr "スキンケアウェブサイトのアーキテクチャ"
 msgid ""
 "Full IA project — domain model, card sorting, sitemap, and wireframes for a "
 "skincare platform."
-msgstr "スキンケアプラットフォームの情報アーキテクチャ（IA）を一貫して設計 ― ドメインモデル、カードソーティング、サイトマップ、ワイヤーフレームの作成。"
+msgstr ""
+"スキンケアプラットフォームの情報アーキテクチャ（IA）を一貫して設計 ― "
+"ドメインモデル、カードソーティング、サイトマップ、ワイヤーフレームの作成。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:256-15
 msgctxt "index.html+main.section.div.div.a.div.div:217-12"
@@ -367,7 +399,9 @@ msgstr "スピタルフィールズ・シティファームでのLego Serious Pl
 msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Participatory "
 "Design</span>"
-msgstr "<span class=\"tag\">UXリサーチ</span><span class=\"tag\">参加型デザイン</span>"
+msgstr ""
+"<span class=\"tag\">UXリサーチ</span><span class=\"tag\">参加型デザイン</"
+"span>"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:270-15
 msgid "Magical Farm Workshop"
@@ -377,7 +411,9 @@ msgstr "マジカルファーム・ワークショップ"
 msgid ""
 "Community co-design at Spitalfields City Farm using Lego Serious Play to "
 "surface insights."
-msgstr "スピタルフィールズ・シティファームで、Lego Serious Playを活用してインサイトを引き出す、コミュニティとのコ・デザイン。"
+msgstr ""
+"スピタルフィールズ・シティファームで、Lego Serious Playを活用してインサイトを"
+"引き出す、コミュニティとのコ・デザイン。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:272-15
 msgctxt "index.html+main.section.div.div.a.div.div:233-12"
@@ -401,7 +437,10 @@ msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
 "href=\"contact.html\">Contact</a>"
-msgstr "<a href=\"index.html\">ホーム</a><a href=\"portfolio.html\">ケーススタディ</a><a href=\"blog.html\">ブログ</a><a href=\"about.html\">プロフィール</a><a href=\"contact.html\">お問い合わせ</a>"
+msgstr ""
+"<a href=\"index.html\">ホーム</a><a href=\"portfolio.html\">ケーススタディ</"
+"a><a href=\"blog.html\">ブログ</a><a href=\"about.html\">プロフィール</a><a "
+"href=\"contact.html\">お問い合わせ</a>"
 
 #: index.html%2Bhtml.body.footer.div.p:303-7
 msgid "© 2026 Erica Saffron"

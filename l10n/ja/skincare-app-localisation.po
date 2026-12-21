@@ -1,0 +1,629 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ericasaffron.com\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 19:03+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Translate Toolkit 3.17.5\n"
+
+#: skincare-app-localisation.html%2Bhtml[lang]:2-1
+msgid "en"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.head.title:6-1
+msgid "Japanese Localisation: Skincare Routine App | Erica Saffron"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.head.meta[content]:7-1
+msgid ""
+"Translating and localising the Skincare Routine app from English to "
+"Japanese: the app interface, website, App Store screenshots and launch copy."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.div:114-3
+msgid "Skip to main content"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.nav.div.a[aria-label]:118-7
+msgid "Erica Saffron home"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.nav.div.a.img[alt]:119-9
+msgid "Erica Saffron"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.nav.div.ul.li:122-9
+msgctxt "skincare-app-localisation.html+navLinks.li:1-2"
+msgid "Home"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.nav.div.ul.li:123-9
+msgctxt "skincare-app-localisation.html+navLinks.li:2-2"
+msgid "Case studies"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.nav.div.ul.li:124-9
+msgctxt "skincare-app-localisation.html+navLinks.li:3-2"
+msgid "Blog"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.nav.div.ul.li:125-9
+msgctxt "skincare-app-localisation.html+navLinks.li:4-2"
+msgid "About"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.nav.div.ul.li:126-9
+msgctxt "skincare-app-localisation.html+navLinks.li:5-2"
+msgid "Contact"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.nav.div.ul:126-47
+msgid "日本語"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.nav.div.button[aria-label]:129-7
+msgid "Open navigation menu"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.nav.div.button[data-label-close]:129-7
+msgid "Close navigation menu"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div:137-3
+msgid "All case studies"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:141-9
+msgid ""
+"<span class=\"tag\">Localisation</span> <span class=\"tag\">Japanese "
+"Translation</span> <span class=\"tag\">Mobile App</span> <span class=\"tag\">"
+"App Store</span>"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.h1:147-9
+msgid "Japanese Localisation: Skincare Routine App"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.p:148-9
+msgid ""
+"Translating and localising a skincare routine app from English to Japanese, "
+"covering the app interface, the website and the App Store screenshots."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.img[alt]:150-11
+msgid ""
+"The Japanese Skincare Routine website, with the app description and eight "
+"App Store screenshots captioned in Japanese"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:154-9
+msgid ""
+"<span class=\"meta-label\">Role</span><span class=\"meta-value\">Japanese "
+"Translator &amp; Localiser</span>"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:155-9
+msgid ""
+"<span class=\"meta-label\">Client</span><span class=\"meta-value\">Skincare "
+"Routine app</span>"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:156-9
+msgid ""
+"<span class=\"meta-label\">Timeline</span><span class=\"meta-value\">Jan to "
+"Mar 2020, remote</span>"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:157-9
+msgid ""
+"<span class=\"meta-label\">Languages</span><span class=\"meta-value\">"
+"English → Japanese</span>"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:165-7
+msgid "Overview"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:166-7
+msgid ""
+"Skincare Routine is an iOS and Android app that helps people organise their "
+"morning and evening skincare. Users add their products, and the app puts "
+"them in the right layering order, warns about products that shouldn't be "
+"used together, and tracks how their skin changes over time. It comes pre-"
+"loaded with over 100 DECIEM products and supports products from any brand."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:167-7
+msgid ""
+"As the app expanded into more languages, I was hired to create the Japanese "
+"version. Over three months I translated and localised everything a Japanese "
+"user would see, from the app interface to the website and the App Store "
+"listing."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:169-27
+msgid "Duration"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:169-65
+msgctxt "skincare-app-localisation.html+main.div.div.div.div.div:34-64"
+msgid "3"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:169-96
+msgid "Months, paid, remote"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:170-27
+msgid "Platforms"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:170-66
+msgctxt "skincare-app-localisation.html+main.div.div.div.div.div:35-65"
+msgid "3"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:170-97
+msgid "iOS, Android and the website"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:171-27
+msgid "Screenshots"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:171-68
+msgid "8"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:171-99
+msgid "App Store captions localised"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:172-27
+msgid "App languages"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:172-70
+msgid "16"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:172-102
+msgid "Japanese among them"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:175-34
+msgid "App interface"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:175-84
+msgid "Every string in the iOS and Android app"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:176-34
+msgid "Website"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:176-78
+msgid "The full Japanese site, including features and privacy text"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:177-34
+msgid "App Store"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:177-80
+msgid "Screenshot captions and the update description"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:182-7
+msgid "Workflow"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:183-7
+msgid ""
+"I translated the app's interface text directly in its strings file, leaving "
+"the code around it untouched. Each string came with a comment from the "
+"developer explaining where it appeared and what it did."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:184-7
+msgid ""
+"Not every string needed changing: brand and product names such as The "
+"Ordinary stay in English in Japanese too, so part of the job was deciding "
+"which strings should be left as they were."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:186-9
+msgid "Why context matters"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.p:187-9
+msgid ""
+"Interface strings are short and often ambiguous on their own. \"Open "
+"dates\", for example, refers to when a product was opened, so the Japanese "
+"is 開封日 (\"date of opening a package\"), not a form of 開く (\"to open\" a "
+"screen or a door). The developer's comments made decisions like this "
+"possible without seeing every screen."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:189-7
+msgid ""
+"The comments also separated terms that look like synonyms in English but "
+"needed different words in Japanese:"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.pre[aria-label]:190-1
+msgid "Excerpt from the Japanese strings file"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.pre:190-1
+msgid ""
+"<span class=\"c\">// Fine lines are smaller/thinner/milder wrinkles</span>\n"
+"target_lines: <span class=\"s\">'小じわ'</span>,\n"
+"target_wrinkles: <span class=\"s\">'シワ'</span>,\n"
+"\n"
+"<span class=\"c\">// Similar to dullness</span>\n"
+"target_lackluster: <span class=\"s\">'光沢のないトーン'</span>,\n"
+"target_dullness: <span class=\"s\">'くすみ'</span>,"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:197-7
+msgid ""
+"I translated everything by hand, without machine translation. For a consumer "
+"app with a friendly, personal tone, I wanted every string to read as if it "
+"had been written in Japanese from the start."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:201-7
+msgid "Terminology"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:202-7
+msgid ""
+"Skincare has its own vocabulary in Japanese, and an app that uses literal "
+"translations quickly feels foreign. These are some of the terms the app and "
+"website rely on."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:204-20
+msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:69-19"
+msgid "English"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:204-36
+msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:69-35"
+msgid "Japanese"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:206-15
+msgid "Layering advice"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:206-39
+msgid "重ねづけのアドバイス"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:207-15
+msgid "Open dates"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:207-34
+msgid "開封日"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:208-15
+msgctxt "skincare-app-localisation.html+main.div.div.table.tbody.tr.td:73-14"
+msgid "Track your skin's progress"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:208-50
+msgid "肌の状態の経過を確認する"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:209-15
+msgid "Add custom products"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:209-43
+msgid "カスタム製品を追加する"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:210-15
+msgid "Reminders &amp; timers"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:210-46
+msgid "通知とリマインダー"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.h3:213-7
+msgid "Skin concerns"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:214-7
+msgid ""
+"The app lets users tag what each product targets. These labels describe "
+"people's own skin, so their tone mattered as much as their accuracy."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:216-20
+msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:81-19"
+msgid "English"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:216-36
+msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:81-35"
+msgid "Japanese"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:218-15
+msgid "Signs of ageing"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:218-39
+msgid "老化のサイン"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:219-15
+msgid "Uneven skin tone"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:219-40
+msgid "肌のトーンが不均一"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:220-15
+msgid "Hyperpigmentation"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:220-41
+msgid "色素沈着"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:221-15
+msgid "Redness"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:221-31
+msgid "赤み"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:222-15
+msgid "Inflammation"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:222-36
+msgid "炎症"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:223-15
+msgid "Pores"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:223-29
+msgid "毛穴"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:224-15
+msgid "Sagging"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:224-31
+msgid "たるみ"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:228-9
+msgid "Tone for skin concerns"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.p:229-9
+msgid ""
+"I wrote about skin concerns in a clinical, neutral way, rather than with "
+"words that could feel personal or judgemental. The app should feel like a "
+"professional diagnosing a problem so it can be fixed, not like something "
+"pointing out flaws, so that nobody feels bad about their skin while using it."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:234-7
+msgid "App Store screenshots"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:235-7
+msgid ""
+"The App Store screenshots are generated from the app's translations, so "
+"their captions had to work as marketing headlines as well as interface text. "
+"Each one is short enough to sit on top of a phone screenshot."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:237-20
+msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:102-19"
+msgid "English"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:237-36
+msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:102-35"
+msgid "Japanese"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:239-15
+msgid "Organize your daily skincare regimen"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:239-60
+msgid "あなたの毎日のスキンケア習慣を管理"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:240-15
+msgid "Add products from any brand!"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:240-52
+msgid "どのブランドからでも製品を追加可能"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:241-15
+msgid "Pre-loaded with over 100 DECIEM products"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:241-64
+msgid "100以上のDECIEM製品が導入済み"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:242-15
+msgid "Follow the daily routine to avoid conflicts"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:242-67
+msgid "毎日のスキンケア習慣を使ってコンフリクトを回避"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:243-15
+msgid "View detailed info for each product"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:243-59
+msgid "各製品の詳細の閲覧"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:244-15
+msgid "Easy to follow guide"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:244-44
+msgid "わかりやすいガイド"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:245-15
+msgid "Customize products in your regimen"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:245-58
+msgid "カスタム製品をルーティンに追加可能"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:246-15
+msgctxt "skincare-app-localisation.html+main.div.div.table.tbody.tr.td:111-14"
+msgid "Track your skin's progress"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:246-50
+msgid "肌の状態の経過を観察"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:252-7
+msgid "Beyond the app"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:253-7
+msgid ""
+"Localisation didn't stop at the interface. A Japanese user might first meet "
+"the app on the App Store or on the website, so each of those needed to read "
+"naturally too."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:254-7
+msgid ""
+"I translated the full website, including the feature descriptions and the "
+"privacy information, and the App Store update description announcing the "
+"Japanese version."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:258-7
+msgid "What I learned"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:261-11
+msgid "On natural but professional terminology"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.p:262-11
+msgid ""
+"The hardest part was checking that the skincare terminology was correct in "
+"Japanese. A literal translation can be accurate and still sound foreign, "
+"while everyday wording can sound too casual for an app that gives advice "
+"about skincare products. Each term had to sound natural to Japanese users "
+"and professional enough for them to trust the app."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:265-11
+msgid "On one voice across every touchpoint"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.p:266-11
+msgid ""
+"The same feature appeared in the app, on the website and in the App Store "
+"screenshots, often in slightly different English. I made sure a Japanese "
+"user would meet the same term in every place, so the app felt like one "
+"product rather than three separate translations."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:269-11
+msgid "On words as part of the interface"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.p:270-11
+msgid ""
+"Working from short strings and the developer's comments, rather than "
+"finished screens, showed me how much meaning depends on context. Choosing "
+"between 小じわ and シワ, or between a clinical word and a casual one, "
+"changed how the app felt to use. That's where my interest in UX began: the "
+"words in an interface are part of the design, and a label only works if you "
+"understand where and how the user will see it."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:276-7
+msgid "Skills demonstrated"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.main.div.div.div:277-7
+msgid ""
+"<span class=\"skill-tag\">English → Japanese translation</span> <span "
+"class=\"skill-tag\">Software localisation</span> <span class=\"skill-tag\">"
+"UI string translation</span> <span class=\"skill-tag\">Skincare terminology</"
+"span> <span class=\"skill-tag\">App Store localisation</span> <span "
+"class=\"skill-tag\">Website localisation</span> <span class=\"skill-tag\">"
+"Working with developers</span>"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.footer.div.div.h2:294-7
+msgid "Let's create your next big idea."
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.footer.div.div:294-43
+msgid "Schedule a call →"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.footer.div.ul.li:298-7
+msgctxt "skincare-app-localisation.html+main.div.ul.li:163-6"
+msgid "Home"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.footer.div.ul.li:299-7
+msgctxt "skincare-app-localisation.html+main.div.ul.li:164-6"
+msgid "Case studies"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.footer.div.ul.li:300-7
+msgctxt "skincare-app-localisation.html+main.div.ul.li:165-6"
+msgid "Blog"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.footer.div.ul.li:301-7
+msgctxt "skincare-app-localisation.html+main.div.ul.li:166-6"
+msgid "About"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.footer.div.ul.li:302-7
+msgctxt "skincare-app-localisation.html+main.div.ul.li:167-6"
+msgid "Contact"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.footer.div.p:304-5
+msgid "© 2026 Erica Saffron"
+msgstr ""

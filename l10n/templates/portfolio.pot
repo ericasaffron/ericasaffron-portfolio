@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 15:10+0100\n"
+"POT-Creation-Date: 2026-12-21 19:03+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -98,279 +98,308 @@ msgid "UI/UX"
 msgstr ""
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.button:60-11
+msgid "Localisation"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.button:61-11
 msgid "Graphic Design"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:67-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:68-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:4-6[alt]"
 msgid "FIFA Heros"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:70-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:71-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:7-6"
 msgid "UI/UX"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:73-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:74-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:10-6"
 msgid "FIFA Heros"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:74-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:75-15
 msgid ""
 "UI/UX design for FIFA Heroes, the officially licensed FIFA 5v5 mobile "
 "football game."
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:75-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:76-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:12-6"
 msgid "View project ↗"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:81-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:82-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:18-6[alt]"
 msgid "Warped Kart Racers for Apple Vision Pro"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:84-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:85-15
 msgid ""
 "<span class=\"tag\">UI/UX</span> <span class=\"tag\">Mixed Reality</span>"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:88-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:89-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:25-6"
 msgid "Warped Kart Racers for Apple Vision Pro"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:89-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:90-15
 msgid "UI/UX design for the first kart racing game on Apple Vision Pro."
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:90-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:91-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:27-6"
 msgid "View project ↗"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:96-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:97-15
 msgid "Warped Kart Racers for iOS"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:99-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:100-15
 msgid "<span class=\"tag\">UI/UX</span> <span class=\"tag\">iOS</span>"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:103-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:104-15
 msgid "Warped Kart Racers"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:104-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:105-15
 msgid "UI/UX design for the iOS kart racing game from Electric Square."
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:105-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:106-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:42-6"
 msgid "View project ↗"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:111-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:112-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:48-6[alt]"
 msgid "Need for Speed Unbound"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:114-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:115-15
 msgid ""
 "<span class=\"tag\">UI/UX</span> <span class=\"tag\">Vector Graphics</span>"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:118-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:119-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:55-6"
 msgid "Need for Speed Unbound"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:119-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:120-15
 msgid ""
 "UI/UX and vector graphics for EA's flagship racing franchise at Electric "
 "Square."
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:120-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:121-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:57-6"
 msgid "View project ↗"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:126-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:127-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:63-6[alt]"
 msgid "The Kindness Box"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:129-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:130-15
 msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Interaction "
 "Design</span> <span class=\"tag\">Prototyping</span>"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:134-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:135-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:71-6"
 msgid "The Kindness Box"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:135-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:136-15
 msgid ""
 "Designing an interactive vending machine to promote acts of kindness at "
 "King's Cross Station."
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:136-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:137-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:73-6"
 msgid "View case study →"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:142-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:143-15
 msgid "Information Architecture"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:145-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:146-15
 msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Information "
 "Architecture</span>"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:149-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:150-15
 msgid "Information Architecture: Skincare Website"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:150-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:151-15
 msgid ""
 "Full IA project covering domain model, card sorting, sitemap, and wireframes "
 "for a skincare platform."
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:151-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:152-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:88-6"
 msgid "View case study →"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:157-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:158-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:94-6[alt]"
 msgid "Magical Farm Workshop"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:160-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:161-15
 msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Participatory "
 "Design</span>"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:164-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:165-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:101-6"
 msgid "Magical Farm Workshop"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:165-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:166-15
 msgid ""
 "Community co-design at Spitalfields City Farm using Lego Serious Play to "
 "surface insights."
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:166-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:167-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:103-6"
 msgid "View case study →"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:172-15
-msgctxt "portfolio.html+projectsGrid.a.div.img:109-6[alt]"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:173-15
+msgid "Skincare Routine app screenshots with Japanese captions"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:176-15
+msgid ""
+"<span class=\"tag\">Localisation</span> <span class=\"tag\">Japanese "
+"Translation</span>"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:180-15
+msgid "Japanese Localisation: Skincare Routine App"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:181-15
+msgid ""
+"Translating and localising a skincare app, its website and App Store "
+"screenshots from English to Japanese."
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:182-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:118-6"
+msgid "View case study →"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:188-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:124-6[alt]"
 msgid "Dr. Barker's"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:175-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:191-15
 msgid ""
 "<span class=\"tag\">Graphic Design</span> <span class=\"tag\">Packaging</"
 "span>"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:179-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:116-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:195-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:131-6"
 msgid "Dr. Barker's"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:180-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:196-15
 msgid ""
 "Packaging design for a premium pet care brand, covering identity, colour, "
 "and print-ready artwork."
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:181-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:118-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:197-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:133-6"
 msgid "View on ArtStation ↗"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:187-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:203-15
 msgid "World Cities poster"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:190-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:206-15
 msgid ""
 "<span class=\"tag\">Graphic Design</span> <span class=\"tag\">Poster Design</"
 "span>"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:194-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:210-15
 msgid "World Cities"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:195-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:211-15
 msgid ""
 "Illustrated poster series exploring iconic world cities through typographic "
 "and visual identity."
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:196-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:133-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:212-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:148-6"
 msgid "View on ArtStation ↗"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:202-15
-msgctxt "portfolio.html+projectsGrid.a.div.img:139-6[alt]"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:218-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:154-6[alt]"
 msgid "Totoro Poster"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:205-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:221-15
 msgid ""
 "<span class=\"tag\">Graphic Design</span> <span class=\"tag\">Illustration</"
 "span>"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:209-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:146-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:225-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:161-6"
 msgid "Totoro Poster"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:210-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:226-15
 msgid ""
 "Fan art poster for Studio Ghibli's My Neighbour Totoro, made with digital "
 "illustration and print design."
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:211-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:148-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:227-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:163-6"
 msgid "View on ArtStation ↗"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.div.div.h2:222-9
+#: portfolio.html%2Bhtml.body.main.div.div.h2:238-9
 msgid "Let's create your<br>next big idea."
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.div.div:222-76
+#: portfolio.html%2Bhtml.body.main.div.div:238-76
 msgid "Schedule a call →"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.footer.div.nav:231-7
+#: portfolio.html%2Bhtml.body.footer.div.nav:247-7
 msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
 "href=\"contact.html\">Contact</a>"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.footer.div.p:238-7
+#: portfolio.html%2Bhtml.body.footer.div.p:254-7
 msgid "© 2026 Erica Saffron"
 msgstr ""
