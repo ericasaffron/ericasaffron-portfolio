@@ -1,0 +1,259 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 15:10+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Translate Toolkit 3.17.5\n"
+
+#: about.html%2Bhtml[lang]:2-1
+msgid "en"
+msgstr ""
+
+#: about.html%2Bhtml.head.title:6-3
+msgid "About | Erica Saffron"
+msgstr ""
+
+#: about.html%2Bhtml.head.meta[content]:7-3
+msgid ""
+"I'm passionate about design because it transforms everyday interactions into "
+"seamless, frustration-free experiences."
+msgstr ""
+
+#: about.html%2Bhtml.body.div:17-3
+msgid "Skip to main content"
+msgstr ""
+
+#: about.html%2Bhtml.body.nav.div.a[aria-label]:21-7
+msgid "Erica Saffron home"
+msgstr ""
+
+#: about.html%2Bhtml.body.nav.div.a.img[alt]:22-9
+msgid "Erica Saffron"
+msgstr ""
+
+#: about.html%2Bhtml.body.nav.div.ul.li:25-9
+msgid "Home"
+msgstr ""
+
+#: about.html%2Bhtml.body.nav.div.ul.li:26-9
+msgid "Case studies"
+msgstr ""
+
+#: about.html%2Bhtml.body.nav.div.ul.li:27-9
+msgid "Blog"
+msgstr ""
+
+#: about.html%2Bhtml.body.nav.div.ul.li:28-9
+msgid "About"
+msgstr ""
+
+#: about.html%2Bhtml.body.nav.div.ul.li:29-9
+msgid "Contact"
+msgstr ""
+
+#: about.html%2Bhtml.body.nav.div.ul:29-47
+msgid "日本語"
+msgstr ""
+
+#: about.html%2Bhtml.body.nav.div.button[aria-label]:32-7
+msgid "Open navigation menu"
+msgstr ""
+
+#: about.html%2Bhtml.body.nav.div.button[data-label-close]:32-7
+msgid "Close navigation menu"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.h1:42-9
+msgid "Crafting intuitive experiences, one pixel at a time."
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.img[alt]:44-11
+msgctxt "about.html+main.section.div.div.img:6-8[alt]"
+msgid "Erica Saffron"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.blockquote:46-9
+msgid ""
+"“I'm passionate about design because it transforms everyday interactions "
+"into seamless, frustration-free experiences.<br><br>My goal is to create "
+"user-friendly products that are not only functional but also genuinely "
+"enjoyable to use.”"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div.img[alt]:58-15
+msgid "Erica Saffron, UX Designer and Researcher"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.p:62-13
+msgid ""
+"UX Designer and Researcher based in Brighton, with an MSc in Human-Computer "
+"Interaction Design from City St George's, University of London and a "
+"background in Computer Science and AI."
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.p:63-13
+msgid ""
+"I have professional experience in UX and UI design, shipping interfaces for "
+"titles like FIFA Heroes, Warped Kart Racers on both iOS and Apple Vision "
+"Pro, and Need for Speed Unbound."
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.p:64-13
+msgid ""
+"During my postgraduate studies I conducted user research across "
+"participatory design, information architecture, and interaction design."
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:65-13
+msgctxt "about.html+main.section.div.div.div.div:27-10"
+msgid "Read CV →"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div:76-9
+msgid "Experience"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:79-13
+msgid "Nov 2017 to Aug 2026"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:81-15
+msgid "Freelance Designer"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:82-15
+msgid "Independent"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:86-13
+msgid "Aug 2024 to June 2025"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:88-15
+msgid "UX Designer"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:89-15
+msgctxt "about.html+main.section.div.div.div.div.div:51-12"
+msgid "Lively Studio"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:93-13
+msgid "Jan 2024 to Jul 2025"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:95-15
+msgctxt "about.html+main.section.div.div.div.div.div:57-12"
+msgid "UX/UI Designer"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:96-15
+msgctxt "about.html+main.section.div.div.div.div.div:58-12"
+msgid "Lively Studio"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:100-13
+msgid "Feb 2023 to Jan 2024"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:102-15
+msgid "UX/UI Designer (Part-time)"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:103-15
+msgctxt "about.html+main.section.div.div.div.div.div:65-12"
+msgid "Lively Studio"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:107-13
+msgid "May 2022 to Jan 2023"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:109-15
+msgctxt "about.html+main.section.div.div.div.div.div:71-12"
+msgid "UX/UI Designer"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:110-15
+msgid "Electric Square"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div:121-9
+msgid "Why choose me"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.p:122-9
+msgid "I'm passionate about making an impact through design."
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:125-13
+msgid "Working globally"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:129-13
+msgid ""
+"Fluent in English and Japanese, I've worked with clients and teams across "
+"the United States, Australia, and Singapore, enabling me to collaborate "
+"effectively with international teams and stakeholders across multiple time "
+"zones."
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:132-13
+msgid "Latest technology"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:136-13
+msgid ""
+"I am passionate about continuous learning and staying up to date with "
+"evolving design practices, emerging technologies, and AI-powered tools that "
+"can enhance the design process and improve outcomes."
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:139-13
+msgid "Human-centred design"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:143-13
+msgid ""
+"With a Master’s in Human-Computer Interaction Design and a background in "
+"Computer Science and Artificial Intelligence, I bridge the gap between user "
+"needs, design, and technology."
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:146-13
+msgid "Project quality"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:150-13
+msgid ""
+"I am committed to delivering high-quality work and building strong client "
+"relationships through clear communication, collaboration, and attention to "
+"detail."
+msgstr ""
+
+#: about.html%2Bhtml.body.main.div.div.h2:158-9
+msgid "Interested in my<br>experience?"
+msgstr ""
+
+#: about.html%2Bhtml.body.main.div.div.div:159-9
+msgctxt "about.html+main.div.div.div:121-6"
+msgid "Read CV →"
+msgstr ""
+
+#: about.html%2Bhtml.body.footer.div.nav:169-7
+msgid ""
+"<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
+"<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
+"href=\"contact.html\">Contact</a>"
+msgstr ""
+
+#: about.html%2Bhtml.body.footer.div.p:176-7
+msgid "© 2026 Erica Saffron"
+msgstr ""

@@ -53,6 +53,10 @@ All images currently referenced by the site live in `images/`, including thumbna
 
 The contact form on `contact.html` submits to Web3Forms and is protected with hCaptcha. It validates the subject and message fields before sending, and shows a 30-second cooldown after a successful submission. Configuration (access key and hCaptcha site key) lives directly in the page.
 
+## Localisation
+
+The site is being translated into Japanese. Translations live in `l10n/ja/*.po` and the Japanese pages are generated into `ja/`. See [l10n/README.md](l10n/README.md) for the workflow.
+
 ## Customisation
 
 - All design tokens (colours, fonts, spacing) are CSS variables at the top of `style.css`

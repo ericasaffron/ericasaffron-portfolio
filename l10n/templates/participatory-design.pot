@@ -1,0 +1,631 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 15:10+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Translate Toolkit 3.17.5\n"
+
+#: participatory-design.html%2Bhtml[lang]:2-1
+msgid "en"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.head.title:6-1
+msgid "The Magical Farm Workshop | Erica Saffron"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.head.meta[content]:7-1
+msgid ""
+"A participatory design project exploring community values at Spitalfields "
+"City Farm using Lego Serious Play."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.div:154-3
+msgid "Skip to main content"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.nav.div.a[aria-label]:158-7
+msgid "Erica Saffron home"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.nav.div.a.img[alt]:159-9
+msgid "Erica Saffron"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.nav.div.ul.li:162-9
+msgctxt "participatory-design.html+navLinks.li:1-2"
+msgid "Home"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.nav.div.ul.li:163-9
+msgctxt "participatory-design.html+navLinks.li:2-2"
+msgid "Case studies"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.nav.div.ul.li:164-9
+msgctxt "participatory-design.html+navLinks.li:3-2"
+msgid "Blog"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.nav.div.ul.li:165-9
+msgctxt "participatory-design.html+navLinks.li:4-2"
+msgid "About"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.nav.div.ul.li:166-9
+msgctxt "participatory-design.html+navLinks.li:5-2"
+msgid "Contact"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.nav.div.ul:166-47
+msgid "日本語"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.nav.div.button[aria-label]:169-7
+msgid "Open navigation menu"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.nav.div.button[data-label-close]:169-7
+msgid "Close navigation menu"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div:177-3
+msgid "All case studies"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div:181-9
+msgid ""
+"<span class=\"tag\">Participatory Design</span> <span class=\"tag\">User "
+"Research</span> <span class=\"tag\">Community Engagement</span> <span "
+"class=\"tag\">Lego Serious Play</span>"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.h1:187-9
+msgid "The Magical Farm Workshop"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.p:188-9
+msgid ""
+"A participatory design project exploring community values and visions for "
+"Spitalfields City Farm, using Lego Serious Play to surface insights that "
+"traditional research methods often miss."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:190-11
+msgctxt "participatory-design.html+main.div.div.div.div.img:15-10[alt]"
+msgid "Erica Saffron"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div:194-9
+msgid ""
+"<span class=\"meta-label\">Role</span><span class=\"meta-value\">Lead "
+"Facilitator &amp; Researcher</span>"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div:195-9
+msgid ""
+"<span class=\"meta-label\">Context</span><span class=\"meta-value\">INM391 "
+"Creativity in Design, MSc HCID</span>"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div:196-9
+msgid ""
+"<span class=\"meta-label\">Methods</span><span class=\"meta-value\">Lego "
+"Serious Play, Workshops, Field Research</span>"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div:197-9
+msgid ""
+"<span class=\"meta-label\">Team</span><span class=\"meta-value\"> Erica "
+"Saffron, Alisha Daudi, Parinishta Thirumavalavan, Evangelos Tsionos, Paula "
+"Malinowska, and Maryna Azeez</span>"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div:198-9
+msgid ""
+"<span class=\"meta-label\">Location</span><span class=\"meta-value\">"
+"Spitalfields City Farm, London</span>"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:206-7
+msgid "Overview"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.p:207-7
+msgid ""
+"Spitalfields City Farm is one of 12 city farms in London. Created in 1978 on "
+"land bombed during World War 2, it has been a community space for over four "
+"decades. Owned by Tower Hamlets Council, the farm operates as a registered "
+"charity, a community space before it is a farm, serving a richly diverse "
+"local population including a significant Bangladeshi community."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.p:208-7
+msgid ""
+"Our brief was to explore the community's relationship with the farm, not to "
+"solve problems, but to understand values, hopes, and lived experiences. This "
+"required resisting the pull toward solutions and embracing a more open, "
+"participatory way of doing research."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:210-27
+msgid "Participants"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:210-69
+msgid "10"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:210-101
+msgid "Across 4 workshop rounds"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:211-27
+msgid "Workshop rounds"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:211-72
+msgid "4"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:211-103
+msgid "Tourists, students, farm staff"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:212-27
+msgid "Community groups"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:212-73
+msgid "3"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:212-104
+msgid "Distinct participant types"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:217-7
+msgid "The challenge"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.p:218-7
+msgid ""
+"The farm faced real pressures: £35,000 per month to maintain, a 25-year "
+"lease with 9 years remaining, and difficulty converting casual visitors into "
+"engaged community members. But our research goal was intentionally not about "
+"solving these problems."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div:220-9
+msgid "Methodological decision"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.p:221-9
+msgid ""
+"We chose to focus on aspiration rather than complaint, deliberately avoiding "
+"pain-point framing after seeing prior work where problem-focused prompts "
+"generated only negative and pessimistic views from participants. We hoped to "
+"generate richer, more generative data about the community's relationship "
+"with the space."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:226-7
+msgid "Research process"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:229-11
+msgid "Phase 1"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:230-11
+msgid "Field visit &amp; stakeholder interviews"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:231-11
+msgid ""
+"We visited the farm and spoke with Philip, the chief staff member, and Emma, "
+"a tour guide, learning about the farm's history, finances, and community "
+"context. A guided tour revealed the full scale of the farm: donkeys, goats, "
+"pigs, rescued battery hens, and Lutfun, a dedicated Bangladeshi gardener "
+"growing South Asian crops for the local community in Tower Hamlets."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:232-11
+msgid "Field visit and stakeholder interviews at Spitalfields City Farm"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:235-11
+msgid "Phase 2"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:236-11
+msgid "Team ideation &amp; method selection"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:237-11
+msgid ""
+"After experiencing Lego Serious Play in a lecture, where building objects "
+"helped articulate things we couldn't say in words, I proposed adapting it "
+"for a community workshop. We split into two groups: one running a Photo "
+"Voice (Farm Voice) activity, and ours creating the \"Magical Farm Workshop\" "
+"using Lego Serious Play and craft materials."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:238-11
+msgid "Team ideation and method selection"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:241-11
+msgid "Phase 3"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:242-11
+msgid "Workshop design &amp; facilitation script"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:243-11
+msgid ""
+"I led the design of the facilitation script, ground rules, and task "
+"structure. Tasks focused on future visions and personal values rather than "
+"pain points. Participants would build artefacts, then place them on a map of "
+"the farm to explore where their ideas would \"live.\" I also designed "
+"posters to recruit participants on the day."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:244-11
+msgid "Workshop design and facilitation script"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:247-11
+msgid "Phase 4"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:248-11
+msgid "Pilot test"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:249-11
+msgid ""
+"We ran a pilot with our own team. I facilitated and we iterated on the warm-"
+"up task, changing it from \"make your favourite farm animal\" (too hard with "
+"limited Lego) to \"what does nature mean to you?\" We updated the ground "
+"rules based on feedback, ending with \"have fun\" to set a lighter tone."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:250-11
+msgid "Pilot test session"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:253-11
+msgid "Phase 5"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:254-11
+msgid "Community workshop"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:255-11
+msgid ""
+"We ran 4 rounds with 10 participants in total: two Belgian tourists who'd "
+"come to see the donkeys, HCID classmates, and, most valuably, three members "
+"of the farm staff. I facilitated all four rounds."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:256-11
+msgid "Community workshop session"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:262-7
+msgid "Workshop script"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.p:263-7
+msgid ""
+"The final script opened with five ground rules, refined after the pilot to "
+"set a comfortable, judgment-free tone before anyone picked up a brick."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div:264-7
+msgid ""
+"<span class=\"rule-pill\">Respect</span> <span class=\"rule-pill\">"
+"Confidentiality</span> <span class=\"rule-pill\">No judgment</span> <span "
+"class=\"rule-pill\">Well-being</span> <span class=\"rule-pill\">Have fun</"
+"span>"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:271-7
+msgid "Warm-up"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.p:272-7
+msgid ""
+"\"What does nature mean to you?\" — a low-stakes prompt to get everyone "
+"comfortable building with Lego before moving into farm-specific tasks."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:273-7
+msgid "Task 1"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.p:274-7
+msgid ""
+"Build something that represents your relationship with Spitalfields City "
+"Farm: a memory, a feeling, or a value the farm holds for you."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:275-7
+msgid "Task 2"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.p:276-7
+msgid ""
+"Build a vision for what you'd want the farm to become, or keep being, in the "
+"future."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:277-7
+msgid "Task 3"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.p:278-7
+msgid ""
+"Place your artefacts on a map of the farm, showing where your ideas would "
+"\"live\" and why, then talk through your choices with the group."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:282-7
+msgid "Key findings"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:283-7
+msgid "Emergent collaboration among farm staff"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.p:284-7
+msgid ""
+"The most significant finding came from the farm staff session. Unlike other "
+"groups who built independently, the three staff members began connecting "
+"their Lego pieces together, creating a shared structure without being "
+"prompted. This demonstrated the depth of connection they felt with each "
+"other and with the farm, and revealed something about the social fabric of "
+"the community that no interview question could have directly surfaced."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:285-7
+msgid "Outsiders as a data source"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.p:286-7
+msgid ""
+"The Belgian tourists, who had come to the farm specifically to see the "
+"donkeys after finding it on social media, provided an unexpected lens. Their "
+"participation offered insights into why people choose Spitalfields Farm over "
+"other London farms, a question relevant to the farm's visibility and appeal."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:287-7
+msgid "Silence as a feature, not a bug"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.p:288-7
+msgid ""
+"The making-based nature of the workshop meant that silence was appropriate "
+"and comfortable for participants. This contrasts with interview-based "
+"research where silence can feel awkward or signal disengagement. Because "
+"everyone built independently, each artefact was unique, preventing social "
+"influence on responses even when participants were working simultaneously."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:289-7
+msgid "FarmVoice: photographs as another way in"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.p:290-7
+msgid ""
+"The parallel Photo Voice (FarmVoice) workshop asked participants to submit "
+"photos answering prompts like \"what the farm means to you\" and \"something "
+"that sparks joy.\" Responses converged on themes of family, community, and "
+"belonging, with one participant describing the farm as \"this smooth fusion "
+"of city and farm,\" reinforcing what we were seeing independently in the "
+"Lego Serious Play sessions."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:294-7
+msgid "From research to proposals"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.p:295-7
+msgid ""
+"Insights from both workshops fed into four speculative concepts presented at "
+"the final showcase, each exploring a different way technology could deepen "
+"the community's relationship with the farm without losing its human, hands-"
+"on character."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:298-11
+msgid "Tycoon Rats Farm concept"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:299-11
+msgid "Tycoon Rats Farm"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:300-11
+msgid ""
+"A playful concept built around an AI speech interpreter that lets farmers "
+"and the farm's resident rats \"negotiate\" shared space, reframing a usual "
+"nuisance as a relationship worth designing for rather than against."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:303-11
+msgid "Spitalfields Farm Portal concept"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:304-11
+msgid "Spitalfields Farm Portal"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:305-11
+msgid ""
+"A sensory connected box that streams sound, smell, and live video from the "
+"farm into community spaces, so people who can't visit in person can still "
+"feel part of it."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:308-11
+msgid "Smart Seeds Capsule concept"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:309-11
+msgid "Smart Seeds Capsule"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:310-11
+msgid ""
+"A shoe-attached capsule and companion app that scatters wildflower seeds as "
+"people walk through the city, turning everyday movement into small acts of "
+"urban rewilding."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:313-11
+msgid "Spitalfields Social Pot concept"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:314-11
+msgid "Spitalfields Social Pot"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:315-11
+msgid ""
+"An IoT-enabled community garden and animal care system, illustrated through "
+"\"Mr. Holmes\" the pig, whose health and wellbeing could be monitored and "
+"shared with the volunteers who care for him."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:321-7
+msgid "What I learned"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:324-11
+msgid "On facilitation"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:325-11
+msgid ""
+"I chose to facilitate the workshop to overcome a fear of public speaking. "
+"Across four rounds I improved significantly, though I noticed tendencies to "
+"remain standing and tense rather than being calm and present. Being "
+"corrected by teammates in the moment, while uncomfortable, was genuinely "
+"useful. Facilitation is a skill that only improves through practice."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:328-11
+msgid "On participatory design methodology"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:329-11
+msgid ""
+"The framing of research goals shapes the quality of data. By choosing not to "
+"focus on pain points, we got generative and aspirational insights. The "
+"decision to use a making-based method allowed people who wouldn't have "
+"spoken freely in an interview to participate meaningfully."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:332-11
+msgid "On research planning"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:333-11
+msgid ""
+"The parallel workshop group spent too long with tourists and couldn't "
+"include farm staff, a missed opportunity. This underscored the importance of "
+"aligning on participant criteria before going into the field, and the value "
+"of pilot testing for time management as well as task design."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:336-11
+msgid "On moving away from solutionism"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:337-11
+msgid ""
+"Coming from a Computer Science and AI background, I was trained to identify "
+"problems and immediately propose solutions. This project actively pushed "
+"against that instinct. Learning to sit with open-ended exploration, without "
+"jumping to \"what should we build?\", was one of the most intellectually "
+"challenging and rewarding aspects of the work."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:343-7
+msgid "Skills demonstrated"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.main.div.div.div:344-7
+msgid ""
+"<span class=\"skill-tag\">Workshop facilitation</span> <span class=\"skill-"
+"tag\">Participatory design</span> <span class=\"skill-tag\">Lego Serious "
+"Play</span> <span class=\"skill-tag\">Stakeholder interviews</span> <span "
+"class=\"skill-tag\">Field research</span> <span class=\"skill-tag\">Pilot "
+"testing</span> <span class=\"skill-tag\">Reflective practice</span> <span "
+"class=\"skill-tag\">Research framing</span> <span class=\"skill-tag\">"
+"Community engagement</span>"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.div.div[aria-label]:361-3
+msgid "Expanded image preview"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.div.div.div:365-5
+msgid "Tap to zoom · Pinch to zoom · Drag to pan · Esc to close"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.div.div.div.button[aria-label]:367-7
+msgid "Close image preview"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.div.div.div.button:367-7
+msgid "Close"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.footer.div.div.h2:375-7
+msgid "Let's create your next big idea."
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.footer.div.div:375-43
+msgid "Schedule a call →"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.footer.div.ul.li:379-7
+msgctxt "participatory-design.html+main.div.ul.li:204-6"
+msgid "Home"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.footer.div.ul.li:380-7
+msgctxt "participatory-design.html+main.div.ul.li:205-6"
+msgid "Case studies"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.footer.div.ul.li:381-7
+msgctxt "participatory-design.html+main.div.ul.li:206-6"
+msgid "Blog"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.footer.div.ul.li:382-7
+msgctxt "participatory-design.html+main.div.ul.li:207-6"
+msgid "About"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.footer.div.ul.li:383-7
+msgctxt "participatory-design.html+main.div.ul.li:208-6"
+msgid "Contact"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.footer.div.p:385-5
+msgid "© 2025 Erica Saffron"
+msgstr ""

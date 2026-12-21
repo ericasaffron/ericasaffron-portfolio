@@ -1,0 +1,142 @@
+"""Localisation pipeline for the portfolio site.
+
+  python l10n/l10n.py extract          # source HTML -> templates/*.pot -> ja/*.po (keeps existing translations)
+  python l10n/l10n.py build            # ja/*.po + source HTML -> /ja/*.html
+  python l10n/l10n.py stats            # word counts and progress per file
+  python l10n/l10n.py pseudo           # pseudo-localise and build /qps/ to test layout and find hard-coded strings
+
+Built on Translate Toolkit (pip install translate-toolkit). PO files open in any CAT tool:
+OmegaT, Phrase, Smartcat, Poedit, Lokalise, Crowdin.
+"""
+
+import os
+import re
+import sys
+from pathlib import Path
+
+from translate.storage.html import htmlfile
+
+# Translate Toolkit doesn't extract these attributes by default. Without them, screen-reader
+# labels and form placeholders would stay in English on the translated site.
+for attr in ("aria-label", "placeholder", "data-label-close"):
+    if attr not in htmlfile.TRANSLATABLE_ATTRIBUTES:
+        htmlfile.TRANSLATABLE_ATTRIBUTES.append(attr)
+
+from translate.convert import html2po, po2html, pot2po  # noqa: E402
+from translate.storage import po as postore  # noqa: E402
+from translate.tools import pocount  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+L10N = ROOT / "l10n"
+PAGES = sorted(p.name for p in ROOT.glob("*.html"))
+LOCALE = "ja"
+
+
+def run(module, *args):
+    try:
+        module.main([str(a) for a in args])
+    except SystemExit as e:
+        if e.code:
+            sys.exit(f"{module.__name__} failed on {args}")
+
+
+def extract():
+    tpl_dir = L10N / "templates"
+    po_dir = L10N / LOCALE
+    tpl_dir.mkdir(exist_ok=True)
+    po_dir.mkdir(exist_ok=True)
+    for page in PAGES:
+        stem = page[:-5]
+        pot = tpl_dir / f"{stem}.pot"
+        po = po_dir / f"{stem}.po"
+        pot.unlink(missing_ok=True)
+        # Relative input path keeps source references short and the same on every machine.
+        # --keepcomments carries data-translate-comment notes through to the translator.
+        run(html2po, "--pot", "--keepcomments", "--progress=none", page, pot)
+        if not pot.exists():
+            sys.exit(f"Could not parse {page}: fix the HTML error reported above, then run extract again.")
+        args = ["--progress=none", pot, po]
+        if po.exists():
+            # Merge: keeps existing translations, marks changed source as fuzzy, adds new strings.
+            tmp = po.with_name(f"{stem}.old.po")
+            po.replace(tmp)
+            args += ["-t", tmp]
+            run(pot2po, *args)
+            tmp.unlink()
+        else:
+            run(pot2po, *args)
+        store = postore.pofile.parsefile(str(po))
+        store.updateheader(add=True, Language=LOCALE, Project_Id_Version="ericasaffron.com")
+        store.savefile(str(po))
+    print(f"Extracted {len(PAGES)} pages -> l10n/templates/*.pot, l10n/{LOCALE}/*.po")
+
+
+def localise_paths(html, page, locale):
+    """Fix up a translated page that lives one folder down (/ja/)."""
+    html = re.sub(r'<html lang="[^"]*"', f'<html lang="{locale}"', html, count=1)
+    # Shared assets live at the site root.
+    html = re.sub(r'((?:href|src)=")((?:css|images|js)/)', r"\1../\2", html)
+    html = re.sub(r"(url\(['\"]?)(images/)", r"\1../\2", html)
+    # The language switcher points back to the English page.
+    html = re.sub(
+        r'<a class="lang-switch"[^>]*>.*?</a>',
+        f'<a class="lang-switch" href="../{page}" hreflang="en" lang="en">English</a>',
+        html,
+        flags=re.S,
+    )
+    return html
+
+
+def build(po_dir=None, out_dir=None, locale=LOCALE):
+    po_dir = po_dir or L10N / LOCALE
+    out_dir = out_dir or ROOT / LOCALE
+    out_dir.mkdir(exist_ok=True)
+    for page in PAGES:
+        po = po_dir / f"{page[:-5]}.po"
+        if not po.exists():
+            sys.exit(f"Missing {po}. Run extract first.")
+        out = out_dir / page
+        # Untranslated strings fall back to English, so a partial build never has holes.
+        run(po2html, "--progress=none", "-t", ROOT / page, po, out)
+        out.write_text(localise_paths(out.read_text(encoding="utf-8"), page, locale), encoding="utf-8")
+    print(f"Built {len(PAGES)} pages -> {out_dir.relative_to(ROOT)}/")
+
+
+def stats():
+    run(pocount, "--short-words", *sorted((L10N / LOCALE).glob("*.po")))
+
+
+ACCENTS = str.maketrans(
+    "AaCcEeIiNnOoSsUuYyZz",
+    "ÅåÇçÉéÎîÑñÖöŠšÛûÝýŽž",
+)
+
+
+def pseudo_text(text):
+    """Accent letters outside tags, {placeholders} and &entities;, then bracket the result.
+    Brackets show truncation; the CJK suffix tests Japanese fonts and line height."""
+    parts = re.split(r"(<[^>]+>|\{[^}]*\}|&\w+;)", text)
+    return "［" + "".join(p if i % 2 else p.translate(ACCENTS) for i, p in enumerate(parts)) + " 日本語］"
+
+
+def pseudo():
+    """Pseudo-localisation: build /qps/ with every translatable string marked.
+    Anything still in plain English there is hard-coded and won't get translated."""
+    pdir = L10N / "pseudo"
+    pdir.mkdir(exist_ok=True)
+    for pot in sorted((L10N / "templates").glob("*.pot")):
+        store = postore.pofile.parsefile(str(pot))
+        for unit in store.units:
+            if unit.isheader() or not unit.source:
+                continue
+            unit.target = "qps-ploc" if unit.source == "en" else pseudo_text(unit.source)
+        store.savefile(str(pdir / f"{pot.stem}.po"))
+    build(pdir, ROOT / "qps", locale="qps-ploc")
+
+
+if __name__ == "__main__":
+    commands = {"extract": extract, "build": build, "stats": stats, "pseudo": pseudo}
+    if len(sys.argv) != 2 or sys.argv[1] not in commands:
+        sys.exit(__doc__)
+    os.chdir(ROOT)
+    commands[sys.argv[1]]()

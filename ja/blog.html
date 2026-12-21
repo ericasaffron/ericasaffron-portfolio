@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Erica Saffron</title>
+  <meta name="description" content="Articles by Erica Saffron, UX Designer and Researcher, on Medium.">
+  <link rel="alternate" hreflang="en" href="https://ericasaffron.com/blog.html">
+  <link rel="alternate" hreflang="ja" href="https://ericasaffron.com/ja/blog.html">
+  <link rel="alternate" hreflang="x-default" href="https://ericasaffron.com/blog.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .blog-meta {
+      font-size: 12px;
+      color: var(--gray-400);
+      margin-bottom: 8px;
+    }
+
+    .blog-state {
+      padding: 40px 0;
+      text-align: center;
+      color: var(--gray-600);
+      font-size: 14px;
+    }
+
+    .blog-state[hidden] { display: none; }
+
+    .blog-skeleton {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 24px;
+    }
+
+    .blog-skeleton__card {
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .blog-skeleton__thumb {
+      aspect-ratio: 16 / 9;
+      background: var(--gray-100);
+      animation: blog-pulse 1.4s ease-in-out infinite;
+    }
+
+    .blog-skeleton__body { padding: 20px 24px 24px; }
+
+    .blog-skeleton__line {
+      height: 12px;
+      border-radius: 4px;
+      background: var(--gray-100);
+      animation: blog-pulse 1.4s ease-in-out infinite;
+      margin-bottom: 10px;
+    }
+
+    .blog-skeleton__line:last-child { width: 60%; }
+
+    @keyframes blog-pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+  </style>
+</head>
+<body>
+  <div><a href="#main" class="skip-link">Skip to main content</a></div>
+
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Erica Saffron home">
+        <img src="../images/logo-black.jpg" alt="Erica Saffron" style="width:40px;height:40px;border-radius:999px;object-fit:cover;display:block;">
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Case studies</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav__lang" data-translate-ignore><a class="lang-switch" href="../blog.html" hreflang="en" lang="en">English</a></li>
+      </ul>
+      <button class="nav__toggle" id="navToggle" type="button" aria-label="Open navigation menu" data-label-close="Close navigation menu" aria-controls="navLinks" aria-expanded="false" aria-haspopup="true">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <section class="portfolio-hero">
+      <div class="container">
+        <h1>Blog</h1>
+        <p>Thoughts on UX, research, and design — cross-posted from my Medium page.</p>
+        <div style="margin-top:20px;">
+          <a href="https://medium.com/@ericasaffron" target="_blank" rel="noopener" class="btn btn--outline">Read on Medium →</a>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding: 0 0 80px;">
+      <div class="container">
+
+        <div class="blog-skeleton" id="blogSkeleton" aria-hidden="true">
+          <div class="blog-skeleton__card">
+            <div class="blog-skeleton__thumb"></div>
+            <div class="blog-skeleton__body">
+              <div class="blog-skeleton__line"></div>
+              <div class="blog-skeleton__line"></div>
+              <div class="blog-skeleton__line"></div>
+            </div>
+          </div>
+          <div class="blog-skeleton__card">
+            <div class="blog-skeleton__thumb"></div>
+            <div class="blog-skeleton__body">
+              <div class="blog-skeleton__line"></div>
+              <div class="blog-skeleton__line"></div>
+              <div class="blog-skeleton__line"></div>
+            </div>
+          </div>
+          <div class="blog-skeleton__card">
+            <div class="blog-skeleton__thumb"></div>
+            <div class="blog-skeleton__body">
+              <div class="blog-skeleton__line"></div>
+              <div class="blog-skeleton__line"></div>
+              <div class="blog-skeleton__line"></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="blog-state" id="blogError" hidden>
+          Couldn't load articles right now — you can still read them directly on <a href="https://medium.com/@ericasaffron" target="_blank" rel="noopener" style="text-decoration:underline;">Medium ↗</a>.
+        </p>
+
+        <p class="blog-state" id="blogEmpty" hidden>No articles published yet — check back soon.</p>
+
+        <div class="projects-grid" id="blogGrid"></div>
+        <p id="blogReadLabel" hidden data-translate-comment="Link text on each article card. The articles themselves are in English.">Read on Medium ↗</p>
+
+      </div>
+    </section>
+
+    <div class="footer-cta">
+      <div class="container">
+        <h2 class="footer-cta__heading">Let's create your<br>next big idea.</h2>
+        <a href="https://calendly.com/ericasaffron/initial-consultation" target="_blank" rel="noopener" class="btn btn--primary">Schedule a call →</a>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="footer__inner">
+      <nav class="footer__nav">
+        <a href="index.html">Home</a> <a href="portfolio.html">Case studies</a> <a href="blog.html">Blog</a> <a href="about.html">About</a> <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer__copy">© 2026 Erica Saffron</p>
+    </div>
+  </footer>
+
+  <script src="../js/nav.js"></script>
+  <script>
+    (function () {
+      var MEDIUM_FEED = 'https://medium.com/feed/@ericasaffron';
+      var API_URL = 'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(MEDIUM_FEED);
+      var MAX_ARTICLES = 9;
+
+      var skeleton = document.getElementById('blogSkeleton');
+      var errorState = document.getElementById('blogError');
+      var emptyState = document.getElementById('blogEmpty');
+      var grid = document.getElementById('blogGrid');
+
+      function stripHtml(html) {
+        var doc = document.createElement('div');
+        doc.innerHTML = html || '';
+        return doc.textContent || doc.innerText || '';
+      }
+
+      function firstImageSrc(html) {
+        var doc = document.createElement('div');
+        doc.innerHTML = html || '';
+        var img = doc.querySelector('img');
+        return img ? img.getAttribute('src') : '';
+      }
+
+      function isHttpUrl(value) {
+        try {
+          var u = new URL(value, window.location.href);
+          return u.protocol === 'http:' || u.protocol === 'https:';
+        } catch (e) {
+          return false;
+        }
+      }
+
+      function formatDate(dateStr) {
+        var d = new Date(dateStr);
+        if (isNaN(d.getTime())) return '';
+        // Format dates for the page's language: 21 Dec 2026 in English, 2026年12月21日 in Japanese.
+        var lang = document.documentElement.lang;
+        return d.toLocaleDateString(lang === 'en' ? 'en-GB' : lang, { day: 'numeric', month: 'short', year: 'numeric' });
+      }
+
+      function buildCard(item) {
+        var card = document.createElement('a');
+        card.href = item.link;
+        card.target = '_blank';
+        card.rel = 'noopener';
+        card.className = 'project-card';
+
+        var thumb = document.createElement('div');
+        thumb.className = 'project-card__thumb';
+        thumb.style.background = 'var(--gray-100)';
+
+        var thumbSrc = item.thumbnail && isHttpUrl(item.thumbnail) ? item.thumbnail : firstImageSrc(item.description);
+        if (thumbSrc && isHttpUrl(thumbSrc)) {
+          var img = document.createElement('img');
+          img.src = thumbSrc;
+          img.alt = '';
+          img.loading = 'lazy';
+          img.onerror = function () { this.style.display = 'none'; };
+          thumb.appendChild(img);
+        }
+        card.appendChild(thumb);
+
+        var body = document.createElement('div');
+        body.className = 'project-card__body';
+
+        if (item.categories && item.categories.length) {
+          var tagGroup = document.createElement('div');
+          tagGroup.className = 'tag-group';
+          tagGroup.style.marginBottom = '10px';
+          item.categories.slice(0, 2).forEach(function (cat) {
+            var tag = document.createElement('span');
+            tag.className = 'tag';
+            tag.textContent = cat;
+            tagGroup.appendChild(tag);
+          });
+          body.appendChild(tagGroup);
+        }
+
+        var title = document.createElement('div');
+        title.className = 'project-card__title';
+        title.textContent = item.title || '';
+        body.appendChild(title);
+
+        var dateStr = formatDate(item.pubDate);
+        if (dateStr) {
+          var meta = document.createElement('div');
+          meta.className = 'blog-meta';
+          meta.textContent = dateStr;
+          body.appendChild(meta);
+        }
+
+        var excerptText = stripHtml(item.description).trim();
+        if (excerptText.length > 150) excerptText = excerptText.slice(0, 150).trim() + '…';
+        var excerpt = document.createElement('p');
+        excerpt.style.fontSize = '14px';
+        excerpt.style.color = 'var(--gray-600)';
+        excerpt.style.lineHeight = '1.6';
+        excerpt.textContent = excerptText;
+        body.appendChild(excerpt);
+
+        var arrow = document.createElement('div');
+        arrow.className = 'project-card__arrow';
+        arrow.textContent = document.getElementById('blogReadLabel').textContent.trim();
+        body.appendChild(arrow);
+
+        card.appendChild(body);
+        return card;
+      }
+
+      fetch(API_URL)
+        .then(function (res) {
+          if (!res.ok) throw new Error('Network response was not ok');
+          return res.json();
+        })
+        .then(function (data) {
+          skeleton.hidden = true;
+          skeleton.style.display = 'none';
+
+          if (data.status !== 'ok' || !data.items || !data.items.length) {
+            emptyState.hidden = false;
+            return;
+          }
+
+          data.items.slice(0, MAX_ARTICLES).forEach(function (item) {
+            grid.appendChild(buildCard(item));
+          });
+        })
+        .catch(function () {
+          skeleton.hidden = true;
+          skeleton.style.display = 'none';
+          errorState.hidden = false;
+        });
+    })();
+  </script>
+</body>
+</html>

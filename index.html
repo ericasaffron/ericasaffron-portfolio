@@ -5,13 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Erica Saffron | UX Designer & Researcher</title>
   <meta name="description" content="UX Designer and Researcher based in Brighton, specialising in human-centred design, interaction design, and user research.">
+  <link rel="alternate" hreflang="en" href="https://ericasaffron.com/">
+  <link rel="alternate" hreflang="ja" href="https://ericasaffron.com/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://ericasaffron.com/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a href="#main" class="skip-link">Skip to main content</a>
+  <div><a href="#main" class="skip-link">Skip to main content</a></div>
 
   <!-- NAV -->
   <nav class="nav">
@@ -25,8 +28,9 @@
         <li><a href="blog.html">Blog</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
+        <li class="nav__lang" data-translate-ignore><a class="lang-switch" href="ja/index.html" hreflang="ja" lang="ja">日本語</a></li>
       </ul>
-      <button class="nav__toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-controls="navLinks" aria-expanded="false" aria-haspopup="true">
+      <button class="nav__toggle" id="navToggle" type="button" aria-label="Open navigation menu" data-label-close="Close navigation menu" aria-controls="navLinks" aria-expanded="false" aria-haspopup="true">
         <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
       </button>
     </div>
@@ -47,9 +51,9 @@
           <a href="portfolio.html" class="btn btn--primary">View my work →</a>
         </div>
         <div class="home-hero__social">
-          <a href="https://www.linkedin.com/in/erica-saffron" target="_blank" rel="noopener" aria-label="LinkedIn (opens in new tab)">LinkedIn</a>
-          <a href="https://www.artstation.com/ericasaffron" target="_blank" rel="noopener" aria-label="ArtStation (opens in new tab)">ArtStation</a>
-          <a href="https://github.com/ericasaffron" target="_blank" rel="noopener" aria-label="GitHub (opens in new tab)">GitHub</a>
+          <a href="https://www.linkedin.com/in/erica-saffron" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in new tab)</span></a>
+          <a href="https://www.artstation.com/ericasaffron" target="_blank" rel="noopener">ArtStation<span class="visually-hidden"> (opens in new tab)</span></a>
+          <a href="https://github.com/ericasaffron" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (opens in new tab)</span></a>
         </div>
       </div>
     </section>
@@ -57,27 +61,6 @@
     <!-- MARQUEE -->
     <div class="marquee-wrap">
       <div class="marquee-track" aria-hidden="true">
-        <span class="dot">User Research</span>
-        <span class="dot">Interaction Design</span>
-        <span class="dot">Information Architecture</span>
-        <span class="dot">Participatory Design</span>
-        <span class="dot">Prototyping</span>
-        <span class="dot">Wireframing</span>
-        <span class="dot">Usability Testing</span>
-        <span class="dot">User Research</span>
-        <span class="dot">Interaction Design</span>
-        <span class="dot">Information Architecture</span>
-        <span class="dot">Participatory Design</span>
-        <span class="dot">Prototyping</span>
-        <span class="dot">Wireframing</span>
-        <span class="dot">Usability Testing</span>
-        <span class="dot">User Research</span>
-        <span class="dot">Interaction Design</span>
-        <span class="dot">Information Architecture</span>
-        <span class="dot">Participatory Design</span>
-        <span class="dot">Prototyping</span>
-        <span class="dot">Wireframing</span>
-        <span class="dot">Usability Testing</span>
         <span class="dot">User Research</span>
         <span class="dot">Interaction Design</span>
         <span class="dot">Information Architecture</span>
@@ -322,5 +305,15 @@
   </footer>
 
   <script src="js/nav.js"></script>
+  <script>
+    // The marquee terms are written once (so they're translated once) and repeated here.
+    // The animation scrolls by 25%, so it needs four identical copies.
+    (function () {
+      var track = document.querySelector('.marquee-track');
+      if (!track) return;
+      var terms = track.innerHTML;
+      track.innerHTML = terms + terms + terms + terms;
+    })();
+  </script>
 </body>
 </html>

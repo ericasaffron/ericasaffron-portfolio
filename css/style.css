@@ -1368,3 +1368,61 @@ footer {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ------------------------------------------
+   LOCALISATION
+------------------------------------------ */
+
+/* Text for screen readers only */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Language switcher: set apart from the page links */
+.nav__lang {
+  padding-left: 12px;
+  border-left: 1px solid var(--gray-200);
+}
+
+.nav--compact .nav__links.open .nav__lang {
+  padding-left: 0;
+  border-left: 0;
+}
+
+/* Japanese typography (/ja/ pages have <html lang="ja">).
+   Inter stays first so Latin text matches the English site; Japanese characters
+   fall through to the system's Japanese font. */
+html:lang(ja) {
+  --font-sans: 'Inter', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP',
+               'Yu Gothic UI', 'Yu Gothic', Meiryo, sans-serif;
+  line-break: strict;         /* Japanese line-breaking rules (kinsoku) */
+  overflow-wrap: anywhere;
+}
+
+html:lang(ja) body {
+  line-height: 1.8;           /* Japanese text needs more leading than Latin */
+}
+
+/* Negative tracking makes Japanese characters collide. auto-phrase keeps words
+   together when headings wrap (supported in Chromium; other browsers ignore it). */
+html:lang(ja) :is(.t-display, .t-h1, .t-h2, .t-h3, .nav__logo, .project-card__title,
+                  .footer-cta__heading, .cs-hero h1, .cs-section h2, .stat__value,
+                  .hero h1, .home-hero h1, .home-hero h1 em, .home-hero__tagline) {
+  letter-spacing: normal;
+  word-break: auto-phrase;
+  line-height: 1.4;
+}
+
+/* Japanese has no true italics, so emphasis uses weight */
+html:lang(ja) em {
+  font-style: normal;
+  font-weight: 700;
+}

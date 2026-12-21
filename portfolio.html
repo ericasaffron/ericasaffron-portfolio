@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Case Studies | Erica Saffron</title>
   <meta name="description" content="UX research and design case studies by Erica Saffron, covering participatory design, information architecture, interaction design, and more.">
+  <link rel="alternate" hreflang="en" href="https://ericasaffron.com/portfolio.html">
+  <link rel="alternate" hreflang="ja" href="https://ericasaffron.com/ja/portfolio.html">
+  <link rel="alternate" hreflang="x-default" href="https://ericasaffron.com/portfolio.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -15,7 +18,7 @@
   </style>
 </head>
 <body>
-  <a href="#main" class="skip-link">Skip to main content</a>
+  <div><a href="#main" class="skip-link">Skip to main content</a></div>
 
   <nav class="nav">
     <div class="nav__inner">
@@ -28,8 +31,9 @@
         <li><a href="blog.html">Blog</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
+        <li class="nav__lang" data-translate-ignore><a class="lang-switch" href="ja/portfolio.html" hreflang="ja" lang="ja">日本語</a></li>
       </ul>
-      <button class="nav__toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-controls="navLinks" aria-expanded="false" aria-haspopup="true">
+      <button class="nav__toggle" id="navToggle" type="button" aria-label="Open navigation menu" data-label-close="Close navigation menu" aria-controls="navLinks" aria-expanded="false" aria-haspopup="true">
         <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
       </button>
     </div>

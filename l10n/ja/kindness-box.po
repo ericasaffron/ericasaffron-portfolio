@@ -1,0 +1,905 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ericasaffron.com\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 15:10+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Translate Toolkit 3.17.5\n"
+
+#: kindness-box.html%2Bhtml[lang]:2-1
+msgid "en"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.head.title:6-1
+msgid "The Kindness Box | Erica Saffron"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.head.meta[content]:7-1
+msgid ""
+"A team interaction design project designing an interactive vending machine "
+"for kindness at King's Cross station."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.div:145-3
+msgid "Skip to main content"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.nav.div.a[aria-label]:149-7
+msgid "Erica Saffron home"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.nav.div.a.img[alt]:150-9
+msgid "Erica Saffron"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.nav.div.ul.li:153-9
+msgctxt "kindness-box.html+navLinks.li:1-2"
+msgid "Home"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.nav.div.ul.li:154-9
+msgctxt "kindness-box.html+navLinks.li:2-2"
+msgid "Case studies"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.nav.div.ul.li:155-9
+msgctxt "kindness-box.html+navLinks.li:3-2"
+msgid "Blog"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.nav.div.ul.li:156-9
+msgctxt "kindness-box.html+navLinks.li:4-2"
+msgid "About"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.nav.div.ul.li:157-9
+msgctxt "kindness-box.html+navLinks.li:5-2"
+msgid "Contact"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.nav.div.ul:157-47
+msgid "日本語"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.nav.div.button[aria-label]:160-7
+msgid "Open navigation menu"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.nav.div.button[data-label-close]:160-7
+msgid "Close navigation menu"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div:168-3
+msgid "All case studies"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:172-9
+msgid ""
+"<span class=\"tag\">Interaction Design</span> <span class=\"tag\">User "
+"Research</span> <span class=\"tag\">Prototyping</span> <span class=\"tag\">"
+"Service Design</span>"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.h1:178-9
+msgid "The Kindness Box"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.p:179-9
+msgid ""
+"A team interaction design project exploring how King's Cross Station could "
+"become a site of human connection through field research, iterative "
+"prototyping, and a high-fidelity interactive vending machine concept."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.img[alt]:181-11
+msgctxt "kindness-box.html+main.div.div.div.div.img:15-10[alt]"
+msgid "Erica Saffron"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:185-9
+msgid ""
+"<span class=\"meta-label\">Role</span><span class=\"meta-value\">UX "
+"Researcher</span>"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:186-9
+msgid ""
+"<span class=\"meta-label\">Context</span><span class=\"meta-value\">INM452 "
+"MSc HCID, Interaction Design module</span>"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:187-9
+msgid ""
+"<span class=\"meta-label\">Team</span><span class=\"meta-value\">Erica "
+"Saffron, Sriram Venkitachalam, Iriani Amirudin, Karen Leung</span>"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:188-9
+msgid ""
+"<span class=\"meta-label\">Output</span><span class=\"meta-value\">High-"
+"fidelity prototype + poster</span>"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:189-9
+msgid ""
+"<span class=\"meta-label\">Location</span><span class=\"meta-value\">King's "
+"Cross Station, London</span>"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:197-7
+msgid "Overview"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.p:198-7
+msgid ""
+"We were tasked with designing a creative, interactive digital technology "
+"that enhances visitor experience in an open-air public space by enabling an "
+"\"act of kindness.\" We chose King's Cross Station, a major transport hub "
+"drawing travellers and commuters from across the UK and Europe, precisely "
+"because its diverse, transitory crowd made it both a challenging and "
+"meaningful context for kindness."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:200-27
+msgid "Interviews"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:200-67
+msgid "15"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:200-99
+msgid "Travellers, commuters, staff &amp; homeless individuals"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:201-27
+msgctxt "kindness-box.html+main.div.div.div.div.div:35-26"
+msgid "Personas"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:201-65
+msgctxt "kindness-box.html+main.div.div.div.div.div:35-64"
+msgid "2"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:201-96
+msgid "A giver and a receiver of kindness"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:202-27
+msgctxt "kindness-box.html+main.div.div.div.div.div:36-26"
+msgid "User journeys"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:202-70
+msgid "4"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:202-101
+msgid "Existing (×2) and future (×2) mapped"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:203-27
+msgid "Prototype stages"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:203-73
+msgctxt "kindness-box.html+main.div.div.div.div.div:37-72"
+msgid "2"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:203-104
+msgid "Cardboard → high-fidelity 3D"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:206-34
+msgid "Research report"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:206-86
+msgid "Full written report covering all phases"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:207-34
+msgctxt "kindness-box.html+main.div.div.div.div.div:41-33"
+msgid "Personas"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:207-79
+msgid "Helen (giver) and John (receiver)"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:208-34
+msgctxt "kindness-box.html+main.div.div.div.div.div:42-33"
+msgid "User journeys"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:208-84
+msgid "Before and after Kindness Box interaction"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:209-34
+msgid "Hi-fi prototype"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:209-86
+msgid "Full interaction flow for the vending machine"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:210-34
+msgid "Poster"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:210-77
+msgid "On-site communications piece"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:215-7
+msgid "The research challenge"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.p:216-7
+msgid ""
+"King's Cross is one of London's busiest transport hubs, a place most people "
+"pass through rather than stay in. Our research question was: how can an "
+"interactive technology make kindness feel possible, easy, and meaningful in "
+"a space defined by movement and anonymity?"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.p:217-7
+msgid ""
+"Before we could answer that, we needed to understand what kindness meant to "
+"the people who actually used this space, and whether they even associated "
+"King's Cross with it at all."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:219-9
+msgid "Key finding from interviews"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.p:220-9
+msgid ""
+"Participants found it difficult to connect the concept of kindness to King's "
+"Cross specifically. The station felt cold and impersonal to many. This told "
+"us our design would need to do more than provide a mechanism for kindness. "
+"It would also need to make the space itself feel like a more inviting "
+"context for it."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:225-7
+msgid "User research &amp; personas"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.p:226-7
+msgid ""
+"We conducted observational visits to King's Cross at various times and days, "
+"then interviewed 15 people including travellers, commuters, station "
+"employees, homeless individuals, and tourists. The interviews surfaced two "
+"distinct user needs that shaped all subsequent design decisions."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:230-37
+msgid "Helen Sharpe persona portrait"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:231-11
+msgid "Helen Sharpe, 70"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:232-11
+msgid "Travel writer · London · the giver"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:235-11
+msgid ""
+"\"Kindness means the whole world. It's about being good to one another, and "
+"thinking about how other people feel.\""
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:237-38
+msgctxt "kindness-box.html+main.div.div.div.div.div.div.div:71-37"
+msgid "Goals"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:237-84
+msgid "Help someone in need"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:237-113
+msgid "Have a positive commute"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:237-145
+msgid "Brighten someone's day"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:238-38
+msgctxt "kindness-box.html+main.div.div.div.div.div.div.div:72-37"
+msgid "Frustrations"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:238-91
+msgid "People ignoring those in need"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:238-129
+msgid "Station feels cold &amp; impersonal"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:238-173
+msgid "Overwhelmed in rush hour"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:243-7
+msgid "Opportunity: Helen"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.p:244-9
+msgid ""
+"People like Helen see someone in need of kindness but don't know how to "
+"engage. How can it be easier to give? How can kindness become a significant, "
+"visible presence in what feels like an impersonal, transitory place?"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:248-37
+msgid "John Heading persona portrait"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:249-11
+msgid "John Heading, 35"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:250-11
+msgid "Accounts manager · Brighton · the receiver"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:253-11
+msgid ""
+"\"There's not much kindness around King's Cross. Smiling isn't difficult, is "
+"it? Maybe a hello would be nice.\""
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:255-38
+msgctxt "kindness-box.html+main.div.div.div.div.div.div.div:89-37"
+msgid "Goals"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:255-84
+msgid "Stress-free journey home"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:255-117
+msgid "Decompress after work"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:255-147
+msgid "Memorable family visits"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:256-38
+msgctxt "kindness-box.html+main.div.div.div.div.div.div.div:90-37"
+msgid "Frustrations"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:256-91
+msgid "People rushing and being rude"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:256-129
+msgid "Feeling alone at the station"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:256-166
+msgid "King's Cross feeling transitory"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:262-9
+msgid "Opportunity: John"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.p:263-9
+msgid ""
+"A large number of people would benefit from a warm presence at the station. "
+"How can warmth be spread outward? How can kindness become more than an "
+"occasional random act, and feel like part of the character of the space?"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:268-7
+msgid "Existing user journeys"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.p:269-7
+msgid ""
+"Before designing any solution, we mapped the existing journeys of both "
+"personas through King's Cross, tracking not just tasks but emotions at each "
+"stage. Both journeys end with missed opportunity: Helen wanting to help "
+"someone but not knowing how; John arriving home deflated after an encounter "
+"with a rude stranger."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.p:270-7
+msgid ""
+"These emotional arcs gave us concrete design targets: the Kindness Box "
+"needed to intervene at the \"waiting in King's Cross\" phase, the moment of "
+"emotional low, and transform it into a high point."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:274-62
+msgid "Helen's existing user journey through King's Cross"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:277-11
+msgid "Helen Sharpe, the giver"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:278-11
+msgid "Existing journey: wants to help, no outlet to do so"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:283-62
+msgid "John's existing user journey through King's Cross"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:286-11
+msgid "John Heading, the receiver"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:287-11
+msgid "Existing journey: deflated after a rude encounter at the station"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:293-7
+msgid "Conceptual design: the cardboard prototype"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.p:294-7
+msgid ""
+"Rather than jumping straight to screens, we built a rough cardboard "
+"prototype from two corrugated boxes assembled to resemble a vending machine. "
+"We placed it at various locations around King's Cross and its surroundings, "
+"observing how passers-by reacted. The prototype posed two questions in "
+"writing:"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.p:296-9
+msgid ""
+"1. \"If there was a vending machine for kindness at King's Cross, what would "
+"you take from it?\""
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.p:297-9
+msgid ""
+"2. \"If there was a vending machine for kindness at King's Cross, what would "
+"you give to it?\""
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.p:299-7
+msgid ""
+"Responses included smiles and hugs, dancing, hot coffee, and favours, which "
+"directly seeded the four kindness categories in the final design: Positive "
+"Affirmations, Food &amp; Drink, Entertainment, and Donate to Charity."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:301-9
+msgid "What the prototype told us"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.p:302-9
+msgid ""
+"People engaged most readily when given a simple, low-commitment prompt. The "
+"cardboard box removed the social friction of approaching a stranger, since a "
+"machine felt safer and more anonymous than a person. This validated the "
+"vending machine format as the right interaction model."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.figure.img[alt]:305-9
+msgid ""
+"Cardboard vending machine prototype for the Kindness Box, placed at King's "
+"Cross"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:310-7
+msgid "Future user journeys"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.p:311-7
+msgid ""
+"With the concept validated, we mapped how Helen and John's journeys would "
+"change with the Kindness Box present. Both journeys now end with a rising "
+"emotional arc, a significant reversal from the existing journeys."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.h3:313-7
+msgid "Helen's journey: giving kindness"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:315-33
+msgctxt "kindness-box.html+main.div.div.div.div.div:149-32"
+msgid "Phase 1"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:315-69
+msgctxt "kindness-box.html+main.div.div.div.div.div:149-68"
+msgid "Approaching"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:315-111
+msgid ""
+"She spots the Box near tickets. The stickers about kindness make her curious."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:316-33
+msgctxt "kindness-box.html+main.div.div.div.div.div:150-32"
+msgid "Phase 2"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:316-69
+msgctxt "kindness-box.html+main.div.div.div.div.div:150-68"
+msgid "Initial interaction"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:316-119
+msgid ""
+"The Box greets her and gives the option to give or take. She chooses to give."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:317-33
+msgctxt "kindness-box.html+main.div.div.div.div.div:151-32"
+msgid "Phase 3"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:317-69
+msgid "Choosing a form"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:317-115
+msgid ""
+"Shown four types of kindness. She explores Positive Affirmation and Personal "
+"Postcard before choosing video."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:318-33
+msgctxt "kindness-box.html+main.div.div.div.div.div:152-32"
+msgid "Phase 4"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:318-69
+msgid "Recording her message"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:318-121
+msgid "She records \"You are loved, take care of yourself\" and submits."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:319-33
+msgctxt "kindness-box.html+main.div.div.div.div.div:153-32"
+msgid "Phase 5"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:319-69
+msgctxt "kindness-box.html+main.div.div.div.div.div:153-68"
+msgid "Final interaction"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:319-117
+msgid ""
+"A QR code is printed. The Box shows how many people have shared kindness "
+"today. She leaves happy."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:323-62
+msgid "Helen's future user journey with the Kindness Box"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:326-11
+msgid "Helen Sharpe, giving kindness"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:327-11
+msgid "Future journey: spots the Box, records a video message, leaves happy"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.h3:331-7
+msgid "John's journey: receiving kindness"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:333-33
+msgctxt "kindness-box.html+main.div.div.div.div.div:167-32"
+msgid "Phase 1"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:333-69
+msgctxt "kindness-box.html+main.div.div.div.div.div:167-68"
+msgid "Approaching"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:333-111
+msgid ""
+"The motion sensor detects him. Animations and quotes catch his eye as he "
+"walks toward the platform."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:334-33
+msgctxt "kindness-box.html+main.div.div.div.div.div:168-32"
+msgid "Phase 2"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:334-69
+msgctxt "kindness-box.html+main.div.div.div.div.div:168-68"
+msgid "Initial interaction"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:334-119
+msgid "He chooses Entertainment, since he's not in the mood to give today."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:335-33
+msgctxt "kindness-box.html+main.div.div.div.div.div:169-32"
+msgid "Phase 3"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:335-69
+msgid "Taking kindness"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:335-115
+msgid "Shown Song, Jokes, Book, Surprise me! He clicks \"Surprise me!\""
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:336-33
+msgctxt "kindness-box.html+main.div.div.div.div.div:170-32"
+msgid "Phase 4"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:336-69
+msgid "Receiving a book"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:336-116
+msgid "He receives \"You, Me and Empathy\", donated by another user."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:337-33
+msgctxt "kindness-box.html+main.div.div.div.div.div:171-32"
+msgid "Phase 5"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:337-69
+msgctxt "kindness-box.html+main.div.div.div.div.div:171-68"
+msgid "Final interaction"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:337-117
+msgid ""
+"The Box tells him the book was donated by someone wanting to share kindness. "
+"He considers being a giver next time."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:341-62
+msgid "John's future user journey with the Kindness Box"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:344-11
+msgid "John Heading, receiving kindness"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:345-11
+msgid "Future journey: receives a donated book, considers becoming a giver"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:351-7
+msgid "Detailed design: the high-fidelity prototype"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.p:352-7
+msgid ""
+"Moving from cardboard to a fully realised concept, we created a high-"
+"fidelity prototype and 3D visualisation of the Kindness Box as it would "
+"appear on-site at King's Cross. The machine is a tall, iridescent "
+"holographic kiosk, visually distinctive enough to stop people in a busy "
+"station, but not intimidating."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.figure.img[alt]:354-9
+msgctxt "kindness-box.html+main.div.div.figure.img:188-8[alt]"
+msgid "High-fidelity prototype visualisation of the Kindness Box"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:357-33
+msgid "Large display screen"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:357-84
+msgid ""
+"Shows animated content, quotes, and affirmations. Motion-sensor triggered to "
+"engage passersby before they approach."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:358-33
+msgid "Give or take kindness"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:358-85
+msgid ""
+"The core binary choice that branches into four categories: Positive "
+"Affirmation, Food &amp; Drink, Entertainment, Donate to Charity."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:359-33
+msgid "Multi-format input"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:359-82
+msgid ""
+"Givers can share kindness as text, audio, video, or a personal postcard, "
+"lowering the barrier to participation."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:360-33
+msgid "QR code sharing"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:360-79
+msgid ""
+"Messages are printed as a QR code to take home and share. Community impact "
+"counter shows how many people have engaged."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:361-33
+msgid "Floor stickers"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:361-78
+msgid ""
+"\"Hey.\" \"How are you?\" \"Do you have some time for kindness?\" Physical "
+"stickers lead people toward the Box and prime them before they arrive."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:362-33
+msgid "On-site poster"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:362-78
+msgid ""
+"An illustrative poster explaining the concept, how to interact, and what "
+"kinds of kindness are available."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.figure.img[alt]:365-9
+msgctxt "kindness-box.html+main.div.div.figure.img:199-8[alt]"
+msgid "High-fidelity prototype visualisation of the Kindness Box"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div:367-7
+msgid "View interactive Figma prototype ↗"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:373-7
+msgid "What I learned"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:376-11
+msgid "On designing for emotional context, not just task completion"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:377-11
+msgid ""
+"The most important insight from our user journeys wasn't about features. It "
+"was about timing. The Kindness Box needed to appear at a moment of emotional "
+"low, not just as a passive fixture. The motion sensor and floor stickers "
+"exist to intercept people before they've fully disengaged from the space."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:380-11
+msgid "On the value of low-fidelity field prototyping"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:381-11
+msgid ""
+"The cardboard box placed at King's Cross generated more actionable data than "
+"any interview question could have. Real people in the real space, reacting "
+"spontaneously, told us what kindness meant to them in a way that no studio "
+"session replicates. It also validated the vending machine metaphor, which "
+"could have felt gimmicky, as genuinely resonant with how people thought "
+"about the exchange."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:384-11
+msgid "On designing for both sides of an interaction"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:385-11
+msgid ""
+"Designing for a \"giver\" and a \"receiver\" simultaneously created "
+"productive tension throughout the project. Every feature had to work for "
+"Helen, who wanted to do something meaningful, and for John, who was depleted "
+"and needed a low-effort path to receiving warmth. The four kindness "
+"categories emerged directly from holding both user needs in parallel."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:388-11
+msgid "On making kindness feel appropriate in a public space"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:389-11
+msgid ""
+"Participants struggled to associate kindness with King's Cross. The design "
+"response was to create an artefact that physically embodies warmth: the "
+"iridescent holographic aesthetic, the \"Hey.\" on the front, the floor "
+"stickers that address you directly. The Box needed to transform the "
+"emotional character of the space before anyone even touched it."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:395-7
+msgid "Skills demonstrated"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.main.div.div.div:396-7
+msgid ""
+"<span class=\"skill-tag\">Field observation</span> <span class=\"skill-tag\">"
+"User interviews</span> <span class=\"skill-tag\">Persona creation</span> "
+"<span class=\"skill-tag\">Emotional journey mapping</span> <span "
+"class=\"skill-tag\">Conceptual prototyping</span> <span class=\"skill-tag\">"
+"Hi-fi prototyping</span> <span class=\"skill-tag\">Interaction design</span> "
+"<span class=\"skill-tag\">Service design</span> <span class=\"skill-tag\">"
+"Research synthesis</span> <span class=\"skill-tag\">Team collaboration</span>"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.div.div[aria-label]:414-3
+msgid "Expanded image preview"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.div.div.div:418-5
+msgid "Tap to zoom · Pinch to zoom · Drag to pan · Esc to close"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.div.div.div.button[aria-label]:420-7
+msgid "Close image preview"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.div.div.div.button:420-7
+msgid "Close"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.footer.div.div.h2:428-7
+msgid "Let's create your next big idea."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.footer.div.div:428-43
+msgid "Schedule a call →"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.footer.div.ul.li:432-7
+msgctxt "kindness-box.html+main.div.ul.li:266-6"
+msgid "Home"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.footer.div.ul.li:433-7
+msgctxt "kindness-box.html+main.div.ul.li:267-6"
+msgid "Case studies"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.footer.div.ul.li:434-7
+msgctxt "kindness-box.html+main.div.ul.li:268-6"
+msgid "Blog"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.footer.div.ul.li:435-7
+msgctxt "kindness-box.html+main.div.ul.li:269-6"
+msgid "About"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.footer.div.ul.li:436-7
+msgctxt "kindness-box.html+main.div.ul.li:270-6"
+msgid "Contact"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.footer.div.p:438-5
+msgid "© 2026 Erica Saffron"
+msgstr ""

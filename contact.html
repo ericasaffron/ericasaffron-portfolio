@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact | Erica Saffron</title>
   <meta name="description" content="Get in touch with Erica Saffron, UX Designer and Researcher based in Brighton.">
+  <link rel="alternate" hreflang="en" href="https://ericasaffron.com/contact.html">
+  <link rel="alternate" hreflang="ja" href="https://ericasaffron.com/ja/contact.html">
+  <link rel="alternate" hreflang="x-default" href="https://ericasaffron.com/contact.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -12,7 +15,7 @@
   <script src="https://js.hcaptcha.com/1/api.js" async defer></script>
 </head>
 <body>
-  <a href="#main" class="skip-link">Skip to main content</a>
+  <div><a href="#main" class="skip-link">Skip to main content</a></div>
 
   <nav class="nav">
     <div class="nav__inner">
@@ -25,8 +28,9 @@
         <li><a href="blog.html">Blog</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html" class="active">Contact</a></li>
+        <li class="nav__lang" data-translate-ignore><a class="lang-switch" href="ja/contact.html" hreflang="ja" lang="ja">日本語</a></li>
       </ul>
-      <button class="nav__toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-controls="navLinks" aria-expanded="false" aria-haspopup="true">
+      <button class="nav__toggle" id="navToggle" type="button" aria-label="Open navigation menu" data-label-close="Close navigation menu" aria-controls="navLinks" aria-expanded="false" aria-haspopup="true">
         <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
       </button>
     </div>
@@ -106,6 +110,14 @@
               <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;" id="submitBtn">Send message →</button>
               <p id="formMsg" style="font-size:13px;margin-top:12px;text-align:center;display:none;"></p>
             </form>
+            <!-- Messages the form script shows. Kept in HTML so they can be translated. -->
+            <div id="formStrings" hidden>
+              <p data-key="captcha" data-translate-comment="Shown if the visitor submits without completing hCaptcha. Use the wording of the checkbox as the visitor sees it in their language.">Please tick the "I'm not a robot" box before sending.</p>
+              <p data-key="sending" data-translate-comment="Button text while the message is being sent.">Sending…</p>
+              <p data-key="countdown" data-translate-comment="Button text after sending. {n} is replaced by the seconds left (30 down to 1). Keep {n} exactly as it is.">Send another in {n}s</p>
+              <p data-key="sent">✓ Message sent! I'll reply within 12 hours.</p>
+              <p data-key="error" data-translate-comment="Shown if sending fails. Do not change the email address.">Something went wrong — please email me directly at ericasaffron@outlook.com</p>
+            </div>
           </div>
 
         </div>
@@ -140,6 +152,8 @@
     const messageInput = document.getElementById('message');
     const subjectError = document.getElementById('subjectError');
     const messageError = document.getElementById('messageError');
+    const submitLabel = document.getElementById('submitBtn').textContent;
+    const t = (key, n) => document.querySelector(`#formStrings [data-key="${key}"]`).textContent.trim().replace('{n}', n);
 
     function setError(input, errorEl, show) {
       errorEl.style.display = show ? 'block' : 'none';
@@ -166,13 +180,13 @@
 
       // Block submission if hCaptcha hasn't been completed
       if (!hcaptcha.getResponse()) {
-        msg.textContent = 'Please tick the "I\'m not a robot" box before sending.';
+        msg.textContent = t('captcha');
         msg.style.color = '#c0392b';
         msg.style.display = 'block';
         return;
       }
 
-      btn.textContent = 'Sending…';
+      btn.textContent = t('sending');
       btn.disabled = true;
       msg.style.display = 'none';
 
@@ -195,31 +209,31 @@
           setError(messageInput, messageError, false);
 
           let remaining = 30;
-          btn.textContent = `Send another in ${remaining}s`;
-          msg.textContent = `✓ Message sent! I'll reply within 12 hours.`;
+          btn.textContent = t('countdown', remaining);
+          msg.textContent = t('sent');
           const countdown = setInterval(() => {
             remaining--;
             if (remaining > 0) {
-              btn.textContent = `Send another in ${remaining}s`;
+              btn.textContent = t('countdown', remaining);
             } else {
               clearInterval(countdown);
-              btn.textContent = 'Send message →';
+              btn.textContent = submitLabel;
               btn.disabled = false;
               msg.style.display = 'none';
             }
           }, 1000);
         } else {
-          msg.textContent = 'Something went wrong — please email me directly at ericasaffron@outlook.com';
+          msg.textContent = t('error');
           msg.style.color = '#c0392b';
           msg.style.display = 'block';
-          btn.textContent = 'Send message →';
+          btn.textContent = submitLabel;
           btn.disabled = false;
         }
       } catch (_) {
-        msg.textContent = 'Something went wrong — please email me directly at ericasaffron@outlook.com';
+        msg.textContent = t('error');
         msg.style.color = '#c0392b';
         msg.style.display = 'block';
-        btn.textContent = 'Send message →';
+        btn.textContent = submitLabel;
         btn.disabled = false;
       }
     });

@@ -1,0 +1,533 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ericasaffron.com\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 15:10+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Translate Toolkit 3.17.5\n"
+
+#: information-architecture.html%2Bhtml[lang]:2-1
+msgid "en"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.head.title:6-1
+msgid "Information Architecture: Skincare Website | Erica Saffron"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.head.meta[content]:7-1
+msgid ""
+"A full IA project for a skincare e-commerce and community platform, from "
+"domain research and card sorting to sitemap, user journey, and wireframes."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.div:145-3
+msgid "Skip to main content"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.nav.div.a[aria-label]:149-7
+msgid "Erica Saffron home"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.nav.div.a.img[alt]:150-9
+msgid "Erica Saffron"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.nav.div.ul.li:153-9
+msgctxt "information-architecture.html+navLinks.li:1-2"
+msgid "Home"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.nav.div.ul.li:154-9
+msgctxt "information-architecture.html+navLinks.li:2-2"
+msgid "Case studies"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.nav.div.ul.li:155-9
+msgctxt "information-architecture.html+navLinks.li:3-2"
+msgid "Blog"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.nav.div.ul.li:156-9
+msgctxt "information-architecture.html+navLinks.li:4-2"
+msgid "About"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.nav.div.ul.li:157-9
+msgctxt "information-architecture.html+navLinks.li:5-2"
+msgid "Contact"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.nav.div.ul:157-47
+msgid "日本語"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.nav.div.button[aria-label]:160-7
+msgid "Open navigation menu"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.nav.div.button[data-label-close]:160-7
+msgid "Close navigation menu"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div:168-3
+msgid "All case studies"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div:172-9
+msgid ""
+"<span class=\"tag\">Information Architecture</span> <span class=\"tag\">UX "
+"Research</span> <span class=\"tag\">Card Sorting</span> <span class=\"tag\">"
+"Wireframing</span>"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.h1:178-9
+msgid "Information Architecture: Skincare Website"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.p:179-9
+msgid ""
+"A full IA project for a skincare e-commerce and community platform, from "
+"domain research and card sorting to sitemap, user journey, and annotated "
+"wireframes for four key page types."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.img[alt]:181-11
+msgctxt "information-architecture.html+main.div.div.div.div.img:15-10[alt]"
+msgid "Erica Saffron"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div:185-9
+msgid ""
+"<span class=\"meta-label\">Role</span><span class=\"meta-value\">UX "
+"Researcher &amp; Designer</span>"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div:186-9
+msgid ""
+"<span class=\"meta-label\">Context</span><span class=\"meta-value\">INM401 "
+"MSc HCID, Information Architecture module</span>"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div:187-9
+msgid ""
+"<span class=\"meta-label\">Methods</span><span class=\"meta-value\">"
+"Interviews, card sorting, competitor analysis</span>"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.h2:195-7
+msgid "Overview"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.p:196-7
+msgid ""
+"This project asked me to design the information architecture for a skincare "
+"website aimed at young adults with acne, starting from scratch. Rather than "
+"jumping straight into structure, I started with research to understand the "
+"domain, the users, and how existing skincare websites organise their "
+"content. The deliverables spanned the full IA process."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:198-27
+msgid "Interviews"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:198-67
+msgid "3+"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:198-99
+msgid "Domain experts &amp; skincare consumers"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:199-27
+msgid "Card sort"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:199-66
+msgid "5"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:199-97
+msgid "Participants on OptimalWorkshop"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:200-27
+msgid "Competitor sites"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:200-73
+msgctxt "information-architecture.html+main.div.div.div.div.div:34-72"
+msgid "4"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:200-104
+msgid "Analysed for navigation patterns"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:201-27
+msgctxt "information-architecture.html+main.div.div.div.div.div:35-26"
+msgid "Wireframes"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:201-67
+msgctxt "information-architecture.html+main.div.div.div.div.div:35-66"
+msgid "4"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:201-98
+msgid "Annotated page-level wireframes"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:204-34
+msgctxt "information-architecture.html+main.div.div.div.div.div:38-33"
+msgid "Domain model"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:204-83
+msgid "Entities, relationships, and vocabulary of the skincare space"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:205-34
+msgctxt "information-architecture.html+main.div.div.div.div.div:39-33"
+msgid "Sitemap"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:205-78
+msgid "Full navigation structure with faceted filters and global nav"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:206-34
+msgctxt "information-architecture.html+main.div.div.div.div.div:40-33"
+msgid "User journey"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:206-83
+msgid "Task flow for finding and saving a product"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:207-34
+msgctxt "information-architecture.html+main.div.div.div.div.div:41-33"
+msgid "Wireframes"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:207-81
+msgid "Four annotated page types covering core user tasks"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.h2:212-7
+msgctxt "information-architecture.html+main.div.div.h2:46-6"
+msgid "Domain model"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.p:213-7
+msgid ""
+"To understand the skincare domain, I interviewed three domain experts and "
+"analysed four competitor skincare websites and blogs. The goal was to map "
+"out the key entities, relationships, and vocabulary before touching any "
+"structure."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.p:214-7
+msgid ""
+"The domain model centred on Skincare as the main entity, with three "
+"important clusters branching from it: Skincare Products (with their "
+"ingredients, product types, and reviews), Skincare Consumers (defined by "
+"skin type, skin concern, and routine), and Skincare Routines (morning and "
+"night-time). Dermatologists and community forums emerged as secondary actors "
+"that feed into how consumers find and evaluate products."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div:216-9
+msgid "Research insight"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.p:217-9
+msgid ""
+"Skin concerns, particularly acne, blemishes, and anti-aging, were the "
+"dominant way users described their relationship to products. This suggested "
+"that skin concern should be a primary navigation axis, not just a filter."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.figure.img[alt]:220-9
+msgid "Domain model diagram for the skincare website"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.h2:225-7
+msgctxt "information-architecture.html+main.div.div.h2:59-6"
+msgid "Sitemap"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.p:226-7
+msgid ""
+"I reviewed terminology across several skincare websites from my interviews "
+"and used the most commonly understood labels to design an open card sorting "
+"exercise on OptimalWorkshop with five participants. This helped me validate "
+"labels and group structures before building the sitemap."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.p:227-7
+msgid ""
+"The resulting sitemap organises the site into seven top-level sections: Skin "
+"101 (education), Shop Skincare, Skin Quiz, Routine Builder, Skin Talk "
+"(community forum), Blog, and User Profile. The Shop Skincare section uses "
+"faceted navigation, allowing users to filter by product type, brand, key "
+"ingredients, skin type, skin concerns, SPF content, price range, and average "
+"reviews."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div:229-9
+msgid "Design decision"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.p:230-9
+msgid ""
+"Including a dedicated Routine Builder and Skin Quiz in the global nav, "
+"rather than burying them as features, reflects how users in interviews "
+"described their main goals: understanding their skin type and building a "
+"routine, not just browsing products."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.figure.img[alt]:233-9
+msgid "Sitemap diagram for the skincare website"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.h2:238-7
+msgctxt "information-architecture.html+main.div.div.h2:72-6"
+msgid "User journey"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.p:239-7
+msgid ""
+"For the user journey, I chose the task: find a chemical exfoliator for acne "
+"from The Ordinary, then save it to favourites. I selected this task because "
+"it exercises global navigation, filtered search, and the user account system "
+"in a single flow, giving a meaningful end-to-end view of how the IA performs "
+"under real use."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.p:240-7
+msgid ""
+"The journey maps the path from the home page through the Shop Skincare "
+"section, applying filters, landing on a product page, and saving it via the "
+"favourites icon. Decision points around search versus browsed navigation are "
+"captured as branches in the flow."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.figure.img[alt]:242-9
+msgid "User journey diagram for the skincare website"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.h2:247-7
+msgctxt "information-architecture.html+main.div.div.h2:81-6"
+msgid "Wireframes"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.p:248-7
+msgid ""
+"Each wireframe was designed to reflect a specific research finding. All "
+"pages include a persistent breadcrumb trail and a global search bar, since "
+"users in interviews often searched by ingredient or brand name rather than "
+"browsing category trees."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:251-37
+msgid "Wireframe 1: Skin 101 educational page"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:253-13
+msgid "Wireframe 1"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:254-13
+msgid "Skin 101: educational page"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.p:255-13
+msgid ""
+"Vertical left-hand navigation for scanning articles. Auto-generated related "
+"products and blog recommendations. Pagination with \"Next page\" labels so "
+"users know what's coming."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:259-37
+msgid "Wireframe 2: Shop Skincare results page"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:261-13
+msgid "Wireframe 2"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:262-13
+msgid "Shop Skincare: results page"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.p:263-13
+msgid ""
+"Faceted left-side navigation. Active filters shown as pills above results "
+"with individual clear options. Sort by popularity, price, and rating."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:267-37
+msgid "Wireframe 3: Product detail page"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:269-13
+msgid "Wireframe 3"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:270-13
+msgid "Product detail page"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.p:271-13
+msgid ""
+"Review section prioritised, since interviews showed users always read "
+"reviews before buying. Star rating breakdown, sort by Most Helpful, and "
+"\"Other Customers Also Bought\" recommendations."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:275-37
+msgid "Wireframe 4: Skin Talk community forum"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:277-13
+msgid "Wireframe 4"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:278-13
+msgid "Skin Talk: community forum"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.p:279-13
+msgid ""
+"Search-first design based on how users described using platforms like "
+"Reddit, browsing by keyword, not category. Search by thread, tag, member "
+"name, or date range."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.h2:286-7
+msgid "What I learned"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:289-11
+msgid "On letting research drive structure"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.p:290-11
+msgid ""
+"The card sort directly changed my sitemap. My initial instinct was to "
+"organise products by category (moisturisers, serums, etc.), but participants "
+"consistently grouped by skin concern first. This shifted \"Shop by Skin "
+"Concern\" from a secondary filter to a top-level navigation option."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:293-11
+msgid "On the difference between labels and structure"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.p:294-11
+msgid ""
+"Competitor analysis showed that \"Skin Talk,\" \"Community,\" and \"Forums\" "
+"all describe the same thing, but users in the card sort recognised \"Skin "
+"Talk\" as more specific and welcoming for a skincare audience. Labels carry "
+"tone, not just meaning."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:297-11
+msgid "On designing for findability vs discoverability"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.p:298-11
+msgid ""
+"Faceted navigation solves findability: users who know what they want can "
+"drill down fast. But the Skin Quiz and Routine Builder address "
+"discoverability for users who don't yet know what they need. Having both in "
+"global nav was a deliberate choice to serve both mental models."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:301-11
+msgid "On reviews as a trust signal"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.p:302-11
+msgid ""
+"Every participant in the consumer interviews mentioned checking reviews "
+"before buying. This made the review section on the product page a primary "
+"content area, not an afterthought, with multiple sort options, a rating "
+"breakdown, and a helpful/not helpful voting system."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.h2:308-7
+msgid "Skills demonstrated"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div:309-7
+msgid ""
+"<span class=\"skill-tag\">Domain modelling</span> <span class=\"skill-tag\">"
+"Open card sorting</span> <span class=\"skill-tag\">OptimalWorkshop</span> "
+"<span class=\"skill-tag\">Competitor analysis</span> <span class=\"skill-"
+"tag\">Expert interviews</span> <span class=\"skill-tag\">Sitemap design</"
+"span> <span class=\"skill-tag\">Faceted navigation</span> <span "
+"class=\"skill-tag\">User journey mapping</span> <span class=\"skill-tag\">"
+"Annotated wireframing</span> <span class=\"skill-tag\">Research-led design</"
+"span>"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.div.div[aria-label]:327-3
+msgid "Expanded wireframe preview"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.div.div.div:331-5
+msgid "Tap to zoom · Pinch to zoom · Drag to pan · Esc to close"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.div.div.div.button[aria-label]:333-7
+msgid "Close image preview"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.div.div.div.button:333-7
+msgid "Close"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.footer.div.div.h2:341-7
+msgid "Let's create your next big idea."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.footer.div.div:341-43
+msgid "Schedule a call →"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.footer.div.ul.li:345-7
+msgctxt "information-architecture.html+main.div.ul.li:179-6"
+msgid "Home"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.footer.div.ul.li:346-7
+msgctxt "information-architecture.html+main.div.ul.li:180-6"
+msgid "Case studies"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.footer.div.ul.li:347-7
+msgctxt "information-architecture.html+main.div.ul.li:181-6"
+msgid "Blog"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.footer.div.ul.li:348-7
+msgctxt "information-architecture.html+main.div.ul.li:182-6"
+msgid "About"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.footer.div.ul.li:349-7
+msgctxt "information-architecture.html+main.div.ul.li:183-6"
+msgid "Contact"
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.footer.div.p:351-5
+msgid "© 2026 Erica Saffron"
+msgstr ""

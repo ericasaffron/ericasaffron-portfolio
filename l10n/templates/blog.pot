@@ -1,0 +1,119 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 15:10+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Translate Toolkit 3.17.5\n"
+
+#: blog.html%2Bhtml[lang]:2-1
+msgid "en"
+msgstr ""
+
+#: blog.html%2Bhtml.head.title:6-3
+msgid "Blog | Erica Saffron"
+msgstr ""
+
+#: blog.html%2Bhtml.head.meta[content]:7-3
+msgid "Articles by Erica Saffron, UX Designer and Researcher, on Medium."
+msgstr ""
+
+#: blog.html%2Bhtml.body.div:68-3
+msgid "Skip to main content"
+msgstr ""
+
+#: blog.html%2Bhtml.body.nav.div.a[aria-label]:72-7
+msgid "Erica Saffron home"
+msgstr ""
+
+#: blog.html%2Bhtml.body.nav.div.a.img[alt]:73-9
+msgid "Erica Saffron"
+msgstr ""
+
+#: blog.html%2Bhtml.body.nav.div.ul.li:76-9
+msgid "Home"
+msgstr ""
+
+#: blog.html%2Bhtml.body.nav.div.ul.li:77-9
+msgid "Case studies"
+msgstr ""
+
+#: blog.html%2Bhtml.body.nav.div.ul.li:78-9
+msgctxt "blog.html+navLinks.li:3-2"
+msgid "Blog"
+msgstr ""
+
+#: blog.html%2Bhtml.body.nav.div.ul.li:79-9
+msgid "About"
+msgstr ""
+
+#: blog.html%2Bhtml.body.nav.div.ul.li:80-9
+msgid "Contact"
+msgstr ""
+
+#: blog.html%2Bhtml.body.nav.div.ul:80-47
+msgid "日本語"
+msgstr ""
+
+#: blog.html%2Bhtml.body.nav.div.button[aria-label]:83-7
+msgid "Open navigation menu"
+msgstr ""
+
+#: blog.html%2Bhtml.body.nav.div.button[data-label-close]:83-7
+msgid "Close navigation menu"
+msgstr ""
+
+#: blog.html%2Bhtml.body.main.section.div.h1:93-9
+msgctxt "blog.html+main.section.div.h1:4-6"
+msgid "Blog"
+msgstr ""
+
+#: blog.html%2Bhtml.body.main.section.div.p:94-9
+msgid ""
+"Thoughts on UX, research, and design — cross-posted from my Medium page."
+msgstr ""
+
+#: blog.html%2Bhtml.body.main.section.div.div:95-9
+msgid "Read on Medium →"
+msgstr ""
+
+#: blog.html%2Bhtml.body.main.section.div.p:131-9
+msgid ""
+"Couldn't load articles right now — you can still read them directly on <a "
+"href=\"https://medium.com/@ericasaffron\" target=\"_blank\" rel=\"noopener\" "
+"style=\"text-decoration:underline;\">Medium ↗</a>."
+msgstr ""
+
+#: blog.html%2Bhtml.body.main.section.div.p:136-9
+msgid "No articles published yet — check back soon."
+msgstr ""
+
+#. Link text on each article card. The articles themselves are in English.
+#: blog.html%2Bhtml.body.main.section.div.p:139-9
+msgid "Read on Medium ↗"
+msgstr ""
+
+#: blog.html%2Bhtml.body.main.div.div.h2:146-9
+msgid "Let's create your<br>next big idea."
+msgstr ""
+
+#: blog.html%2Bhtml.body.main.div.div:146-76
+msgid "Schedule a call →"
+msgstr ""
+
+#: blog.html%2Bhtml.body.footer.div.nav:155-7
+msgid ""
+"<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
+"<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
+"href=\"contact.html\">Contact</a>"
+msgstr ""
+
+#: blog.html%2Bhtml.body.footer.div.p:162-7
+msgid "© 2026 Erica Saffron"
+msgstr ""

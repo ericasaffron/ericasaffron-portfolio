@@ -5,10 +5,14 @@
   var nav    = document.querySelector('.nav');
   if (!toggle || !links) return;
 
+  // Labels come from the HTML so they can be translated.
+  var labelOpen  = toggle.getAttribute('aria-label') || 'Open navigation menu';
+  var labelClose = toggle.getAttribute('data-label-close') || 'Close navigation menu';
+
   function setHamburger(open) {
     links.classList.toggle('open', open);
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+    toggle.setAttribute('aria-label', open ? labelClose : labelOpen);
 
     var spans = toggle.querySelectorAll('span');
     if (open) {
@@ -35,7 +39,7 @@
   toggle.setAttribute('aria-controls', 'navLinks');
   toggle.setAttribute('aria-haspopup', 'true');
   toggle.setAttribute('aria-expanded', 'false');
-  toggle.setAttribute('aria-label', 'Open navigation menu');
+  toggle.setAttribute('aria-label', labelOpen);
 
   toggle.addEventListener('click', function (event) {
     event.stopPropagation();

@@ -1,0 +1,389 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ericasaffron.com\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 15:10+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Translate Toolkit 3.17.5\n"
+
+#: index.html%2Bhtml[lang]:2-1
+msgid "en"
+msgstr ""
+
+#: index.html%2Bhtml.head.title:6-3
+msgid "Erica Saffron | UX Designer & Researcher"
+msgstr ""
+
+#: index.html%2Bhtml.head.meta[content]:7-3
+msgid ""
+"UX Designer and Researcher based in Brighton, specialising in human-centred "
+"design, interaction design, and user research."
+msgstr ""
+
+#: index.html%2Bhtml.body.div:17-3
+msgid "Skip to main content"
+msgstr ""
+
+#: index.html%2Bhtml.body.nav.div.a[aria-label]:22-7
+msgid "Erica Saffron home"
+msgstr ""
+
+#: index.html%2Bhtml.body.nav.div.a.img[alt]:23-9
+msgid "Erica Saffron"
+msgstr ""
+
+#: index.html%2Bhtml.body.nav.div.ul.li:26-9
+msgid "Home"
+msgstr ""
+
+#: index.html%2Bhtml.body.nav.div.ul.li:27-9
+msgid "Case studies"
+msgstr ""
+
+#: index.html%2Bhtml.body.nav.div.ul.li:28-9
+msgid "Blog"
+msgstr ""
+
+#: index.html%2Bhtml.body.nav.div.ul.li:29-9
+msgid "About"
+msgstr ""
+
+#: index.html%2Bhtml.body.nav.div.ul.li:30-9
+msgid "Contact"
+msgstr ""
+
+#: index.html%2Bhtml.body.nav.div.ul:30-47
+msgid "日本語"
+msgstr ""
+
+#: index.html%2Bhtml.body.nav.div.button[aria-label]:33-7
+msgid "Open navigation menu"
+msgstr ""
+
+#: index.html%2Bhtml.body.nav.div.button[data-label-close]:33-7
+msgid "Close navigation menu"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.p:44-9
+msgid "UX Designer & Researcher"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.h1:45-9
+msgid ""
+"<span class=\"home-hero__name\">Erica Saffron</span> <span class=\"home-"
+"hero__tagline\">Crafting<br><em>intuitive</em><br>experiences.</span>"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.p:49-9
+msgid ""
+"With extensive gaming industry experience and a Master's degree in Human-"
+"Computer Interaction Design, I bring creativity and technical expertise to "
+"every project."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div:50-9
+msgid "View my work →"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div:53-9
+msgid ""
+"<a href=\"https://www.linkedin.com/in/erica-saffron\" target=\"_blank\" "
+"rel=\"noopener\">LinkedIn<span class=\"visually-hidden\"> (opens in new tab)"
+"</span></a> <a href=\"https://www.artstation.com/ericasaffron\" "
+"target=\"_blank\" rel=\"noopener\">ArtStation<span class=\"visually-"
+"hidden\"> (opens in new tab)</span></a> <a href=\"https://github.com/"
+"ericasaffron\" target=\"_blank\" rel=\"noopener\">GitHub<span "
+"class=\"visually-hidden\"> (opens in new tab)</span></a>"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.div.div:63-7
+msgid ""
+"<span class=\"dot\">User Research</span> <span class=\"dot\">Interaction "
+"Design</span> <span class=\"dot\">Information Architecture</span> <span "
+"class=\"dot\">Participatory Design</span> <span class=\"dot\">Prototyping</"
+"span> <span class=\"dot\">Wireframing</span> <span class=\"dot\">Usability "
+"Testing</span>"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.div.img[alt]:79-13
+msgctxt "index.html+main.section.div.div.div.img:40-10[alt]"
+msgid "Erica Saffron"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.div.p:82-13
+msgid ""
+"I'm a UX Designer and Researcher based in Brighton, with a background in the "
+"gaming industry and a Master's in Human-Computer Interaction Design. I "
+"specialise in designing experiences that are genuinely useful: grounded in "
+"research and built with care."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.div:82-293
+msgid "More about me →"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div:92-9
+msgid "What I do"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.div.div:99-13
+msgid "UX Design"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.div.div:100-13
+msgid ""
+"Wireframes, prototypes, and interaction flows that are intuitive and "
+"enjoyable to use."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.div.div:111-13
+msgid "UI Design"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.div.div:112-13
+msgid ""
+"High-fidelity interfaces and design systems for web, mobile, and mixed "
+"reality platforms."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.div.div:121-13
+msgid "User Research"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.div.div:122-13
+msgid ""
+"Interviews, card sorting, usability testing, and field observations to "
+"ground design in real needs."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.div.div:132-13
+msgid "Information Architecture"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.div.div:133-13
+msgid ""
+"Sitemaps, navigation systems, and content structures that help users find "
+"what they need."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.div.div:140-13
+msgid "Web Accessibility Audit"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.div.div:141-13
+msgid ""
+"Comprehensive audits to ensure digital products are accessible to all users."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.div.div:150-13
+msgid "Web Design"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.div.div:151-13
+msgid ""
+"Responsive and visually appealing websites designed to provide an excellent "
+"user experience."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div:160-9
+msgid "Selected Works"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:167-15
+msgctxt "index.html+main.section.div.div.a.div.img:128-12[alt]"
+msgid "FIFA Heros"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:170-15
+msgid "UI/UX"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:173-15
+msgctxt "index.html+main.section.div.div.a.div.div:134-12"
+msgid "FIFA Heros"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:174-15
+msgid ""
+"UI/UX design for FIFA Heroes, the officially licensed FIFA 5v5 mobile "
+"football game."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:175-15
+msgctxt "index.html+main.section.div.div.a.div.div:136-12"
+msgid "View project ↗"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:182-15
+msgctxt "index.html+main.section.div.div.a.div.img:143-12[alt]"
+msgid "Warped Kart Racers for Apple Vision Pro"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:185-15
+msgid ""
+"<span class=\"tag\">UI/UX</span> <span class=\"tag\">Mixed Reality</span>"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:189-15
+msgctxt "index.html+main.section.div.div.a.div.div:150-12"
+msgid "Warped Kart Racers for Apple Vision Pro"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:190-15
+msgid "UI/UX design for the first kart racing game on Apple Vision Pro."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:191-15
+msgctxt "index.html+main.section.div.div.a.div.div:152-12"
+msgid "View project ↗"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:198-15
+msgid "Warped Kart Racers for iOS"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:201-15
+msgid "<span class=\"tag\">UI/UX</span> <span class=\"tag\">iOS</span>"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:205-15
+msgid "Warped Kart Racers"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:206-15
+msgid "UI/UX design for the iOS kart racing game from Electric Square."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:207-15
+msgctxt "index.html+main.section.div.div.a.div.div:168-12"
+msgid "View project ↗"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:214-15
+msgctxt "index.html+main.section.div.div.a.div.img:175-12[alt]"
+msgid "Need for Speed Unbound"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:217-15
+msgid ""
+"<span class=\"tag\">UI/UX</span> <span class=\"tag\">Vector Graphics</span>"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:221-15
+msgctxt "index.html+main.section.div.div.a.div.div:182-12"
+msgid "Need for Speed Unbound"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:222-15
+msgid "UI/UX and vector graphics for EA's flagship racing franchise."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:223-15
+msgctxt "index.html+main.section.div.div.a.div.div:184-12"
+msgid "View project ↗"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:231-15
+msgid ""
+"The Kindness Box — an iridescent vending machine installation at King's Cross"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:234-15
+msgid ""
+"<span class=\"tag\">UX Research</span> <span class=\"tag\">Interaction "
+"Design</span>"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:238-15
+msgid "The Kindness Box"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:239-15
+msgid ""
+"Designing an interactive vending machine to promote acts of kindness at "
+"King's Cross Station."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:240-15
+msgctxt "index.html+main.section.div.div.a.div.div:201-12"
+msgid "View case study →"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:247-15
+msgid "Information Architecture sitemap for a skincare website"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:250-15
+msgid ""
+"<span class=\"tag\">UX Research</span> <span class=\"tag\">Information "
+"Architecture</span>"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:254-15
+msgid "Skincare Website Architecture"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:255-15
+msgid ""
+"Full IA project — domain model, card sorting, sitemap, and wireframes for a "
+"skincare platform."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:256-15
+msgctxt "index.html+main.section.div.div.a.div.div:217-12"
+msgid "View case study →"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:263-15
+msgid "Lego Serious Play workshop at Spitalfields City Farm"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:266-15
+msgid ""
+"<span class=\"tag\">UX Research</span> <span class=\"tag\">Participatory "
+"Design</span>"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:270-15
+msgid "Magical Farm Workshop"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:271-15
+msgid ""
+"Community co-design at Spitalfields City Farm using Lego Serious Play to "
+"surface insights."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:272-15
+msgctxt "index.html+main.section.div.div.a.div.div:233-12"
+msgid "View case study →"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div:278-9
+msgid "View all work →"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.div.div.h2:287-9
+msgid "Let's create your<br>next big idea."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.div.div:287-76
+msgid "Schedule a call →"
+msgstr ""
+
+#: index.html%2Bhtml.body.footer.div.nav:296-7
+msgid ""
+"<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
+"<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
+"href=\"contact.html\">Contact</a>"
+msgstr ""
+
+#: index.html%2Bhtml.body.footer.div.p:303-7
+msgid "© 2026 Erica Saffron"
+msgstr ""

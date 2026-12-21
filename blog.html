@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Blog | Erica Saffron</title>
   <meta name="description" content="Articles by Erica Saffron, UX Designer and Researcher, on Medium.">
+  <link rel="alternate" hreflang="en" href="https://ericasaffron.com/blog.html">
+  <link rel="alternate" hreflang="ja" href="https://ericasaffron.com/ja/blog.html">
+  <link rel="alternate" hreflang="x-default" href="https://ericasaffron.com/blog.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -62,7 +65,7 @@
   </style>
 </head>
 <body>
-  <a href="#main" class="skip-link">Skip to main content</a>
+  <div><a href="#main" class="skip-link">Skip to main content</a></div>
 
   <nav class="nav">
     <div class="nav__inner">
@@ -75,8 +78,9 @@
         <li><a href="blog.html" class="active">Blog</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
+        <li class="nav__lang" data-translate-ignore><a class="lang-switch" href="ja/blog.html" hreflang="ja" lang="ja">日本語</a></li>
       </ul>
-      <button class="nav__toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-controls="navLinks" aria-expanded="false" aria-haspopup="true">
+      <button class="nav__toggle" id="navToggle" type="button" aria-label="Open navigation menu" data-label-close="Close navigation menu" aria-controls="navLinks" aria-expanded="false" aria-haspopup="true">
         <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
       </button>
     </div>
@@ -132,6 +136,7 @@
         <p class="blog-state" id="blogEmpty" hidden>No articles published yet — check back soon.</p>
 
         <div class="projects-grid" id="blogGrid"></div>
+        <p id="blogReadLabel" hidden data-translate-comment="Link text on each article card. The articles themselves are in English.">Read on Medium ↗</p>
 
       </div>
     </section>
@@ -195,7 +200,9 @@
       function formatDate(dateStr) {
         var d = new Date(dateStr);
         if (isNaN(d.getTime())) return '';
-        return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+        // Format dates for the page's language: 21 Dec 2026 in English, 2026年12月21日 in Japanese.
+        var lang = document.documentElement.lang;
+        return d.toLocaleDateString(lang === 'en' ? 'en-GB' : lang, { day: 'numeric', month: 'short', year: 'numeric' });
       }
 
       function buildCard(item) {
@@ -260,7 +267,7 @@
 
         var arrow = document.createElement('div');
         arrow.className = 'project-card__arrow';
-        arrow.textContent = 'Read on Medium ↗';
+        arrow.textContent = document.getElementById('blogReadLabel').textContent.trim();
         body.appendChild(arrow);
 
         card.appendChild(body);

@@ -1,0 +1,376 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ericasaffron.com\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 15:10+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Translate Toolkit 3.17.5\n"
+
+#: portfolio.html%2Bhtml[lang]:2-1
+msgid "en"
+msgstr ""
+
+#: portfolio.html%2Bhtml.head.title:6-3
+msgid "Case Studies | Erica Saffron"
+msgstr ""
+
+#: portfolio.html%2Bhtml.head.meta[content]:7-3
+msgid ""
+"UX research and design case studies by Erica Saffron, covering participatory "
+"design, information architecture, interaction design, and more."
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.div:21-3
+msgid "Skip to main content"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.nav.div.a[aria-label]:25-13
+msgid "Erica Saffron home"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.nav.div.a.img[alt]:26-9
+msgid "Erica Saffron"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.nav.div.ul.li:29-9
+msgid "Home"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.nav.div.ul.li:30-9
+msgid "Case studies"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.nav.div.ul.li:31-9
+msgid "Blog"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.nav.div.ul.li:32-9
+msgid "About"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.nav.div.ul.li:33-9
+msgid "Contact"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.nav.div.ul:33-47
+msgid "日本語"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.nav.div.button[aria-label]:36-7
+msgid "Open navigation menu"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.nav.div.button[data-label-close]:36-7
+msgid "Close navigation menu"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.h1:46-9
+msgid "Case Studies"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.p:47-9
+msgid ""
+"I've had the opportunity to collaborate with a range of amazing teams and "
+"projects. Here are some of the works I'm most proud of."
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.button:56-11
+msgid "All"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.button:57-11
+msgid "UX Research"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.button:58-11
+msgid "Interaction Design"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.button:59-11
+msgctxt "portfolio.html+filterBar.button:4-2"
+msgid "UI/UX"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.button:60-11
+msgid "Graphic Design"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:67-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:4-6[alt]"
+msgid "FIFA Heros"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:70-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:7-6"
+msgid "UI/UX"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:73-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:10-6"
+msgid "FIFA Heros"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:74-15
+msgid ""
+"UI/UX design for FIFA Heroes, the officially licensed FIFA 5v5 mobile "
+"football game."
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:75-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:12-6"
+msgid "View project ↗"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:81-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:18-6[alt]"
+msgid "Warped Kart Racers for Apple Vision Pro"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:84-15
+msgid ""
+"<span class=\"tag\">UI/UX</span> <span class=\"tag\">Mixed Reality</span>"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:88-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:25-6"
+msgid "Warped Kart Racers for Apple Vision Pro"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:89-15
+msgid "UI/UX design for the first kart racing game on Apple Vision Pro."
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:90-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:27-6"
+msgid "View project ↗"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:96-15
+msgid "Warped Kart Racers for iOS"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:99-15
+msgid "<span class=\"tag\">UI/UX</span> <span class=\"tag\">iOS</span>"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:103-15
+msgid "Warped Kart Racers"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:104-15
+msgid "UI/UX design for the iOS kart racing game from Electric Square."
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:105-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:42-6"
+msgid "View project ↗"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:111-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:48-6[alt]"
+msgid "Need for Speed Unbound"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:114-15
+msgid ""
+"<span class=\"tag\">UI/UX</span> <span class=\"tag\">Vector Graphics</span>"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:118-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:55-6"
+msgid "Need for Speed Unbound"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:119-15
+msgid ""
+"UI/UX and vector graphics for EA's flagship racing franchise at Electric "
+"Square."
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:120-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:57-6"
+msgid "View project ↗"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:126-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:63-6[alt]"
+msgid "The Kindness Box"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:129-15
+msgid ""
+"<span class=\"tag\">UX Research</span> <span class=\"tag\">Interaction "
+"Design</span> <span class=\"tag\">Prototyping</span>"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:134-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:71-6"
+msgid "The Kindness Box"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:135-15
+msgid ""
+"Designing an interactive vending machine to promote acts of kindness at "
+"King's Cross Station."
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:136-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:73-6"
+msgid "View case study →"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:142-15
+msgid "Information Architecture"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:145-15
+msgid ""
+"<span class=\"tag\">UX Research</span> <span class=\"tag\">Information "
+"Architecture</span>"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:149-15
+msgid "Information Architecture: Skincare Website"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:150-15
+msgid ""
+"Full IA project covering domain model, card sorting, sitemap, and wireframes "
+"for a skincare platform."
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:151-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:88-6"
+msgid "View case study →"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:157-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:94-6[alt]"
+msgid "Magical Farm Workshop"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:160-15
+msgid ""
+"<span class=\"tag\">UX Research</span> <span class=\"tag\">Participatory "
+"Design</span>"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:164-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:101-6"
+msgid "Magical Farm Workshop"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:165-15
+msgid ""
+"Community co-design at Spitalfields City Farm using Lego Serious Play to "
+"surface insights."
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:166-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:103-6"
+msgid "View case study →"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:172-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:109-6[alt]"
+msgid "Dr. Barker's"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:175-15
+msgid ""
+"<span class=\"tag\">Graphic Design</span> <span class=\"tag\">Packaging</"
+"span>"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:179-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:116-6"
+msgid "Dr. Barker's"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:180-15
+msgid ""
+"Packaging design for a premium pet care brand, covering identity, colour, "
+"and print-ready artwork."
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:181-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:118-6"
+msgid "View on ArtStation ↗"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:187-15
+msgid "World Cities poster"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:190-15
+msgid ""
+"<span class=\"tag\">Graphic Design</span> <span class=\"tag\">Poster Design</"
+"span>"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:194-15
+msgid "World Cities"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:195-15
+msgid ""
+"Illustrated poster series exploring iconic world cities through typographic "
+"and visual identity."
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:196-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:133-6"
+msgid "View on ArtStation ↗"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:202-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:139-6[alt]"
+msgid "Totoro Poster"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:205-15
+msgid ""
+"<span class=\"tag\">Graphic Design</span> <span class=\"tag\">Illustration</"
+"span>"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:209-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:146-6"
+msgid "Totoro Poster"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:210-15
+msgid ""
+"Fan art poster for Studio Ghibli's My Neighbour Totoro, made with digital "
+"illustration and print design."
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:211-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:148-6"
+msgid "View on ArtStation ↗"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.div.div.h2:222-9
+msgid "Let's create your<br>next big idea."
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.main.div.div:222-76
+msgid "Schedule a call →"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.footer.div.nav:231-7
+msgid ""
+"<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
+"<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
+"href=\"contact.html\">Contact</a>"
+msgstr ""
+
+#: portfolio.html%2Bhtml.body.footer.div.p:238-7
+msgid "© 2026 Erica Saffron"
+msgstr ""
