@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 19:08+0100\n"
+"POT-Creation-Date: 2026-12-21 19:13+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -197,46 +197,48 @@ msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:167-15
 msgctxt "index.html+main.section.div.div.a.div.img:128-12[alt]"
-msgid "FIFA Heros"
+msgid "Pusheen's Place"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:170-15
-msgid "UI/UX"
-msgstr ""
-
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:173-15
-msgctxt "index.html+main.section.div.div.a.div.div:134-12"
-msgid "FIFA Heros"
-msgstr ""
-
-#: index.html%2Bhtml.body.main.section.div.div.a.div.p:174-15
 msgid ""
-"UI/UX design for FIFA Heroes, the officially licensed FIFA 5v5 mobile "
-"football game."
+"<span class=\"tag\">UX Design</span> <span class=\"tag\">Playtesting</span>"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:175-15
-msgctxt "index.html+main.section.div.div.a.div.div:136-12"
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:174-15
+msgctxt "index.html+main.section.div.div.a.div.div:135-12"
+msgid "Pusheen's Place"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:175-15
+msgid ""
+"Sole UX designer during early development of the Apple Arcade game, creating "
+"wireframes and flowcharts and running internal playtests."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:176-15
+msgctxt "index.html+main.section.div.div.a.div.div:137-12"
 msgid "View project ↗"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:182-15
-msgctxt "index.html+main.section.div.div.a.div.img:143-12[alt]"
-msgid "Warped Kart Racers for Apple Vision Pro"
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:183-15
+msgctxt "index.html+main.section.div.div.a.div.img:144-12[alt]"
+msgid "FIFA Heros"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:185-15
-msgid ""
-"<span class=\"tag\">UI/UX</span> <span class=\"tag\">Mixed Reality</span>"
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:186-15
+msgid "UI/UX"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:189-15
 msgctxt "index.html+main.section.div.div.a.div.div:150-12"
-msgid "Warped Kart Racers for Apple Vision Pro"
+msgid "FIFA Heros"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.p:190-15
-msgid "UI/UX design for the first kart racing game on Apple Vision Pro."
+msgid ""
+"UI/UX design for FIFA Heroes, the officially licensed FIFA 5v5 mobile "
+"football game."
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:191-15
@@ -245,19 +247,22 @@ msgid "View project ↗"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:198-15
-msgid "Warped Kart Racers for iOS"
+msgctxt "index.html+main.section.div.div.a.div.img:159-12[alt]"
+msgid "Warped Kart Racers for Apple Vision Pro"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:201-15
-msgid "<span class=\"tag\">UI/UX</span> <span class=\"tag\">iOS</span>"
+msgid ""
+"<span class=\"tag\">UI/UX</span> <span class=\"tag\">Mixed Reality</span>"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:205-15
-msgid "Warped Kart Racers"
+msgctxt "index.html+main.section.div.div.a.div.div:166-12"
+msgid "Warped Kart Racers for Apple Vision Pro"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.p:206-15
-msgid "UI/UX design for the iOS kart racing game from Electric Square."
+msgid "UI/UX design for the first kart racing game on Apple Vision Pro."
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:207-15
@@ -266,22 +271,19 @@ msgid "View project ↗"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:214-15
-msgctxt "index.html+main.section.div.div.a.div.img:175-12[alt]"
-msgid "Need for Speed Unbound"
+msgid "Warped Kart Racers for iOS"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:217-15
-msgid ""
-"<span class=\"tag\">UI/UX</span> <span class=\"tag\">Vector Graphics</span>"
+msgid "<span class=\"tag\">UI/UX</span> <span class=\"tag\">iOS</span>"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:221-15
-msgctxt "index.html+main.section.div.div.a.div.div:182-12"
-msgid "Need for Speed Unbound"
+msgid "Warped Kart Racers"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.p:222-15
-msgid "UI/UX and vector graphics for EA's flagship racing franchise."
+msgid "UI/UX design for the iOS kart racing game from Electric Square."
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:223-15
@@ -289,50 +291,49 @@ msgctxt "index.html+main.section.div.div.a.div.div:184-12"
 msgid "View project ↗"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:231-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:230-15
+msgctxt "index.html+main.section.div.div.a.div.img:191-12[alt]"
+msgid "Need for Speed Unbound"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:233-15
+msgid ""
+"<span class=\"tag\">UI/UX</span> <span class=\"tag\">Vector Graphics</span>"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:237-15
+msgctxt "index.html+main.section.div.div.a.div.div:198-12"
+msgid "Need for Speed Unbound"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:238-15
+msgid "UI/UX and vector graphics for EA's flagship racing franchise."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:239-15
+msgctxt "index.html+main.section.div.div.a.div.div:200-12"
+msgid "View project ↗"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:247-15
 msgid ""
 "The Kindness Box — an iridescent vending machine installation at King's Cross"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:234-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:250-15
 msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Interaction "
 "Design</span>"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:238-15
-msgid "The Kindness Box"
-msgstr ""
-
-#: index.html%2Bhtml.body.main.section.div.div.a.div.p:239-15
-msgid ""
-"Designing an interactive vending machine to promote acts of kindness at "
-"King's Cross Station."
-msgstr ""
-
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:240-15
-msgctxt "index.html+main.section.div.div.a.div.div:201-12"
-msgid "View case study →"
-msgstr ""
-
-#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:247-15
-msgid "Information Architecture sitemap for a skincare website"
-msgstr ""
-
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:250-15
-msgid ""
-"<span class=\"tag\">UX Research</span> <span class=\"tag\">Information "
-"Architecture</span>"
-msgstr ""
-
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:254-15
-msgid "Skincare Website Architecture"
+msgid "The Kindness Box"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.p:255-15
 msgid ""
-"Full IA project — domain model, card sorting, sitemap, and wireframes for a "
-"skincare platform."
+"Designing an interactive vending machine to promote acts of kindness at "
+"King's Cross Station."
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:256-15
@@ -341,23 +342,23 @@ msgid "View case study →"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:263-15
-msgid "Lego Serious Play workshop at Spitalfields City Farm"
+msgid "Information Architecture sitemap for a skincare website"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:266-15
 msgid ""
-"<span class=\"tag\">UX Research</span> <span class=\"tag\">Participatory "
-"Design</span>"
+"<span class=\"tag\">UX Research</span> <span class=\"tag\">Information "
+"Architecture</span>"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:270-15
-msgid "Magical Farm Workshop"
+msgid "Skincare Website Architecture"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.p:271-15
 msgid ""
-"Community co-design at Spitalfields City Farm using Lego Serious Play to "
-"surface insights."
+"Full IA project — domain model, card sorting, sitemap, and wireframes for a "
+"skincare platform."
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:272-15
@@ -365,25 +366,50 @@ msgctxt "index.html+main.section.div.div.a.div.div:233-12"
 msgid "View case study →"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div:278-9
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:279-15
+msgid "Lego Serious Play workshop at Spitalfields City Farm"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:282-15
+msgid ""
+"<span class=\"tag\">UX Research</span> <span class=\"tag\">Participatory "
+"Design</span>"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:286-15
+msgid "Magical Farm Workshop"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:287-15
+msgid ""
+"Community co-design at Spitalfields City Farm using Lego Serious Play to "
+"surface insights."
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:288-15
+msgctxt "index.html+main.section.div.div.a.div.div:249-12"
+msgid "View case study →"
+msgstr ""
+
+#: index.html%2Bhtml.body.main.section.div.div:294-9
 msgid "View all work →"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.div.div.h2:287-9
+#: index.html%2Bhtml.body.main.div.div.h2:303-9
 msgid "Let's create your<br>next big idea."
 msgstr ""
 
-#: index.html%2Bhtml.body.main.div.div:287-76
+#: index.html%2Bhtml.body.main.div.div:303-76
 msgid "Schedule a call →"
 msgstr ""
 
-#: index.html%2Bhtml.body.footer.div.nav:296-7
+#: index.html%2Bhtml.body.footer.div.nav:312-7
 msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
 "href=\"contact.html\">Contact</a>"
 msgstr ""
 
-#: index.html%2Bhtml.body.footer.div.p:303-7
+#: index.html%2Bhtml.body.footer.div.p:319-7
 msgid "© 2026 Erica Saffron"
 msgstr ""

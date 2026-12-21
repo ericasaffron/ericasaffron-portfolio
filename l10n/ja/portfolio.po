@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 19:08+0100\n"
+"POT-Creation-Date: 2026-12-21 19:13+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -113,7 +113,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:71-15
 msgid ""
 "<span class=\"tag\">UX Design</span> <span class=\"tag\">Playtesting</span>"
-msgstr ""
+msgstr "<span class=\"tag\">UXデザイン</span> <span class=\"tag\">プレイテスト</span>"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:75-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:11-6"
@@ -125,11 +125,13 @@ msgid ""
 "Sole UX designer during early development of the Apple Arcade game, creating "
 "wireframes and flowcharts and running internal playtests."
 msgstr ""
+"Apple Arcade向けゲームの初期開発で、唯一のUXデザイナーとしてワイヤーフレーム"
+"やフローチャートの作成、社内プレイテストを担当。"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:77-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:13-6"
 msgid "View project ↗"
-msgstr ""
+msgstr "プロジェクトを見る↗"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:83-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:19-6[alt]"
@@ -162,7 +164,7 @@ msgstr "プロジェクトを見る↗"
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:97-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:33-6[alt]"
 msgid "Warped Kart Racers for Apple Vision Pro"
-msgstr ""
+msgstr "Warped Kart Racers（Apple Vision Pro版）"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:100-15
 msgid ""
@@ -174,7 +176,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:104-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:40-6"
 msgid "Warped Kart Racers for Apple Vision Pro"
-msgstr ""
+msgstr "Warped Kart Racers（Apple Vision Pro版）"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:105-15
 msgid "UI/UX design for the first kart racing game on Apple Vision Pro."
@@ -230,12 +232,12 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:136-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:72-6"
 msgid "View project ↗"
-msgstr ""
+msgstr "プロジェクトを見る↗"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:142-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:78-6[alt]"
 msgid "The Kindness Box"
-msgstr ""
+msgstr "親切ボックス"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:145-15
 msgid ""
@@ -246,7 +248,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:150-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:86-6"
 msgid "The Kindness Box"
-msgstr ""
+msgstr "親切ボックス"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:151-15
 msgid ""
@@ -291,7 +293,7 @@ msgstr "ケーススタディを見る →"
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:173-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:109-6[alt]"
 msgid "Magical Farm Workshop"
-msgstr ""
+msgstr "マジカルファーム・ワークショップ"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:176-15
 msgid ""
@@ -304,7 +306,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:180-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:116-6"
 msgid "Magical Farm Workshop"
-msgstr ""
+msgstr "マジカルファーム・ワークショップ"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:181-15
 msgid ""
@@ -317,7 +319,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:182-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:118-6"
 msgid "View case study →"
-msgstr ""
+msgstr "ケーススタディを見る →"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:188-15
 msgid "Skincare Routine app screenshots with Japanese captions"
@@ -342,7 +344,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:197-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:133-6"
 msgid "View case study →"
-msgstr ""
+msgstr "ケーススタディを見る →"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:203-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:139-6[alt]"
