@@ -1415,10 +1415,33 @@ html:lang(ja) body {
    together when headings wrap (supported in Chromium; other browsers ignore it). */
 html:lang(ja) :is(.t-display, .t-h1, .t-h2, .t-h3, .nav__logo, .project-card__title,
                   .footer-cta__heading, .cs-hero h1, .cs-section h2, .stat__value,
-                  .hero h1, .home-hero h1, .home-hero h1 em, .home-hero__tagline) {
+                  .hero h1, .home-hero h1, .home-hero h1 em, .home-hero__tagline,
+                  .about-hero h1) {
   letter-spacing: normal;
   word-break: auto-phrase;
   line-height: 1.4;
+}
+
+/* Full-width Japanese characters are wider than Latin letters: at the English
+   size, a 14-character line overflows the 760px heading and leaves one or two
+   characters on a line of their own. */
+html:lang(ja) .about-hero h1 {
+  font-size: clamp(24px, 4.6vw, 50px);
+  max-width: none;
+}
+
+/* Japanese sites lead with the catchphrase and show the name smaller, like a
+   signature, rather than making the name the headline. */
+html:lang(ja) .home-hero h1 {
+  max-width: none;
+}
+html:lang(ja) .home-hero__name {
+  font-size: 0.32em;
+  margin-bottom: 0.6em;
+}
+html:lang(ja) .home-hero__tagline {
+  font-size: 0.85em;
+  margin-top: 0;
 }
 
 /* Japanese has no true italics, so emphasis uses weight */

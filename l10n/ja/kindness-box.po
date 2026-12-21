@@ -1,6 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: ericasaffron.com\n"
+msgstr "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 15:10+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
@@ -14,7 +13,7 @@ msgstr ""
 
 #: kindness-box.html%2Bhtml[lang]:2-1
 msgid "en"
-msgstr ""
+msgstr "ja"
 
 #: kindness-box.html%2Bhtml.head.title:6-1
 msgid "The Kindness Box | Erica Saffron"
@@ -28,40 +27,40 @@ msgstr ""
 
 #: kindness-box.html%2Bhtml.body.div:145-3
 msgid "Skip to main content"
-msgstr ""
+msgstr "メインコンテンツへスキップ"
 
 #: kindness-box.html%2Bhtml.body.nav.div.a[aria-label]:149-7
 msgid "Erica Saffron home"
-msgstr ""
+msgstr "和久井えりかのホーム"
 
 #: kindness-box.html%2Bhtml.body.nav.div.a.img[alt]:150-9
 msgid "Erica Saffron"
-msgstr ""
+msgstr "和久井えりか"
 
 #: kindness-box.html%2Bhtml.body.nav.div.ul.li:153-9
 msgctxt "kindness-box.html+navLinks.li:1-2"
 msgid "Home"
-msgstr ""
+msgstr "ホーム"
 
 #: kindness-box.html%2Bhtml.body.nav.div.ul.li:154-9
 msgctxt "kindness-box.html+navLinks.li:2-2"
 msgid "Case studies"
-msgstr ""
+msgstr "ケーススタディ"
 
 #: kindness-box.html%2Bhtml.body.nav.div.ul.li:155-9
 msgctxt "kindness-box.html+navLinks.li:3-2"
 msgid "Blog"
-msgstr ""
+msgstr "ブログ"
 
 #: kindness-box.html%2Bhtml.body.nav.div.ul.li:156-9
 msgctxt "kindness-box.html+navLinks.li:4-2"
 msgid "About"
-msgstr ""
+msgstr "プロフィール"
 
 #: kindness-box.html%2Bhtml.body.nav.div.ul.li:157-9
 msgctxt "kindness-box.html+navLinks.li:5-2"
 msgid "Contact"
-msgstr ""
+msgstr "お問い合わせ"
 
 #: kindness-box.html%2Bhtml.body.nav.div.ul:157-47
 msgid "日本語"
@@ -69,11 +68,11 @@ msgstr ""
 
 #: kindness-box.html%2Bhtml.body.nav.div.button[aria-label]:160-7
 msgid "Open navigation menu"
-msgstr ""
+msgstr "ナビゲーションメニューを開く"
 
 #: kindness-box.html%2Bhtml.body.nav.div.button[data-label-close]:160-7
 msgid "Close navigation menu"
-msgstr ""
+msgstr "ナビゲーションメニューを閉じる"
 
 #: kindness-box.html%2Bhtml.body.main.div:168-3
 msgid "All case studies"
@@ -88,7 +87,7 @@ msgstr ""
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.h1:178-9
 msgid "The Kindness Box"
-msgstr ""
+msgstr "親切ボックス"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.p:179-9
 msgid ""
@@ -100,7 +99,7 @@ msgstr ""
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.img[alt]:181-11
 msgctxt "kindness-box.html+main.div.div.div.div.img:15-10[alt]"
 msgid "Erica Saffron"
-msgstr ""
+msgstr "和久井えりか"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div:185-9
 msgid ""
@@ -873,33 +872,33 @@ msgstr ""
 
 #: kindness-box.html%2Bhtml.body.footer.div.div:428-43
 msgid "Schedule a call →"
-msgstr ""
+msgstr "オンライン面談を予約する →"
 
 #: kindness-box.html%2Bhtml.body.footer.div.ul.li:432-7
 msgctxt "kindness-box.html+main.div.ul.li:266-6"
 msgid "Home"
-msgstr ""
+msgstr "ホーム"
 
 #: kindness-box.html%2Bhtml.body.footer.div.ul.li:433-7
 msgctxt "kindness-box.html+main.div.ul.li:267-6"
 msgid "Case studies"
-msgstr ""
+msgstr "ケーススタディ"
 
 #: kindness-box.html%2Bhtml.body.footer.div.ul.li:434-7
 msgctxt "kindness-box.html+main.div.ul.li:268-6"
 msgid "Blog"
-msgstr ""
+msgstr "ブログ"
 
 #: kindness-box.html%2Bhtml.body.footer.div.ul.li:435-7
 msgctxt "kindness-box.html+main.div.ul.li:269-6"
 msgid "About"
-msgstr ""
+msgstr "プロフィール"
 
 #: kindness-box.html%2Bhtml.body.footer.div.ul.li:436-7
 msgctxt "kindness-box.html+main.div.ul.li:270-6"
 msgid "Contact"
-msgstr ""
+msgstr "お問い合わせ"
 
 #: kindness-box.html%2Bhtml.body.footer.div.p:438-5
 msgid "© 2026 Erica Saffron"
-msgstr ""
+msgstr "© 2026 和久井えりか"

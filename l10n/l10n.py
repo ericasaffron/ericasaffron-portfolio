@@ -84,6 +84,10 @@ def localise_paths(html, page, locale):
         html,
         flags=re.S,
     )
+    # hCaptcha otherwise follows the visitor's browser language, so a Japanese
+    # page viewed in an English browser would show "I am human".
+    if locale != "qps-ploc":
+        html = html.replace("js.hcaptcha.com/1/api.js\"", f"js.hcaptcha.com/1/api.js?hl={locale}\"")
     return html
 
 

@@ -1,6 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: ericasaffron.com\n"
+msgstr "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 15:10+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
@@ -14,54 +13,54 @@ msgstr ""
 
 #: information-architecture.html%2Bhtml[lang]:2-1
 msgid "en"
-msgstr ""
+msgstr "ja"
 
 #: information-architecture.html%2Bhtml.head.title:6-1
 msgid "Information Architecture: Skincare Website | Erica Saffron"
-msgstr ""
+msgstr "情報アーキテクチャ：スキンケアウェブサイト｜和久井えりか"
 
 #: information-architecture.html%2Bhtml.head.meta[content]:7-1
 msgid ""
 "A full IA project for a skincare e-commerce and community platform, from "
 "domain research and card sorting to sitemap, user journey, and wireframes."
-msgstr ""
+msgstr "スキンケアのECとコミュニティを兼ねたプラットフォームの情報アーキテクチャ（IA）を一貫して設計。ドメインリサーチやカードソーティングから、サイトマップ、ユーザージャーニー、ワイヤーフレームまでを網羅。"
 
 #: information-architecture.html%2Bhtml.body.div:145-3
 msgid "Skip to main content"
-msgstr ""
+msgstr "メインコンテンツへスキップ"
 
 #: information-architecture.html%2Bhtml.body.nav.div.a[aria-label]:149-7
 msgid "Erica Saffron home"
-msgstr ""
+msgstr "和久井えりかのホーム"
 
 #: information-architecture.html%2Bhtml.body.nav.div.a.img[alt]:150-9
 msgid "Erica Saffron"
-msgstr ""
+msgstr "和久井えりか"
 
 #: information-architecture.html%2Bhtml.body.nav.div.ul.li:153-9
 msgctxt "information-architecture.html+navLinks.li:1-2"
 msgid "Home"
-msgstr ""
+msgstr "ホーム"
 
 #: information-architecture.html%2Bhtml.body.nav.div.ul.li:154-9
 msgctxt "information-architecture.html+navLinks.li:2-2"
 msgid "Case studies"
-msgstr ""
+msgstr "ケーススタディ"
 
 #: information-architecture.html%2Bhtml.body.nav.div.ul.li:155-9
 msgctxt "information-architecture.html+navLinks.li:3-2"
 msgid "Blog"
-msgstr ""
+msgstr "ブログ"
 
 #: information-architecture.html%2Bhtml.body.nav.div.ul.li:156-9
 msgctxt "information-architecture.html+navLinks.li:4-2"
 msgid "About"
-msgstr ""
+msgstr "プロフィール"
 
 #: information-architecture.html%2Bhtml.body.nav.div.ul.li:157-9
 msgctxt "information-architecture.html+navLinks.li:5-2"
 msgid "Contact"
-msgstr ""
+msgstr "お問い合わせ"
 
 #: information-architecture.html%2Bhtml.body.nav.div.ul:157-47
 msgid "日本語"
@@ -69,11 +68,11 @@ msgstr ""
 
 #: information-architecture.html%2Bhtml.body.nav.div.button[aria-label]:160-7
 msgid "Open navigation menu"
-msgstr ""
+msgstr "ナビゲーションメニューを開く"
 
 #: information-architecture.html%2Bhtml.body.nav.div.button[data-label-close]:160-7
 msgid "Close navigation menu"
-msgstr ""
+msgstr "ナビゲーションメニューを閉じる"
 
 #: information-architecture.html%2Bhtml.body.main.div:168-3
 msgid "All case studies"
@@ -100,7 +99,7 @@ msgstr ""
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.img[alt]:181-11
 msgctxt "information-architecture.html+main.div.div.div.div.img:15-10[alt]"
 msgid "Erica Saffron"
-msgstr ""
+msgstr "和久井えりか"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div:185-9
 msgid ""
@@ -501,33 +500,33 @@ msgstr ""
 
 #: information-architecture.html%2Bhtml.body.footer.div.div:341-43
 msgid "Schedule a call →"
-msgstr ""
+msgstr "オンライン面談を予約する →"
 
 #: information-architecture.html%2Bhtml.body.footer.div.ul.li:345-7
 msgctxt "information-architecture.html+main.div.ul.li:179-6"
 msgid "Home"
-msgstr ""
+msgstr "ホーム"
 
 #: information-architecture.html%2Bhtml.body.footer.div.ul.li:346-7
 msgctxt "information-architecture.html+main.div.ul.li:180-6"
 msgid "Case studies"
-msgstr ""
+msgstr "ケーススタディ"
 
 #: information-architecture.html%2Bhtml.body.footer.div.ul.li:347-7
 msgctxt "information-architecture.html+main.div.ul.li:181-6"
 msgid "Blog"
-msgstr ""
+msgstr "ブログ"
 
 #: information-architecture.html%2Bhtml.body.footer.div.ul.li:348-7
 msgctxt "information-architecture.html+main.div.ul.li:182-6"
 msgid "About"
-msgstr ""
+msgstr "プロフィール"
 
 #: information-architecture.html%2Bhtml.body.footer.div.ul.li:349-7
 msgctxt "information-architecture.html+main.div.ul.li:183-6"
 msgid "Contact"
-msgstr ""
+msgstr "お問い合わせ"
 
 #: information-architecture.html%2Bhtml.body.footer.div.p:351-5
 msgid "© 2026 Erica Saffron"
-msgstr ""
+msgstr "© 2026 和久井えりか"

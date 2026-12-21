@@ -14,7 +14,7 @@ Decide these before the MTPE pass, then give the guide to the MT engine as instr
 | Register | です/ます (polite, standard for portfolios) or だ/である (plain, used in some case-study writing) | です/ます |
 | First person | 私, わたし, or avoid the pronoun (common in Japanese) | Leave it out where possible; 私 when needed |
 | Your name | Latin letters, katakana, or both | 和久井えりか (Japanese name used on all /ja/ pages) |
-| Job title | Katakana (UXデザイナー) or a Japanese compound | UXデザイナー／リサーチャー |
+| Job title | Katakana (UXデザイナー) or a Japanese compound | UXデザイナー/リサーチャー |
 | Loanword long vowels | Keep the final ー (ユーザー, インターフェース) or drop it (ユーザ) | Current standard (JIS/Microsoft): keep |
 | Katakana compounds | Separate with ・ (ユーザー・リサーチ), a space, or nothing (ユーザーリサーチ) | No separator (ユーザーリサーチ); ・ only in proper names (キングス・クロス駅) |
 | Punctuation | 、。 (standard) or ，． | 、。 |
