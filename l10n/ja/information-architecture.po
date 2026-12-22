@@ -205,7 +205,7 @@ msgstr ""
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:201-98
 msgid "Annotated page-level wireframes"
-msgstr "ページごとの注釈付きワイヤーフレーム"
+msgstr "ページごとの注釈付き"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:204-34
 msgctxt "information-architecture.html+main.div.div.div.div.div:38-33"
