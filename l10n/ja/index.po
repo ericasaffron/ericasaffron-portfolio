@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:10+0100\n"
+"POT-Creation-Date: 2026-12-22 20:13+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -251,15 +251,15 @@ msgstr ""
 #: index.html%2Bhtml.body.main.section.div.div.a.div.p:176-15
 msgid ""
 "A cosy Apple Arcade game where players collect over 100 Pusheens, decorate "
-"rooms and play puzzle minigames."
+"rooms and play puzzle minigames. I worked on its UX design."
 msgstr ""
 "100匹以上のプシーンを集め、お部屋のデコレーションやパズルミニゲームを楽しむ"
-"Apple Arcadeの癒し系ゲーム。"
+"Apple Arcadeの癒し系ゲーム。UXデザインを担当。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:177-15
 msgctxt "index.html+main.section.div.div.a.div.div:138-12"
 msgid "View project ↗"
-msgstr "プロジェクトを見る↗"
+msgstr "プロジェクトを見る ↗"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:184-15
 msgctxt "index.html+main.section.div.div.a.div.img:145-12[alt]"
@@ -286,7 +286,7 @@ msgstr ""
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:192-15
 msgctxt "index.html+main.section.div.div.a.div.div:153-12"
 msgid "View project ↗"
-msgstr "プロジェクトを見る↗"
+msgstr "プロジェクトを見る ↗"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:199-15
 msgctxt "index.html+main.section.div.div.a.div.img:160-12[alt]"
@@ -312,7 +312,7 @@ msgstr "Apple Vision Pro初のカートレースゲームのUI/UXデザイン。
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:208-15
 msgctxt "index.html+main.section.div.div.a.div.div:169-12"
 msgid "View project ↗"
-msgstr "プロジェクトを見る↗"
+msgstr "プロジェクトを見る ↗"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:215-15
 msgid "Warped Kart Racers for iOS"
@@ -333,7 +333,7 @@ msgstr "Electric Square社開発のiOS向けカートレースゲームのUI/UX�
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:224-15
 msgctxt "index.html+main.section.div.div.a.div.div:185-12"
 msgid "View project ↗"
-msgstr "プロジェクトを見る↗"
+msgstr "プロジェクトを見る ↗"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:231-15
 msgctxt "index.html+main.section.div.div.a.div.img:192-12[alt]"
@@ -359,7 +359,7 @@ msgstr "EAの看板レーシングゲームシリーズのUI/UXデザインと�
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:240-15
 msgctxt "index.html+main.section.div.div.a.div.div:201-12"
 msgid "View project ↗"
-msgstr "プロジェクトを見る↗"
+msgstr "プロジェクトを見る ↗"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:248-15
 msgid ""
@@ -483,7 +483,7 @@ msgstr "© 2026 和久井えりか"
 
 #~ msgctxt "index.html+main.section.div.div.a.div.div:152-12"
 #~ msgid "View project ↗"
-#~ msgstr "プロジェクトを見る↗"
+#~ msgstr "プロジェクトを見る ↗"
 
 #~ msgctxt "index.html+main.section.div.div.a.div.div:166-12"
 #~ msgid "Warped Kart Racers for Apple Vision Pro"
@@ -491,15 +491,15 @@ msgstr "© 2026 和久井えりか"
 
 #~ msgctxt "index.html+main.section.div.div.a.div.div:168-12"
 #~ msgid "View project ↗"
-#~ msgstr "プロジェクトを見る↗"
+#~ msgstr "プロジェクトを見る ↗"
 
 #~ msgctxt "index.html+main.section.div.div.a.div.div:184-12"
 #~ msgid "View project ↗"
-#~ msgstr "プロジェクトを見る↗"
+#~ msgstr "プロジェクトを見る ↗"
 
 #~ msgctxt "index.html+main.section.div.div.a.div.div:200-12"
 #~ msgid "View project ↗"
-#~ msgstr "プロジェクトを見る↗"
+#~ msgstr "プロジェクトを見る ↗"
 
 #~ msgctxt "index.html+main.section.div.div.a.div.div:233-12"
 #~ msgid "View case study →"

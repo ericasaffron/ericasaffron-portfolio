@@ -102,7 +102,7 @@ msgstr "まだ記事は公開されていません。しばらくしてから再
 #. Link text on each article card. The articles themselves are in English.
 #: blog.html%2Bhtml.body.main.section.div.p:139-9
 msgid "Read on Medium ↗"
-msgstr "Mediumで読む↗"
+msgstr "Mediumで読む ↗"
 
 #: blog.html%2Bhtml.body.main.div.div.h2:146-9
 msgid "Let's create your<br>next big idea."
