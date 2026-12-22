@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 14:14+0100\n"
+"POT-Creation-Date: 2026-12-22 14:15+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -233,11 +233,9 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:184-7
 msgid ""
-"I translated the app's interface text directly in its strings file, working "
-"in StackBlitz, an online code editor. I edited the text inside the code, "
-"changing only the strings and keeping the code around them intact. Each "
-"string came with a comment from the developer explaining where it appeared "
-"and what it did."
+"I translated the app's interface text directly in its Japanese strings file, "
+"working in StackBlitz, an online editor. Each string came with a comment "
+"from the developer explaining where it appeared and what it did."
 msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:185-7
