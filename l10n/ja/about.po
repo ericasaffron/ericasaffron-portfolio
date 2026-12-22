@@ -89,8 +89,8 @@ msgid ""
 "enjoyable to use.”"
 msgstr ""
 "「日常的なやり取りをスムーズでストレスのない体験に変える、そんなデザインの力"
-"に惹かれています」<br><br>私の目標は、機能的であるだけでなく、心から楽しく使"
-"える、使いやすいプロダクトをつくることです。"
+"に惹かれています。<br><br>私の目標は、機能的であるだけでなく、心から楽しく使"
+"える、使いやすいプロダクトをつくることです。」"
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.img[alt]:58-15
 msgid "Erica Saffron, UX Designer and Researcher"
