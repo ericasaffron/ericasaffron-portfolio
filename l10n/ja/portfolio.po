@@ -390,7 +390,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:212-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:148-6"
 msgid "View on ArtStation ↗"
-msgstr "ArtStationで作品を見る↗"
+msgstr "ArtStationで作品を見る ↗"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:218-15
 msgid "World Cities poster"
@@ -419,7 +419,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:227-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:163-6"
 msgid "View on ArtStation ↗"
-msgstr "ArtStationで作品を見る↗"
+msgstr "ArtStationで作品を見る ↗"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:233-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:169-6[alt]"
@@ -444,13 +444,13 @@ msgid ""
 "Fan art poster for Studio Ghibli's My Neighbour Totoro, made with digital "
 "illustration and print design."
 msgstr ""
-"スタジオジブリ作品『となりのトトロ』のファンアートポスター。デジタルイラスト"
-"で描き、印刷用にデザインしました。"
+"スタジオジブリ作品『となりのトトロ』のファンアートポスター。デジタルで描いた"
+"イラストを、印刷用にデザイン。"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:242-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:178-6"
 msgid "View on ArtStation ↗"
-msgstr "ArtStationで作品を見る↗"
+msgstr "ArtStationで作品を見る ↗"
 
 #: portfolio.html%2Bhtml.body.main.div.div.h2:253-9
 msgid "Let's create your<br>next big idea."
