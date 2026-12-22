@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 19:53+0100\n"
+"POT-Creation-Date: 2026-12-22 20:18+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -128,6 +128,14 @@ msgid ""
 msgstr ""
 "大学院在学中は、参加型デザイン、情報アーキテクチャ、インタラクションデザイン"
 "といった分野にわたるユーザーリサーチを実施しました。"
+
+#: about.html%2Bhtml.body.main.section.div.div.div.p:64-155
+msgid ""
+"I'm eligible to work in both the UK and Japan, and I'm open to opportunities "
+"in either country or remote."
+msgstr ""
+"イギリスと日本の両方で就労資格があり、両国でのお仕事やリモートワークの機会を"
+"探しています。"
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div:65-13
 msgctxt "about.html+main.section.div.div.div.div:27-10"
