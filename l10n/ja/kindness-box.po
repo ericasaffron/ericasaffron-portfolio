@@ -18,7 +18,7 @@ msgstr "ja"
 
 #: kindness-box.html%2Bhtml.head.title:6-1
 msgid "The Kindness Box | Erica Saffron"
-msgstr "優しさの箱 | エリカ・サフラン"
+msgstr "親切ボックス｜和久井えりか"
 
 #: kindness-box.html%2Bhtml.head.meta[content]:7-1
 msgid ""

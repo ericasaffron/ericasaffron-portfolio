@@ -297,7 +297,7 @@ msgstr "Warped Kart Racers（Apple Vision Pro版）"
 msgid ""
 "<span class=\"tag\">UI/UX</span> <span class=\"tag\">Mixed Reality</span>"
 msgstr ""
-"<span class=\"tag\">UI/UX</span><span class=\"tag\">ミックスドリアリティ</"
+"<span class=\"tag\">UI/UX</span> <span class=\"tag\">ミックスドリアリティ</"
 "span>"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:206-15
@@ -320,7 +320,7 @@ msgstr "Warped Kart Racers（iOS版）"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:218-15
 msgid "<span class=\"tag\">UI/UX</span> <span class=\"tag\">iOS</span>"
-msgstr ""
+msgstr "<span class=\"tag\">UI/UX</span> <span class=\"tag\">iOS</span>"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:222-15
 msgid "Warped Kart Racers"
@@ -343,7 +343,9 @@ msgstr ""
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:234-15
 msgid ""
 "<span class=\"tag\">UI/UX</span> <span class=\"tag\">Vector Graphics</span>"
-msgstr "<span class=\"tag\">UI/UX</span><span class=\"tag\">ベ グラフィックス</span>"
+msgstr ""
+"<span class=\"tag\">UI/UX</span> <span class=\"tag\">ベクターグラフィック</"
+"span>"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:238-15
 msgctxt "index.html+main.section.div.div.a.div.div:199-12"
@@ -371,7 +373,7 @@ msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Interaction "
 "Design</span>"
 msgstr ""
-"<span class=\"tag\">UXリサーチ</span><span class=\"tag\">"
+"<span class=\"tag\">UXリサーチ</span> <span class=\"tag\">"
 "インタラクションデザイン</span>"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:255-15
@@ -400,8 +402,8 @@ msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Information "
 "Architecture</span>"
 msgstr ""
-"<span class=\"tag\">UXリサーチ</span><span class=\"tag\">情報アーキテクチャ</"
-"span>"
+"<span class=\"tag\">UXリサーチ</span> <span class=\"tag\">情報"
+"アーキテクチャ</span>"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:271-15
 msgid "Skincare Website Architecture"
@@ -429,7 +431,7 @@ msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Participatory "
 "Design</span>"
 msgstr ""
-"<span class=\"tag\">UXリサーチ</span><span class=\"tag\">参加型デザイン</"
+"<span class=\"tag\">UXリサーチ</span> <span class=\"tag\">参加型デザイン</"
 "span>"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:287-15
