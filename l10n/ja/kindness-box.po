@@ -102,10 +102,9 @@ msgid ""
 "become a site of human connection through field research, iterative "
 "prototyping, and a high-fidelity interactive vending machine concept."
 msgstr ""
-"キングス・クロス駅を、人と人がつながる場にできないか。チームでこの問いに取り"
-"組んだインタラクションデザインのプロジェクトです。現地でのリサーチと反復的な"
-"プロトタイピングを重ね、ハイファイなインタラクティブ自動販売機のコンセプトに"
-"まとめました。"
+"キングス・クロス駅を、人と人がつながる場所にできないか。チームでこの問いに向"
+"き合い、現地でのリサーチとプロトタイプづくりを重ねて、親切を届け合える自動販"
+"売機をデザインしました。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.img[alt]:181-11
 msgctxt "kindness-box.html+main.div.div.div.div.img:15-10[alt]"
