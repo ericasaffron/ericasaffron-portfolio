@@ -323,9 +323,9 @@ msgid ""
 "distinct user needs that shaped all subsequent design decisions."
 msgstr ""
 "さまざまな曜日・時間帯にキングス・クロス駅を訪れて観察を行い、その後、長距離"
-"列車の利用客、通勤客、駅員、ホームレスの方、観光客など15人にインタビューしま"
-"した。インタビューから見えてきた2つの異なるユーザーニーズが、その後のデザイン"
-"判断すべての土台になりました。"
+"列車の利用客、通勤客、駅員、路上生活をしている人、観光客など15人に"
+"インタビューしました。インタビューから見えてきた2つの異なるユーザーニーズが、"
+"その後のデザイン判断すべての土台になりました。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:230-37
 msgid "Helen Sharpe persona portrait"
