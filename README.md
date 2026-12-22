@@ -14,6 +14,9 @@ ericasaffron/
 ├── kindness-box.html              # Case study: The Kindness Box
 ├── information-architecture.html  # Case study: Information Architecture, Skincare Website
 ├── participatory-design.html      # Case study: The Magical Farm Workshop
+├── skincare-app-localisation.html # Case study: Japanese Localisation, Skincare Routine App
+├── favicon.ico, favicon.png       # Tab icon, made from the "es" logo
+├── apple-touch-icon.png           # Home screen icon for iPhone and iPad
 ├── css/
 │   └── style.css                  # All styles (shared across every page)
 ├── js/
@@ -26,20 +29,22 @@ ericasaffron/
 
 The `portfolio.html` grid currently shows, in order:
 
-| Project | Category | Links to |
-|---|---|---|
-| FIFA Heros | UI/UX | playfifaheroes.com |
-| Warped Kart Racers for Apple Vision Pro | UI/UX, Mixed Reality | livelystudio.com |
-| Warped Kart Racers (iOS) | UI/UX | electricsquare.com |
-| Need for Speed Unbound | UI/UX, Vector Graphics | electricsquare.com |
-| The Kindness Box | UX Research, Interaction Design, Prototyping | `kindness-box.html` |
-| Information Architecture: Skincare Website | UX Research, Information Architecture | `information-architecture.html` |
-| Magical Farm Workshop | UX Research, Participatory Design | `participatory-design.html` |
-| Dr. Barker's | Graphic Design, Packaging | ArtStation |
-| World Cities | Graphic Design, Poster Design | ArtStation |
-| Totoro Poster | Graphic Design, Illustration | ArtStation |
+| Project | Tags | Filters | Links to |
+|---|---|---|---|
+| Pusheen's Place | UX Design, Playtesting | UI/UX, UX Research | livelystudio.com |
+| FIFA Heroes | UI/UX | UI/UX | playfifaheroes.com |
+| Warped Kart Racers for Apple Vision Pro | UI/UX, Mixed Reality | UI/UX, Interaction Design | livelystudio.com |
+| Warped Kart Racers (iOS) | UI/UX, iOS | UI/UX, Interaction Design | electricsquare.com |
+| Need for Speed Unbound | UI/UX, Vector Graphics | UI/UX | electricsquare.com |
+| The Kindness Box | UX Research, Interaction Design, Prototyping | UX Research, Interaction Design | `kindness-box.html` |
+| Information Architecture: Skincare Website | UX Research, Information Architecture | UX Research | `information-architecture.html` |
+| Magical Farm Workshop | UX Research, Participatory Design | UX Research | `participatory-design.html` |
+| Japanese Localisation: Skincare Routine App | Localisation, Japanese Translation | Localisation | `skincare-app-localisation.html` |
+| Dr. Barker's | Graphic Design, Packaging | Graphic Design | ArtStation |
+| World Cities | Graphic Design, Poster Design | Graphic Design | ArtStation |
+| Totoro Poster | Graphic Design, Illustration | Graphic Design | ArtStation |
 
-Cards can be filtered by category (All, UX Research, Interaction Design, UI/UX, Graphic Design) using the filter bar at the top of the page.
+Cards can be filtered by category (All, UX Research, Interaction Design, UI/UX, Localisation, Graphic Design) using the filter bar at the top of the page. The homepage's Selected Works section shows a shorter selection, with Pusheen's Place first.
 
 ## Images
 
