@@ -18,7 +18,7 @@ msgstr "ja"
 
 #: kindness-box.html%2Bhtml.head.title:6-1
 msgid "The Kindness Box | Erica Saffron"
-msgstr ""
+msgstr "優しさの箱 | エリカ・サフラン"
 
 #: kindness-box.html%2Bhtml.head.meta[content]:7-1
 msgid ""
@@ -77,7 +77,7 @@ msgstr "ナビゲーションメニューを閉じる"
 
 #: kindness-box.html%2Bhtml.body.main.div:168-3
 msgid "All case studies"
-msgstr ""
+msgstr "すべてのケーススタディ"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div:172-9
 msgid ""
@@ -134,7 +134,7 @@ msgstr ""
 
 #: kindness-box.html%2Bhtml.body.main.div.div.h2:197-7
 msgid "Overview"
-msgstr ""
+msgstr "概要"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.p:198-7
 msgid ""
@@ -148,7 +148,7 @@ msgstr ""
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:200-27
 msgid "Interviews"
-msgstr ""
+msgstr "インタビュー"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:200-67
 msgid "15"
@@ -782,7 +782,7 @@ msgstr ""
 
 #: kindness-box.html%2Bhtml.body.main.div.div.h2:373-7
 msgid "What I learned"
-msgstr ""
+msgstr "学んだこと"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:376-11
 msgid "On designing for emotional context, not just task completion"
@@ -838,7 +838,7 @@ msgstr ""
 
 #: kindness-box.html%2Bhtml.body.main.div.div.h2:395-7
 msgid "Skills demonstrated"
-msgstr ""
+msgstr "活かしたスキル"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div:396-7
 msgid ""
@@ -857,19 +857,19 @@ msgstr ""
 
 #: kindness-box.html%2Bhtml.body.div.div.div:418-5
 msgid "Tap to zoom · Pinch to zoom · Drag to pan · Esc to close"
-msgstr ""
+msgstr "タップで拡大 · ピンチで拡大縮小 · ドラッグで移動 · Escで閉じる"
 
 #: kindness-box.html%2Bhtml.body.div.div.div.button[aria-label]:420-7
 msgid "Close image preview"
-msgstr ""
+msgstr "拡大表示を閉じる"
 
 #: kindness-box.html%2Bhtml.body.div.div.div.button:420-7
 msgid "Close"
-msgstr ""
+msgstr "閉じる"
 
 #: kindness-box.html%2Bhtml.body.footer.div.div.h2:428-7
 msgid "Let's create your next big idea."
-msgstr ""
+msgstr "次の大きなアイデアを、一緒にかたちにしましょう。"
 
 #: kindness-box.html%2Bhtml.body.footer.div.div:428-43
 msgid "Schedule a call →"

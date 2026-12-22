@@ -25,9 +25,10 @@ msgid ""
 "A full IA project for a skincare e-commerce and community platform, from "
 "domain research and card sorting to sitemap, user journey, and wireframes."
 msgstr ""
-"スキンケアのECとコミュニティを兼ねたプラットフォームの情報アーキテクチャ（IA"
-"）を一貫して設計。ドメインリサーチやカードソーティングから、サイトマップ、"
-"ユーザージャーニー、ワイヤーフレームまでを網羅。"
+"スキンケアのオンラインショップとコミュニティを兼ねたプラットフォームの情報"
+"アーキテクチャ（IA）を、一貫して設計したプロジェクトです。ドメインリサーチや"
+"カードソーティングから、サイトマップ、ユーザージャーニー、ワイヤーフレームま"
+"でを手がけました。"
 
 #: information-architecture.html%2Bhtml.body.div:145-3
 msgid "Skip to main content"
@@ -80,7 +81,7 @@ msgstr "ナビゲーションメニューを閉じる"
 
 #: information-architecture.html%2Bhtml.body.main.div:168-3
 msgid "All case studies"
-msgstr ""
+msgstr "すべてのケーススタディ"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div:172-9
 msgid ""
@@ -88,21 +89,24 @@ msgid ""
 "Research</span> <span class=\"tag\">Card Sorting</span> <span class=\"tag\">"
 "Wireframing</span>"
 msgstr ""
+"<span class=\"tag\">情報アーキテクチャ</span> <span class=\"tag\">UX"
+"リサーチ</span> <span class=\"tag\">カードソーティング</span> <span "
+"class=\"tag\">ワイヤーフレーム作成</span>"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.h1:178-9
 msgid "Information Architecture: Skincare Website"
-msgstr ""
+msgstr "スキンケアサイトの情報アーキテクチャ"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.p:179-9
-#, fuzzy
 msgid ""
 "A full IA project for a skincare e-commerce and community platform, from "
 "domain research and card sorting to sitemap, user journey, and annotated "
 "wireframes for four key page types."
 msgstr ""
-"スキンケアのECとコミュニティを兼ねたプラットフォームの情報アーキテクチャ（IA"
-"）を一貫して設計。ドメインリサーチやカードソーティングから、サイトマップ、"
-"ユーザージャーニー、ワイヤーフレームまでを網羅。"
+"スキンケアのオンラインショップとコミュニティを兼ねたプラットフォームの情報"
+"アーキテクチャ（IA）を、一貫して設計したプロジェクトです。ドメインリサーチや"
+"カードソーティングから、サイトマップ、ユーザージャーニー、主要4ページの"
+"ワイヤーフレームまでを手がけました。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.img[alt]:181-11
 msgctxt "information-architecture.html+main.div.div.div.div.img:15-10[alt]"
@@ -114,22 +118,29 @@ msgid ""
 "<span class=\"meta-label\">Role</span><span class=\"meta-value\">UX "
 "Researcher &amp; Designer</span>"
 msgstr ""
+"<span class=\"meta-label\">役割</span><span class=\"meta-value\">UX"
+"リサーチャー/デザイナー</span>"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div:186-9
 msgid ""
 "<span class=\"meta-label\">Context</span><span class=\"meta-value\">INM401 "
 "MSc HCID, Information Architecture module</span>"
 msgstr ""
+"<span class=\"meta-label\">背景</span><span class=\"meta-value\">"
+"ヒューマンコンピューターインタラクションデザイン修士コース「情報"
+"アーキテクチャ」科目（INM401）</span>"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div:187-9
 msgid ""
 "<span class=\"meta-label\">Methods</span><span class=\"meta-value\">"
 "Interviews, card sorting, competitor analysis</span>"
 msgstr ""
+"<span class=\"meta-label\">手法</span><span class=\"meta-value\">インタビュー"
+"、カードソーティング、競合分析</span>"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.h2:195-7
 msgid "Overview"
-msgstr ""
+msgstr "概要"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.p:196-7
 msgid ""
@@ -139,22 +150,27 @@ msgid ""
 "domain, the users, and how existing skincare websites organise their "
 "content. The deliverables spanned the full IA process."
 msgstr ""
+"このプロジェクトは、ニキビに悩む若年層を対象としたスキンケアウェブサイトの情"
+"報アーキテクチャを、ゼロから設計する課題でした。いきなり構造設計に取りかかる"
+"のではなく、まずは調査を行い、対象分野やユーザー、既存の"
+"スキンケアウェブサイトがどのようにコンテンツを構成しているかを理解することか"
+"ら始めました。成果物は、IA設計のプロセス全体に及びます。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:198-27
 msgid "Interviews"
-msgstr ""
+msgstr "インタビュー"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:198-67
 msgid "3+"
-msgstr ""
+msgstr "3名以上"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:198-99
 msgid "Domain experts &amp; skincare consumers"
-msgstr ""
+msgstr "専門家とスキンケアユーザー"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:199-27
 msgid "Card sort"
-msgstr ""
+msgstr "カードソート"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:199-66
 msgid "5"
@@ -162,11 +178,11 @@ msgstr ""
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:199-97
 msgid "Participants on OptimalWorkshop"
-msgstr ""
+msgstr "参加者（OptimalWorkshopで実施）"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:200-27
 msgid "Competitor sites"
-msgstr ""
+msgstr "競合サイト"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:200-73
 msgctxt "information-architecture.html+main.div.div.div.div.div:34-72"
@@ -175,12 +191,12 @@ msgstr ""
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:200-104
 msgid "Analysed for navigation patterns"
-msgstr ""
+msgstr "ナビゲーションパターンを分析"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:201-27
 msgctxt "information-architecture.html+main.div.div.div.div.div:35-26"
 msgid "Wireframes"
-msgstr ""
+msgstr "ワイヤーフレーム"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:201-67
 msgctxt "information-architecture.html+main.div.div.div.div.div:35-66"
@@ -189,48 +205,50 @@ msgstr ""
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:201-98
 msgid "Annotated page-level wireframes"
-msgstr ""
+msgstr "ページごとの注釈付きワイヤーフレーム"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:204-34
 msgctxt "information-architecture.html+main.div.div.div.div.div:38-33"
 msgid "Domain model"
-msgstr ""
+msgstr "ドメインモデル"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:204-83
 msgid "Entities, relationships, and vocabulary of the skincare space"
-msgstr ""
+msgstr "スキンケア分野の要素や関係性、用語"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:205-34
 msgctxt "information-architecture.html+main.div.div.div.div.div:39-33"
 msgid "Sitemap"
-msgstr ""
+msgstr "サイトマップ"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:205-78
 msgid "Full navigation structure with faceted filters and global nav"
 msgstr ""
+"ァセットによる絞り込みとグローバルナビゲーションを含む、サイト全体の"
+"ナビゲーション構造"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:206-34
 msgctxt "information-architecture.html+main.div.div.div.div.div:40-33"
 msgid "User journey"
-msgstr ""
+msgstr "ユーザージャーニー"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:206-83
 msgid "Task flow for finding and saving a product"
-msgstr ""
+msgstr "商品を探して保存するまでのタスクフロー"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:207-34
 msgctxt "information-architecture.html+main.div.div.div.div.div:41-33"
 msgid "Wireframes"
-msgstr ""
+msgstr "ワイヤーフレーム"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:207-81
 msgid "Four annotated page types covering core user tasks"
-msgstr ""
+msgstr "主なユーザータスクに対応した、4種類のページ（注釈付き）"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.h2:212-7
 msgctxt "information-architecture.html+main.div.div.h2:46-6"
 msgid "Domain model"
-msgstr ""
+msgstr "ドメインモデル"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.p:213-7
 msgid ""
@@ -239,6 +257,9 @@ msgid ""
 "out the key entities, relationships, and vocabulary before touching any "
 "structure."
 msgstr ""
+"スキンケア分野への理解を深めるため、3名の専門家にインタビューを行い、競合とな"
+"るスキンケア関連のウェブサイトやブログ4件を分析しました。構造を考え始める前に"
+"、主要な要素や関係性、用語を洗い出すことが目的でした。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.p:214-7
 msgid ""
@@ -249,10 +270,16 @@ msgid ""
 "night-time). Dermatologists and community forums emerged as secondary actors "
 "that feed into how consumers find and evaluate products."
 msgstr ""
+"ドメインモデルでは、「スキンケア」を中心となる要素に据え、そこから3つの重要な"
+"クラスターが広がっています。成分や製品タイプ、レビューを含む「スキンケア製品"
+"」、肌タイプや肌の悩み、ルーティンで定義される「スキンケアユーザー」、朝と夜"
+"の「スキンケアルーティン」の3つです。また、皮膚科医やオンラインのコミュニティ"
+"も、ユーザーが製品を探して評価する際に影響を与える副次的な存在として浮かび上"
+"がりました。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div:216-9
 msgid "Research insight"
-msgstr ""
+msgstr "リサーチインサイト"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.p:217-9
 msgid ""
@@ -260,15 +287,18 @@ msgid ""
 "dominant way users described their relationship to products. This suggested "
 "that skin concern should be a primary navigation axis, not just a filter."
 msgstr ""
+"ユーザーが製品について語るとき、中心にあったのは肌の悩みでした。特に多かった"
+"のは、ニキビや肌荒れ、エイジングケアに関するものです。このことから、肌の悩み"
+"は単なるフィルターではなく、ナビゲーションの主軸にすべきだと考えました。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.figure.img[alt]:220-9
 msgid "Domain model diagram for the skincare website"
-msgstr ""
+msgstr "スキンケアウェブサイトのドメインモデル図"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.h2:225-7
 msgctxt "information-architecture.html+main.div.div.h2:59-6"
 msgid "Sitemap"
-msgstr ""
+msgstr "サイトマップ"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.p:226-7
 msgid ""
@@ -277,6 +307,10 @@ msgid ""
 "exercise on OptimalWorkshop with five participants. This helped me validate "
 "labels and group structures before building the sitemap."
 msgstr ""
+"インタビューで挙がった複数のスキンケアサイトの用語を比較し、最も伝わりやすい"
+"ラベルを選んで、OptimalWorkshopで5名が参加するオープンカードソートを設計しま"
+"した。これにより、サイトマップを作成する前にラベルやグループ構成を検証できま"
+"した。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.p:227-7
 msgid ""
@@ -287,10 +321,17 @@ msgid ""
 "ingredients, skin type, skin concerns, SPF content, price range, and average "
 "reviews."
 msgstr ""
+"完成したサイトマップでは、サイト全体を7つのトップレベルのセクションに整理しま"
+"した。「Skin 101」（スキンケアの基礎知識）、「Shop Skincare」（商品の購入）、"
+"「Skin Quiz」（肌診断クイズ）、「Routine Builder」（ルーティン作成）、「Skin "
+"Talk」（コミュニティフォーラム）、「Blog」、「User Profile」です。「Shop "
+"Skincare」セクションではファセットナビゲーションを採用し、製品タイプ、"
+"ブランド、主要成分、肌タイプ、肌の悩み、SPF値、価格帯、平均評価で絞り込めるよ"
+"うにしました。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div:229-9
 msgid "Design decision"
-msgstr ""
+msgstr "デザインの判断"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.p:230-9
 msgid ""
@@ -299,15 +340,19 @@ msgid ""
 "described their main goals: understanding their skin type and building a "
 "routine, not just browsing products."
 msgstr ""
+"「Routine Builder」と「Skin Quiz」は、機能のひとつとして奥に埋もれさせるので"
+"はなく、グローバルナビゲーションに配置しました。インタビューでユーザーが挙げ"
+"た主な目的が、ただ製品を見て回ることではなく、自分の肌タイプを知り、"
+"ルーティンを組み立てることだったからです。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.figure.img[alt]:233-9
 msgid "Sitemap diagram for the skincare website"
-msgstr ""
+msgstr "スキンケアウェブサイトのサイトマップ図"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.h2:238-7
 msgctxt "information-architecture.html+main.div.div.h2:72-6"
 msgid "User journey"
-msgstr ""
+msgstr "ユーザージャーニー"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.p:239-7
 msgid ""
@@ -317,6 +362,11 @@ msgid ""
 "in a single flow, giving a meaningful end-to-end view of how the IA performs "
 "under real use."
 msgstr ""
+"ユーザージャーニーでは、「The Ordinaryのニキビ向け角質ケアアイテムを探して、"
+"お気に入りに保存する」というタスクを設定しました。このタスクを選んだのは、"
+"グローバルナビゲーション、絞り込み検索、ユーザーアカウントの3つを、ひとつの流"
+"れの中で使うからです。実際の利用場面でIAがどう機能するかを、最初から最後まで"
+"確かめることができます。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.p:240-7
 msgid ""
@@ -325,15 +375,19 @@ msgid ""
 "favourites icon. Decision points around search versus browsed navigation are "
 "captured as branches in the flow."
 msgstr ""
+"このジャーニーでは、トップページから「Shop Skincare」セクションに進み、絞り込"
+"みを使って商品ページを開き、お気に入りアイコンから保存するまでの流れを示して"
+"います。検索を使うか、メニューからたどるかといった判断ポイントは、フローの分"
+"岐として表しました。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.figure.img[alt]:242-9
 msgid "User journey diagram for the skincare website"
-msgstr ""
+msgstr "スキンケアウェブサイトのユーザージャーニー図"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.h2:247-7
 msgctxt "information-architecture.html+main.div.div.h2:81-6"
 msgid "Wireframes"
-msgstr ""
+msgstr "ワイヤーフレーム"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.p:248-7
 msgid ""
@@ -342,18 +396,22 @@ msgid ""
 "users in interviews often searched by ingredient or brand name rather than "
 "browsing category trees."
 msgstr ""
+"それぞれのワイヤーフレームは、リサーチで得た具体的な知見を反映するように設計"
+"しました。すべてのページに、常に表示されるパンくずリストと検索バーを配置しま"
+"した。インタビューでは、ユーザーがカテゴリをたどるよりも、成分名やブランド名"
+"で検索することが多かったためです。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:251-37
 msgid "Wireframe 1: Skin 101 educational page"
-msgstr ""
+msgstr "ワイヤーフレーム1：Skin 101（基礎知識ページ）"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:253-13
 msgid "Wireframe 1"
-msgstr ""
+msgstr "ワイヤーフレーム1"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:254-13
 msgid "Skin 101: educational page"
-msgstr ""
+msgstr "Skin 101：基礎知識ページ"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.p:255-13
 msgid ""
@@ -361,36 +419,41 @@ msgid ""
 "products and blog recommendations. Pagination with \"Next page\" labels so "
 "users know what's coming."
 msgstr ""
+"記事を見渡しやすい、左側の縦型ナビゲーション。関連商品やおすすめのブログ記事"
+"を自動で表示。次に何が表示されるかわかるよう、「次のページ」ラベルを付けた"
+"ページネーション。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:259-37
 msgid "Wireframe 2: Shop Skincare results page"
-msgstr ""
+msgstr "ワイヤーフレーム2：Shop Skincare（検索結果ページ）"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:261-13
 msgid "Wireframe 2"
-msgstr ""
+msgstr "ワイヤーフレーム2"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:262-13
 msgid "Shop Skincare: results page"
-msgstr ""
+msgstr "Shop Skincare：検索結果ページ"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.p:263-13
 msgid ""
 "Faceted left-side navigation. Active filters shown as pills above results "
 "with individual clear options. Sort by popularity, price, and rating."
 msgstr ""
+"左側のファセットナビゲーション。適用中のフィルターを一覧の上にチップで表示し"
+"、1つずつ解除可能。人気順、価格順、評価順で並べ替え可能。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:267-37
 msgid "Wireframe 3: Product detail page"
-msgstr ""
+msgstr "ワイヤーフレーム3：商品詳細ページ"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:269-13
 msgid "Wireframe 3"
-msgstr ""
+msgstr "ワイヤーフレーム3"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:270-13
 msgid "Product detail page"
-msgstr ""
+msgstr "商品詳細ページ"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.p:271-13
 msgid ""
@@ -398,18 +461,21 @@ msgid ""
 "reviews before buying. Star rating breakdown, sort by Most Helpful, and "
 "\"Other Customers Also Bought\" recommendations."
 msgstr ""
+"レビュー欄を優先的に表示。インタビューで、ユーザーは購入前に必ずレビューを読"
+"むことがわかったため。星評価の内訳、「参考になった順」での並べ替え、「この商"
+"品を買った人はこんな商品も買っています」のおすすめ。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:275-37
 msgid "Wireframe 4: Skin Talk community forum"
-msgstr ""
+msgstr "ワイヤーフレーム4：Skin Talk（コミュニティフォーラム）"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:277-13
 msgid "Wireframe 4"
-msgstr ""
+msgstr "ワイヤーフレーム4"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.div:278-13
 msgid "Skin Talk: community forum"
-msgstr ""
+msgstr "Skin Talk：コミュニティフォーラム"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div.p:279-13
 msgid ""
@@ -417,14 +483,17 @@ msgid ""
 "Reddit, browsing by keyword, not category. Search by thread, tag, member "
 "name, or date range."
 msgstr ""
+"検索を中心にしたデザイン。インタビューでユーザーが、Redditなどではカテゴリで"
+"はなくキーワードで投稿を探していると話していたため。スレッド、タグ、メンバー"
+"名、期間で検索可能。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.h2:286-7
 msgid "What I learned"
-msgstr ""
+msgstr "学んだこと"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:289-11
 msgid "On letting research drive structure"
-msgstr ""
+msgstr "リサーチを起点に構造を考える"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.p:290-11
 msgid ""
@@ -433,10 +502,15 @@ msgid ""
 "consistently grouped by skin concern first. This shifted \"Shop by Skin "
 "Concern\" from a secondary filter to a top-level navigation option."
 msgstr ""
+"カードソートの結果を、そのままサイトマップに反映しました。当初は製品を"
+"カテゴリ別（保湿クリーム、美容液など）に整理しようと考えていましたが、参加者"
+"は一貫して、まず肌の悩み別にグループ分けしていました。これにより、「肌の悩み"
+"から探す」を補助的なフィルターから、トップレベルのナビゲーションへと格上げし"
+"ました。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:293-11
 msgid "On the difference between labels and structure"
-msgstr ""
+msgstr "ラベルと構造の違いについて"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.p:294-11
 msgid ""
@@ -445,10 +519,14 @@ msgid ""
 "Talk\" as more specific and welcoming for a skincare audience. Labels carry "
 "tone, not just meaning."
 msgstr ""
+"競合分析では、「Skin Talk」「Community」「Forums」はどれも同じものを指してい"
+"ました。しかしカードソートの参加者は、「Skin Talk」の方がより具体的で、"
+"スキンケアに関心のある人にとって親しみやすいと感じていました。ラベルは、意味"
+"だけでなくトーンも伝えます。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:297-11
 msgid "On designing for findability vs discoverability"
-msgstr ""
+msgstr "「探しやすさ」と「出会いやすさ」"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.p:298-11
 msgid ""
@@ -457,10 +535,16 @@ msgid ""
 "discoverability for users who don't yet know what they need. Having both in "
 "global nav was a deliberate choice to serve both mental models."
 msgstr ""
+"ファセットナビゲーションは「探しやすさ」を支えます。欲しいものが決まっている"
+"ユーザーは、条件を絞り込んで素早くたどり着けます。一方で「Skin Quiz」と「"
+"Routine Builder」は、「出会いやすさ」を担います。自分に何が必要かまだわからな"
+"いユーザーが、合うものに出会えるようにするための機能です。両方を"
+"グローバルナビゲーションに置いたのは、2つのメンタルモデルのどちらにも応えるた"
+"めの、意図的な判断でした。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:301-11
 msgid "On reviews as a trust signal"
-msgstr ""
+msgstr "信頼の証としてのレビューについて"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.p:302-11
 msgid ""
@@ -469,10 +553,14 @@ msgid ""
 "content area, not an afterthought, with multiple sort options, a rating "
 "breakdown, and a helpful/not helpful voting system."
 msgstr ""
+"ユーザーインタビューの参加者全員が、購入前にレビューを確認すると話していまし"
+"た。そのため、商品ページのレビュー欄は付け足しではなく、主要なコンテンツとし"
+"て設計しました。複数の並べ替え、評価の内訳、「参考になった／ならなかった」の"
+"投票機能を備えています。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.h2:308-7
 msgid "Skills demonstrated"
-msgstr ""
+msgstr "活かしたスキル"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div:309-7
 msgid ""
@@ -485,26 +573,34 @@ msgid ""
 "Annotated wireframing</span> <span class=\"skill-tag\">Research-led design</"
 "span>"
 msgstr ""
+"<span class=\"skill-tag\">ドメインモデリング</span> <span class=\"skill-"
+"tag\">オープンカードソーティング</span> <span class=\"skill-tag\">"
+"OptimalWorkshop</span> <span class=\"skill-tag\">競合分析</span> <span "
+"class=\"skill-tag\">専門家インタビュー</span> <span class=\"skill-tag\">"
+"サイトマップ設計</span> <span class=\"skill-tag\">ファセットナビゲーション</"
+"span> <span class=\"skill-tag\">ユーザージャーニーマッピング</span> <span "
+"class=\"skill-tag\">注釈付きワイヤーフレーム作成</span> <span class=\"skill-"
+"tag\">リサーチ主導のデザイン</span>"
 
 #: information-architecture.html%2Bhtml.body.div.div[aria-label]:327-3
 msgid "Expanded wireframe preview"
-msgstr ""
+msgstr "ワイヤーフレームの拡大表示"
 
 #: information-architecture.html%2Bhtml.body.div.div.div:331-5
 msgid "Tap to zoom · Pinch to zoom · Drag to pan · Esc to close"
-msgstr ""
+msgstr "タップで拡大 · ピンチで拡大縮小 · ドラッグで移動 · Escで閉じる"
 
 #: information-architecture.html%2Bhtml.body.div.div.div.button[aria-label]:333-7
 msgid "Close image preview"
-msgstr ""
+msgstr "拡大表示を閉じる"
 
 #: information-architecture.html%2Bhtml.body.div.div.div.button:333-7
 msgid "Close"
-msgstr ""
+msgstr "閉じる"
 
 #: information-architecture.html%2Bhtml.body.footer.div.div.h2:341-7
 msgid "Let's create your next big idea."
-msgstr ""
+msgstr "次の大きなアイデアを、一緒にかたちにしましょう。"
 
 #: information-architecture.html%2Bhtml.body.footer.div.div:341-43
 msgid "Schedule a call →"

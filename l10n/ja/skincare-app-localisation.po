@@ -14,7 +14,7 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml[lang]:2-1
 msgid "en"
-msgstr ""
+msgstr "ja"
 
 #: skincare-app-localisation.html%2Bhtml.head.title:6-1
 msgid "Japanese Localisation: Skincare Routine App | Erica Saffron"
@@ -28,40 +28,40 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.div:114-3
 msgid "Skip to main content"
-msgstr ""
+msgstr "メインコンテンツへスキップ"
 
 #: skincare-app-localisation.html%2Bhtml.body.nav.div.a[aria-label]:118-7
 msgid "Erica Saffron home"
-msgstr ""
+msgstr "和久井えりかのホーム"
 
 #: skincare-app-localisation.html%2Bhtml.body.nav.div.a.img[alt]:119-9
 msgid "Erica Saffron"
-msgstr ""
+msgstr "和久井えりか"
 
 #: skincare-app-localisation.html%2Bhtml.body.nav.div.ul.li:122-9
 msgctxt "skincare-app-localisation.html+navLinks.li:1-2"
 msgid "Home"
-msgstr ""
+msgstr "ホーム"
 
 #: skincare-app-localisation.html%2Bhtml.body.nav.div.ul.li:123-9
 msgctxt "skincare-app-localisation.html+navLinks.li:2-2"
 msgid "Case studies"
-msgstr ""
+msgstr "ケーススタディ"
 
 #: skincare-app-localisation.html%2Bhtml.body.nav.div.ul.li:124-9
 msgctxt "skincare-app-localisation.html+navLinks.li:3-2"
 msgid "Blog"
-msgstr ""
+msgstr "ブログ"
 
 #: skincare-app-localisation.html%2Bhtml.body.nav.div.ul.li:125-9
 msgctxt "skincare-app-localisation.html+navLinks.li:4-2"
 msgid "About"
-msgstr ""
+msgstr "プロフィール"
 
 #: skincare-app-localisation.html%2Bhtml.body.nav.div.ul.li:126-9
 msgctxt "skincare-app-localisation.html+navLinks.li:5-2"
 msgid "Contact"
-msgstr ""
+msgstr "お問い合わせ"
 
 #: skincare-app-localisation.html%2Bhtml.body.nav.div.ul:126-47
 msgid "日本語"
@@ -69,15 +69,15 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.nav.div.button[aria-label]:129-7
 msgid "Open navigation menu"
-msgstr ""
+msgstr "ナビゲーションメニューを開く"
 
 #: skincare-app-localisation.html%2Bhtml.body.nav.div.button[data-label-close]:129-7
 msgid "Close navigation menu"
-msgstr ""
+msgstr "ナビゲーションメニューを閉じる"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div:137-3
 msgid "All case studies"
-msgstr ""
+msgstr "すべてのケーススタディ"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:141-9
 msgid ""
@@ -134,7 +134,7 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:166-7
 msgid "Overview"
-msgstr ""
+msgstr "概要"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:167-7
 msgid ""
@@ -542,7 +542,7 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:259-7
 msgid "What I learned"
-msgstr ""
+msgstr "学んだこと"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:262-11
 msgid "On natural but professional terminology"
@@ -585,7 +585,7 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:277-7
 msgid "Skills demonstrated"
-msgstr ""
+msgstr "活かしたスキル"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div:278-7
 msgid ""
@@ -599,37 +599,37 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.footer.div.div.h2:295-7
 msgid "Let's create your next big idea."
-msgstr ""
+msgstr "次の大きなアイデアを、一緒にかたちにしましょう。"
 
 #: skincare-app-localisation.html%2Bhtml.body.footer.div.div:295-43
 msgid "Schedule a call →"
-msgstr ""
+msgstr "オンライン面談を予約する →"
 
 #: skincare-app-localisation.html%2Bhtml.body.footer.div.ul.li:299-7
 msgctxt "skincare-app-localisation.html+main.div.ul.li:164-6"
 msgid "Home"
-msgstr ""
+msgstr "ホーム"
 
 #: skincare-app-localisation.html%2Bhtml.body.footer.div.ul.li:300-7
 msgctxt "skincare-app-localisation.html+main.div.ul.li:165-6"
 msgid "Case studies"
-msgstr ""
+msgstr "ケーススタディ"
 
 #: skincare-app-localisation.html%2Bhtml.body.footer.div.ul.li:301-7
 msgctxt "skincare-app-localisation.html+main.div.ul.li:166-6"
 msgid "Blog"
-msgstr ""
+msgstr "ブログ"
 
 #: skincare-app-localisation.html%2Bhtml.body.footer.div.ul.li:302-7
 msgctxt "skincare-app-localisation.html+main.div.ul.li:167-6"
 msgid "About"
-msgstr ""
+msgstr "プロフィール"
 
 #: skincare-app-localisation.html%2Bhtml.body.footer.div.ul.li:303-7
 msgctxt "skincare-app-localisation.html+main.div.ul.li:168-6"
 msgid "Contact"
-msgstr ""
+msgstr "お問い合わせ"
 
 #: skincare-app-localisation.html%2Bhtml.body.footer.div.p:305-5
 msgid "© 2026 Erica Saffron"
-msgstr ""
+msgstr "© 2026 和久井えりか"

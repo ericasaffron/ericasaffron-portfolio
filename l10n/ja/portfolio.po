@@ -280,7 +280,7 @@ msgstr ""
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:165-15
 msgid "Information Architecture: Skincare Website"
-msgstr ""
+msgstr "スキンケアサイトの情報アーキテクチャ"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:166-15
 msgid ""

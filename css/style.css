@@ -1449,3 +1449,10 @@ html:lang(ja) em {
   font-style: normal;
   font-weight: 700;
 }
+
+/* Short Japanese labels (背景, 手法) were squeezed onto two lines by long values */
+html:lang(ja) .meta-label {
+  flex-shrink: 0;
+  white-space: nowrap;
+  margin-right: 16px;
+}
