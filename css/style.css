@@ -1451,7 +1451,7 @@ html:lang(ja) em {
 }
 
 /* Narrow card text: break between phrases, not mid-word (Chromium; others ignore it) */
-html:lang(ja) :is(.wf-card p, .deliverable-desc, .stat-desc) {
+html:lang(ja) :is(.wf-card p, .deliverable-desc, .stat-desc, .meta-value) {
   word-break: auto-phrase;
 }
 

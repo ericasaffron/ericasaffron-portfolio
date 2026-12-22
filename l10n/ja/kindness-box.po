@@ -196,7 +196,7 @@ msgstr "2"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:201-96
 msgid "A giver and a receiver of kindness"
-msgstr "親切にする人と、親切にされる人"
+msgstr "親切の送り手と受け手"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:202-27
 msgctxt "kindness-box.html+main.div.div.div.div.div:36-26"
