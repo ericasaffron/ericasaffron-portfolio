@@ -1450,6 +1450,11 @@ html:lang(ja) em {
   font-weight: 700;
 }
 
+/* Narrow card text: break between phrases, not mid-word (Chromium; others ignore it) */
+html:lang(ja) :is(.wf-card p, .deliverable-desc, .stat-desc) {
+  word-break: auto-phrase;
+}
+
 /* Short Japanese labels (背景, 手法) were squeezed onto two lines by long values */
 html:lang(ja) .meta-label {
   flex-shrink: 0;

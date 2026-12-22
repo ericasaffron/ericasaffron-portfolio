@@ -224,7 +224,7 @@ msgstr "サイトマップ"
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:205-78
 msgid "Full navigation structure with faceted filters and global nav"
 msgstr ""
-"ァセットによる絞り込みとグローバルナビゲーションを含む、サイト全体の"
+"ファセットによる絞り込みとグローバルナビゲーションを含む、サイト全体の"
 "ナビゲーション構造"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.div:206-34
@@ -461,9 +461,9 @@ msgid ""
 "reviews before buying. Star rating breakdown, sort by Most Helpful, and "
 "\"Other Customers Also Bought\" recommendations."
 msgstr ""
-"レビュー欄を優先的に表示。インタビューで、ユーザーは購入前に必ずレビューを読"
-"むことがわかったため。星評価の内訳、「参考になった順」での並べ替え、「この商"
-"品を買った人はこんな商品も買っています」のおすすめ。"
+"インタビューで、ユーザーは購入前に必ずレビューを読むことがわかったため、"
+"レビュー欄を優先的に配置。星評価の内訳や「参考になった順」での並べ替え、「こ"
+"の商品を買った人はこんな商品も買っています」のおすすめも表示。"
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:275-37
 msgid "Wireframe 4: Skin Talk community forum"
