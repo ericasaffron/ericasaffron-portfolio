@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 19:50+0100\n"
+"POT-Creation-Date: 2026-12-22 16:10+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -133,7 +133,7 @@ msgstr ""
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:83-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:19-6[alt]"
-msgid "FIFA Heros"
+msgid "FIFA Heroes"
 msgstr ""
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:86-15
@@ -143,7 +143,7 @@ msgstr ""
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:89-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:25-6"
-msgid "FIFA Heros"
+msgid "FIFA Heroes"
 msgstr ""
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:90-15
