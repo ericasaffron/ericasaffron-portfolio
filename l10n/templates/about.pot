@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 20:58+0100\n"
+"POT-Creation-Date: 2026-12-22 21:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -215,7 +215,7 @@ msgid "Why choose me"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.p:129-9
-msgid "I'm passionate about making an impact through design."
+msgid "I want to use design to make people's lives a little better."
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div:132-13

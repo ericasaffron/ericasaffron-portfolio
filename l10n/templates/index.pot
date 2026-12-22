@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 20:13+0100\n"
+"POT-Creation-Date: 2026-12-22 21:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -119,12 +119,13 @@ msgstr ""
 #: index.html%2Bhtml.body.main.section.div.div.div.p:83-13
 msgid ""
 "I'm a UX Designer and Researcher based in Brighton, with a background in the "
-"gaming industry and a Master's in Human-Computer Interaction Design. I "
-"specialise in designing experiences that are genuinely useful: grounded in "
-"research and built with care."
+"gaming industry and a Master's in Human-Computer Interaction Design. For me, "
+"good design isn't just about how something looks, but whether it genuinely "
+"helps. I create research-led experiences, shaped carefully around the people "
+"who use them."
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.div:83-293
+#: index.html%2Bhtml.body.main.section.div.div.div:83-360
 msgid "More about me →"
 msgstr ""
 
