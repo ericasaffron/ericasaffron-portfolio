@@ -77,7 +77,9 @@ msgstr "ブログ"
 #: blog.html%2Bhtml.body.main.section.div.p:94-9
 msgid ""
 "Thoughts on UX, research, and design — cross-posted from my Medium page."
-msgstr "UX、リサーチ、デザインに関する考察 ― Mediumで公開している記事です（英語）。"
+msgstr ""
+"UX、リサーチ、デザインについて考えたことを、Mediumで発信しています。記事は英"
+"語で書いています。"
 
 #: blog.html%2Bhtml.body.main.section.div.div:95-9
 msgid "Read on Medium →"
