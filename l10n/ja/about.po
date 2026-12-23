@@ -292,8 +292,9 @@ msgid ""
 "relationships through clear communication, collaboration, and attention to "
 "detail."
 msgstr ""
-"明確なコミュニケーションと連携、そして細部への配慮を通して、質の高い仕事を届"
-"けるとともに、クライアントとの信頼関係を築くことを心がけています。"
+"伝わりやすいコミュニケーションと、細部まで手を抜かない丁寧さを大切にしていま"
+"す。一つひとつの仕事を通して、クライアントとの信頼関係を築くことを心がけてい"
+"ます。"
 
 #: about.html%2Bhtml.body.main.div.div.h2:165-9
 msgid "Interested in my<br>experience?"
