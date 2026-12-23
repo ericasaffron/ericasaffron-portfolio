@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261223">
   <style>
     .project-card[data-category] { transition: opacity 0.2s, transform 0.2s; }
     .project-card.hidden { display: none; }
@@ -17,7 +17,7 @@
 <body>
   <a href="#main" class="skip-link">Skip to main content</a>
 
-  <nav class="nav">
+  <nav class="nav" aria-label="Main">
     <div class="nav__inner">
             <a href="index.html" class="nav__logo" aria-label="Erica Saffron home">
         <img src="images/logo-black.jpg" alt="Erica Saffron" style="width:40px;height:40px;border-radius:999px;object-fit:cover;display:block;">
@@ -255,7 +255,7 @@
 
   <footer>
     <div class="footer__inner">
-      <nav class="footer__nav">
+      <nav class="footer__nav" aria-label="Footer">
         <a href="index.html">Home</a>
         <a href="portfolio.html">Case studies</a>
         <a href="blog.html">Blog</a>
@@ -266,7 +266,7 @@
     </div>
   </footer>
 
-  <script src="js/nav.js"></script>
+  <script src="js/nav.js?v=20261223"></script><script src="js/effects.js?v=20261223"></script>
   <script>
     // Filter
     const filterBtns = document.querySelectorAll('.filter-btn');
