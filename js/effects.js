@@ -29,6 +29,34 @@
       ty = (e.clientY / window.innerHeight - 0.5) * 240;
       if (!ticking) { ticking = true; requestAnimationFrame(step); }
     }, { passive: true });
+
+    /* A soft colour spotlight that trails the cursor. Strongest over the glow
+       at the top of the page, fading out further down. */
+    var spot = document.createElement('div');
+    spot.className = 'cursor-glow';
+    spot.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(spot);
+    var sx = 0, sy = 0, px = 0, py = 0, shown = false, moving = false;
+    var follow = function () {
+      sx += (px - sx) * 0.18;
+      sy += (py - sy) * 0.18;
+      spot.style.transform = 'translate3d(' + sx.toFixed(1) + 'px,' + sy.toFixed(1) + 'px,0)';
+      if (Math.abs(px - sx) > 0.3 || Math.abs(py - sy) > 0.3) {
+        requestAnimationFrame(follow);
+      } else {
+        moving = false;
+      }
+    };
+    window.addEventListener('pointermove', function (e) {
+      px = e.pageX;
+      py = e.pageY;
+      if (!shown) { sx = px; sy = py; shown = true; }
+      spot.style.opacity = Math.max(0, 1 - Math.max(0, py - 700) / 500).toFixed(2);
+      if (!moving) { moving = true; requestAnimationFrame(follow); }
+    }, { passive: true });
+    document.documentElement.addEventListener('pointerleave', function () {
+      spot.style.opacity = '0';
+    });
   }
 
   /* 2. Highlights draw in when they come into view */
