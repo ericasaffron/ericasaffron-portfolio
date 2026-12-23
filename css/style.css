@@ -60,9 +60,9 @@ body {
   overflow-x: clip;     /* the glow is wider than the window; clip (not hidden) keeps the sticky nav working */
 }
 
-/* Soft navy, teal and pink glow across the top of every page. It fades out
+/* Soft navy, teal and pink glow across the top of the homepage. It fades out
    towards the bottom, so it never ends in a visible edge. */
-body::before {
+.page-home::before {
   content: "";
   position: absolute;
   top: -80px;
