@@ -98,8 +98,8 @@ msgid ""
 "My goal is to create user-friendly products that are not only functional but "
 "also genuinely enjoyable to use."
 msgstr ""
-"私の目標は、機能的であるだけでなく、心から楽しく使える、使いやすいプロダクト"
-"をつくることです。"
+"機能的で使いやすいだけでなく、心から楽しめるプロダクトをつくることが目標です"
+"。"
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.img[alt]:58-15
 msgid "Erica Saffron, UX Designer and Researcher"
