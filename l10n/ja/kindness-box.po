@@ -612,7 +612,7 @@ msgstr "フェーズ1"
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:315-69
 msgctxt "kindness-box.html+main.div.div.div.div.div:149-68"
 msgid "Approaching"
-msgstr "ボックスに近づく"
+msgstr "ボックスに<wbr>近づく"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:315-111
 msgid ""
@@ -629,7 +629,7 @@ msgstr "フェーズ2"
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:316-69
 msgctxt "kindness-box.html+main.div.div.div.div.div:150-68"
 msgid "Initial interaction"
-msgstr "最初のインタラクション"
+msgstr "最初の<wbr>インタラクション"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:316-119
 msgid ""
@@ -645,7 +645,7 @@ msgstr "フェーズ3"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:317-69
 msgid "Choosing a form"
-msgstr "親切のかたちを選ぶ"
+msgstr "親切の<wbr>かたちを<wbr>選ぶ"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:317-115
 msgid ""
@@ -662,7 +662,7 @@ msgstr "フェーズ4"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:318-69
 msgid "Recording her message"
-msgstr "メッセージを録画する"
+msgstr "メッセージを<wbr>録画する"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:318-121
 msgid "She records \"You are loved, take care of yourself\" and submits."
@@ -676,15 +676,15 @@ msgstr "フェーズ5"
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:319-69
 msgctxt "kindness-box.html+main.div.div.div.div.div:153-68"
 msgid "Final interaction"
-msgstr "最後のインタラクション"
+msgstr "最後の<wbr>インタラクション"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:319-117
 msgid ""
 "A QR code is printed. The Box shows how many people have shared kindness "
 "today. She leaves happy."
 msgstr ""
-"QRコードが印刷されます。ボックスには、今日何人が親切を届けたかが表示されます"
-"。うれしい気持ちで、その場を後にします。"
+"QRコードが印刷されます。ボックスには、今日親切を届けた人の数が表示されます。"
+"うれしい気持ちで、その場を後にします。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:323-62
 msgid "Helen's future user journey with the Kindness Box"
@@ -712,7 +712,7 @@ msgstr "フェーズ1"
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:333-69
 msgctxt "kindness-box.html+main.div.div.div.div.div:167-68"
 msgid "Approaching"
-msgstr "ボックスに近づく"
+msgstr "ボックスに<wbr>近づく"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:333-111
 msgid ""
@@ -730,7 +730,7 @@ msgstr "フェーズ2"
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:334-69
 msgctxt "kindness-box.html+main.div.div.div.div.div:168-68"
 msgid "Initial interaction"
-msgstr "最初のインタラクション"
+msgstr "最初の<wbr>インタラクション"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:334-119
 msgid "He chooses Entertainment, since he's not in the mood to give today."
@@ -743,7 +743,7 @@ msgstr "フェーズ3"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:335-69
 msgid "Taking kindness"
-msgstr "親切をもらう"
+msgstr "親切を<wbr>もらう"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:335-115
 msgid "Shown Song, Jokes, Book, Surprise me! He clicks \"Surprise me!\""
@@ -758,7 +758,7 @@ msgstr "フェーズ4"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:336-69
 msgid "Receiving a book"
-msgstr "本を受け取る"
+msgstr "本を<wbr>受け取る"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:336-116
 msgid "He receives \"You, Me and Empathy\", donated by another user."
@@ -772,7 +772,7 @@ msgstr "フェーズ5"
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:337-69
 msgctxt "kindness-box.html+main.div.div.div.div.div:171-68"
 msgid "Final interaction"
-msgstr "最後のインタラクション"
+msgstr "最後の<wbr>インタラクション"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:337-117
 msgid ""

@@ -1456,6 +1456,12 @@ html:lang(ja) :is(.wf-card p, .deliverable-desc, .stat-desc, .meta-value) {
   word-break: auto-phrase;
 }
 
+/* Journey card titles are narrow: break only at the <wbr> between phrases,
+   never mid-word (「選/ぶ」, 「インタラク/ション」) */
+html:lang(ja) .phase-title {
+  word-break: keep-all;
+}
+
 /* Short Japanese labels (背景, 手法) were squeezed onto two lines by long values */
 html:lang(ja) .meta-label {
   flex-shrink: 0;
