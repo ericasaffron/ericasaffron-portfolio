@@ -1428,6 +1428,7 @@ html:lang(ja) :is(.t-display, .t-h1, .t-h2, .t-h3, .nav__logo, .project-card__ti
 html:lang(ja) .about-hero h1 {
   font-size: clamp(24px, 4.6vw, 50px);
   max-width: none;
+  word-break: keep-all;      /* wrap only at the <wbr> and punctuation, never mid-word */
 }
 
 /* Japanese sites lead with the catchphrase and show the name smaller, like a

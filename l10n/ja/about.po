@@ -74,7 +74,7 @@ msgstr "ナビゲーションメニューを閉じる"
 
 #: about.html%2Bhtml.body.main.section.div.h1:42-9
 msgid "Crafting intuitive experiences, one pixel at a time."
-msgstr "直感的な体験を、<br>ひとつひとつのピクセルから。"
+msgstr "直感的な体験を、<br>ひとつひとつの<wbr>ピクセルから。"
 
 #: about.html%2Bhtml.body.main.section.div.div.img[alt]:44-11
 msgctxt "about.html+main.section.div.div.img:6-8[alt]"
