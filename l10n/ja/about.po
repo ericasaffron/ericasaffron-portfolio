@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 23:29+0100\n"
+"POT-Creation-Date: 2026-12-23 23:51+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -346,6 +346,10 @@ msgstr ""
 #: about.html%2Bhtml.body.footer.div.p:190-7
 msgid "© 2026 Erica Saffron"
 msgstr "© 2026 和久井えりか"
+
+#: about.html%2Bhtml.body.button[aria-label]:194-3
+msgid "Back to top"
+msgstr "ページの先頭へ戻る"
 
 #~ msgid ""
 #~ "“What draws me to design is how it turns everyday interactions into "

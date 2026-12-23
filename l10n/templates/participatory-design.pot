@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 23:29+0100\n"
+"POT-Creation-Date: 2026-12-23 23:51+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -632,4 +632,8 @@ msgstr ""
 
 #: participatory-design.html%2Bhtml.body.footer.div.p:385-5
 msgid "© 2026 Erica Saffron"
+msgstr ""
+
+#: participatory-design.html%2Bhtml.body.button[aria-label]:388-1
+msgid "Back to top"
 msgstr ""
