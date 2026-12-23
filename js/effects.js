@@ -14,8 +14,8 @@
   if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
     var tx = 0, ty = 0, cx = 0, cy = 0, ticking = false;
     var step = function () {
-      cx += (tx - cx) * 0.06;
-      cy += (ty - cy) * 0.06;
+      cx += (tx - cx) * 0.08;
+      cy += (ty - cy) * 0.08;
       root.style.setProperty('--glow-x', cx.toFixed(1) + 'px');
       root.style.setProperty('--glow-y', cy.toFixed(1) + 'px');
       if (Math.abs(tx - cx) > 0.3 || Math.abs(ty - cy) > 0.3) {
@@ -25,8 +25,8 @@
       }
     };
     window.addEventListener('pointermove', function (e) {
-      tx = (e.clientX / window.innerWidth - 0.5) * 120;
-      ty = (e.clientY / window.innerHeight - 0.5) * 90;
+      tx = (e.clientX / window.innerWidth - 0.5) * 360;
+      ty = (e.clientY / window.innerHeight - 0.5) * 240;
       if (!ticking) { ticking = true; requestAnimationFrame(step); }
     }, { passive: true });
   }
@@ -44,16 +44,44 @@
     draw.observe(el);
   });
 
-  /* 3. Sections ease in as they scroll into view (not the first one) */
+  /* 3. Content eases in as it scrolls into view. Case study cards come in one
+        by one; other sections (not the first) come in as a whole. Once a card
+        has arrived, its own hover transitions take over again. */
+  // Content already on screen waits until the page has settled, so the
+  // visitor actually sees it arrive instead of it finishing during loading.
+  var start = performance.now();
   var reveal = new IntersectionObserver(function (entries) {
+    var n = 0;
+    var wait = Math.max(0, 450 - (performance.now() - start)) / 1000;
     entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        reveal.unobserve(entry.target);
-      }
+      if (!entry.isIntersecting) return;
+      var el = entry.target;
+      el.style.setProperty('--reveal-delay', (wait + n++ * 0.12).toFixed(2) + 's');
+      el.classList.add('is-visible');
+      reveal.unobserve(el);
+      var delay = wait + (n - 1) * 0.12;
+      var finish = function () {
+        el.classList.remove('reveal', 'is-visible');
+        el.style.removeProperty('--reveal-delay');
+      };
+      el.addEventListener('transitionend', function done(e) {
+        if (e.target !== el || e.propertyName !== 'opacity') return;
+        el.removeEventListener('transitionend', done);
+        finish();
+      });
+      setTimeout(finish, (delay + 1) * 1000);  // in case transitionend never fires
     });
-  }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
-  document.querySelectorAll('main > section:not(:first-of-type)').forEach(function (el) {
+  }, { threshold: 0.25, rootMargin: '0px 0px -10% 0px' });
+  var targets = [];
+  document.querySelectorAll('main > section:not(:first-of-type)').forEach(function (sec) {
+    var cards = sec.querySelectorAll('.project-card');
+    if (cards.length) {
+      cards.forEach(function (c) { targets.push(c); });
+    } else {
+      targets.push(sec);
+    }
+  });
+  targets.forEach(function (el) {
     el.classList.add('reveal');
     reveal.observe(el);
   });
