@@ -1,5 +1,4 @@
-/* Light interactive touches: the background glow drifts towards the cursor,
-   highlights draw themselves in, sections ease in as they scroll into view,
+/* Light interactive touches: highlights draw themselves in, sections ease in as they scroll into view,
    and the homepage headline briefly cycles through a few words.
    Everything is skipped for visitors who ask their device to reduce motion,
    and without JavaScript the page shows in its final, static state. */
@@ -10,56 +9,7 @@
   var root = document.documentElement;
   root.classList.add('fx');
 
-  /* 1. Glow follows the cursor (mouse and trackpad only) */
-  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    var tx = 0, ty = 0, cx = 0, cy = 0, ticking = false;
-    var step = function () {
-      cx += (tx - cx) * 0.08;
-      cy += (ty - cy) * 0.08;
-      root.style.setProperty('--glow-x', cx.toFixed(1) + 'px');
-      root.style.setProperty('--glow-y', cy.toFixed(1) + 'px');
-      if (Math.abs(tx - cx) > 0.3 || Math.abs(ty - cy) > 0.3) {
-        requestAnimationFrame(step);
-      } else {
-        ticking = false;
-      }
-    };
-    window.addEventListener('pointermove', function (e) {
-      tx = (e.clientX / window.innerWidth - 0.5) * 360;
-      ty = (e.clientY / window.innerHeight - 0.5) * 240;
-      if (!ticking) { ticking = true; requestAnimationFrame(step); }
-    }, { passive: true });
-
-    /* A soft colour spotlight that trails the cursor. Strongest over the glow
-       at the top of the page, fading out further down. */
-    var spot = document.createElement('div');
-    spot.className = 'cursor-glow';
-    spot.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(spot);
-    var sx = 0, sy = 0, px = 0, py = 0, shown = false, moving = false;
-    var follow = function () {
-      sx += (px - sx) * 0.18;
-      sy += (py - sy) * 0.18;
-      spot.style.transform = 'translate3d(' + sx.toFixed(1) + 'px,' + sy.toFixed(1) + 'px,0)';
-      if (Math.abs(px - sx) > 0.3 || Math.abs(py - sy) > 0.3) {
-        requestAnimationFrame(follow);
-      } else {
-        moving = false;
-      }
-    };
-    window.addEventListener('pointermove', function (e) {
-      px = e.pageX;
-      py = e.pageY;
-      if (!shown) { sx = px; sy = py; shown = true; }
-      spot.style.opacity = Math.max(0, 1 - Math.max(0, py - 700) / 500).toFixed(2);
-      if (!moving) { moving = true; requestAnimationFrame(follow); }
-    }, { passive: true });
-    document.documentElement.addEventListener('pointerleave', function () {
-      spot.style.opacity = '0';
-    });
-  }
-
-  /* 2. Highlights draw in when they come into view */
+  /* 1. Highlights draw in when they come into view */
   var draw = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
       if (entry.isIntersecting) {
@@ -72,7 +22,7 @@
     draw.observe(el);
   });
 
-  /* 3. Content eases in as it scrolls into view. Case study cards come in one
+  /* 2. Content eases in as it scrolls into view. Case study cards come in one
         by one; other sections (not the first) come in as a whole. Once a card
         has arrived, its own hover transitions take over again. */
   // Content already on screen waits until the page has settled, so the
@@ -114,7 +64,7 @@
     reveal.observe(el);
   });
 
-  /* 4. Homepage headline: intuitive -> inclusive -> playful -> human -> intuitive,
+  /* 3. Homepage headline: intuitive -> inclusive -> playful -> human -> intuitive,
         once (under 5 seconds), then it stays put. English page only. Screen readers hear the
         static word. */
   var em = document.querySelector('.home-hero h1 em');
