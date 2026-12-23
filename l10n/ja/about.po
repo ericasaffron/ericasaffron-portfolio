@@ -237,7 +237,7 @@ msgstr "私の強み"
 
 #: about.html%2Bhtml.body.main.section.div.p:129-9
 msgid "I want to use design to make people's lives a little better."
-msgstr "デザインの力で、人の暮らしを少しでもよくしたいと思っています。"
+msgstr "デザインの力で、人の暮らしを<br>少しでもよくしたいと思っています。"
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div:132-13
 msgid "Working globally"
