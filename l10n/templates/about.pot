@@ -94,8 +94,8 @@ msgstr ""
 #: about.html%2Bhtml.body.main.section.div.div.div.p:62-13
 msgid ""
 "UX Designer and Researcher based in Brighton, with an MSc in Human-Computer "
-"Interaction Design from City St George's, University of London and a "
-"background in Computer Science and AI."
+"Interaction Design from City St George's, University of London, and a BSc in "
+"Computer Science and Artificial Intelligence from the University of Sussex."
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.p:63-13

@@ -99,13 +99,14 @@ msgstr "和久井えりか、UXデザイナー/リサーチャー"
 #: about.html%2Bhtml.body.main.section.div.div.div.p:62-13
 msgid ""
 "UX Designer and Researcher based in Brighton, with an MSc in Human-Computer "
-"Interaction Design from City St George's, University of London and a "
-"background in Computer Science and AI."
+"Interaction Design from City St George's, University of London, and a BSc in "
+"Computer Science and Artificial Intelligence from the University of Sussex."
 msgstr ""
 "ブライトンを拠点に活動するUXデザイナー/リサーチャーです。City St George's, "
 "University of London（ロンドン大学シティ・セントジョージズ校）で"
-"ヒューマンコンピューターインタラクションデザインの修士号を取得し、"
-"コンピューターサイエンスとAIのバックグラウンドを持っています。"
+"ヒューマンコンピューターインタラクションデザインの修士号を、University of "
+"Sussex（サセックス大学）でコンピューターサイエンスと人工知能の学士号を取得し"
+"ました。"
 
 #: about.html%2Bhtml.body.main.section.div.div.div.p:63-13
 msgid ""
