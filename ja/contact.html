@@ -11,13 +11,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/style.css?v=20261223">
   <script src="https://js.hcaptcha.com/1/api.js?hl=ja" async defer></script>
 </head>
 <body>
   <div><a href="#main" class="skip-link">メインコンテンツへスキップ</a></div>
 
-  <nav class="nav">
+  <nav class="nav" aria-label="メイン">
     <div class="nav__inner">
            <a href="index.html" class="nav__logo" aria-label="和久井えりかのホーム">
         <img src="../images/logo-black.jpg" alt="和久井えりか" style="width:40px;height:40px;border-radius:999px;object-fit:cover;display:block;">
@@ -54,13 +54,13 @@
           <div style="display:flex;flex-direction:column;gap:24px;">
 
             <div class="contact-card">
-              <h3>オンライン面談を予約する。</h3>
+              <h2>オンライン面談を予約する。</h2>
               <p>Calendlyから30分の無料相談をご予約いただけます。予約リクエストには12時間以内に返信いたします。</p>
               <a href="https://calendly.com/ericasaffron/initial-consultation" target="_blank" rel="noopener" class="btn btn--primary" style="width:fit-content;">無料相談をを予約する →</a>
             </div>
 
             <div class="contact-card">
-              <h3> SNS・各種リンク</h3>
+              <h2> SNS・各種リンク</h2>
               <p>LinkedInのプロフィールもぜひご覧ください。グラフィックデザインやイラストの作品は、ArtStationで公開しています。</p>
               <div class="contact-links">
                 <a href="https://www.linkedin.com/in/ericasaffron" target="_blank" rel="noopener" class="contact-link"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="3" /><path d="M7 10v7M7 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7" /></svg> LinkedIn</a> <a href="https://www.artstation.com/ericasaffron" target="_blank" rel="noopener" class="contact-link"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10" /><path d="M8 17l4-10 4 10M9.5 14h5" /></svg>ArtStation</a><a href="https://drive.google.com/file/d/12uPx04TxaGbDtDjp97G-N8EeiYUukvZS/view?usp=drive_link" target="_blank" rel="noopener" class="contact-link"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" /><polyline points="14 2 14 8 20 8" /><line x1="16" y1="13" x2="8" y2="13" /><line x1="16" y1="17" x2="8" y2="17" /></svg>履歴書をダウンロード</a>
@@ -71,7 +71,7 @@
 
           <!-- Right: message form -->
           <div class="contact-card">
-            <h3>メッセージを送信する</h3>
+            <h2>メッセージを送信する</h2>
             <p>メッセージでのご連絡をご希望の場合は、こちらのフォームからお送りください。12時間以内に返信いたします。</p>
             <form id="contactForm" novalidate>
               <input type="hidden" name="access_key" value="0bf2b426-7b29-4762-b055-c6d1f517f14d">
@@ -79,11 +79,13 @@
               <input type="checkbox" name="botcheck" style="display:none;">
               <div class="form-group">
                 <label for="name">お名前</label>
-                <input type="text" id="name" name="name" autocomplete="name" placeholder="お名前" required>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="お名前" required aria-describedby="nameError">
+                <span id="nameError" style="display:none;font-size:12px;color:#c0392b;margin-top:4px;">お名前を入力してください。</span>
               </div>
               <div class="form-group">
                 <label for="email">メールアドレス</label>
-                <input type="email" id="email" name="email" autocomplete="email" placeholder="your@email.com" required>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="your@email.com" required aria-describedby="emailError">
+                <span id="emailError" style="display:none;font-size:12px;color:#c0392b;margin-top:4px;">有効なメールアドレスを入力してください。</span>
               </div>
               <div class="form-group">
                 <label for="subject">件名</label>
@@ -97,7 +99,7 @@
               </div>
               <div class="h-captcha" data-sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2" style="margin-bottom:16px;"></div>
               <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;" id="submitBtn">メッセージを送信 →</button>
-              <p id="formMsg" style="font-size:13px;margin-top:12px;text-align:center;display:none;"></p>
+              <div role="status"><p id="formMsg" style="font-size:13px;margin-top:12px;text-align:center;display:none;"></p></div>
             </form>
             <!-- Messages the form script shows. Kept in HTML so they can be translated. -->
             <div id="formStrings" hidden>
@@ -124,15 +126,19 @@
 
   <footer>
     <div class="footer__inner">
-      <nav class="footer__nav">
+      <nav class="footer__nav" aria-label="フッター">
         <a href="index.html">ホーム</a><a href="portfolio.html">ケーススタディ</a><a href="blog.html">ブログ</a><a href="about.html">プロフィール</a><a href="contact.html">お問い合わせ</a>
       </nav>
       <p class="footer__copy">© 2026 和久井えりか</p>
     </div>
   </footer>
 
-  <script src="../js/nav.js"></script><script src="../js/effects.js"></script>
+  <script src="../js/nav.js?v=20261223"></script><script src="../js/effects.js?v=20261223"></script>
   <script>
+    const nameInput = document.getElementById('name');
+    const emailInput = document.getElementById('email');
+    const nameError = document.getElementById('nameError');
+    const emailError = document.getElementById('emailError');
     const subjectInput = document.getElementById('subject');
     const messageInput = document.getElementById('message');
     const subjectError = document.getElementById('subjectError');
@@ -143,8 +149,12 @@
     function setError(input, errorEl, show) {
       errorEl.style.display = show ? 'block' : 'none';
       input.style.outline = show ? '2px solid #c0392b' : '';
+      if (show) input.setAttribute('aria-invalid', 'true');
+      else input.removeAttribute('aria-invalid');
     }
 
+    nameInput.addEventListener('input', () => setError(nameInput, nameError, false));
+    emailInput.addEventListener('input', () => setError(emailInput, emailError, false));
     subjectInput.addEventListener('input', () => setError(subjectInput, subjectError, false));
     messageInput.addEventListener('input', () => setError(messageInput, messageError, false));
 
@@ -153,13 +163,17 @@
       const btn = document.getElementById('submitBtn');
       const msg = document.getElementById('formMsg');
 
-      const subjectEmpty = !subjectInput.value.trim();
-      const messageEmpty = !messageInput.value.trim();
-      setError(subjectInput, subjectError, subjectEmpty);
-      setError(messageInput, messageError, messageEmpty);
-      if (subjectEmpty || messageEmpty) {
-        if (subjectEmpty) subjectInput.focus();
-        else messageInput.focus();
+      // Check every field, show each error, then move focus to the first problem.
+      const checks = [
+        [nameInput, nameError, !nameInput.value.trim()],
+        [emailInput, emailError, !emailInput.value.trim() || !emailInput.validity.valid],
+        [subjectInput, subjectError, !subjectInput.value.trim()],
+        [messageInput, messageError, !messageInput.value.trim()],
+      ];
+      checks.forEach(([input, errorEl, bad]) => setError(input, errorEl, bad));
+      const firstBad = checks.find(([, , bad]) => bad);
+      if (firstBad) {
+        firstBad[0].focus();
         return;
       }
 
@@ -190,8 +204,8 @@
           msg.style.display = 'block';
           this.reset();
           hcaptcha.reset();
-          setError(subjectInput, subjectError, false);
-          setError(messageInput, messageError, false);
+          [[nameInput, nameError], [emailInput, emailError], [subjectInput, subjectError], [messageInput, messageError]]
+            .forEach(([input, errorEl]) => setError(input, errorEl, false));
 
           let remaining = 30;
           btn.textContent = t('countdown', remaining);

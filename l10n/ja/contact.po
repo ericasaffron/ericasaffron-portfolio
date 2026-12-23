@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 19:50+0100\n"
+"POT-Creation-Date: 2026-12-23 23:29+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,6 +31,10 @@ msgstr ""
 #: contact.html%2Bhtml.body.div:18-3
 msgid "Skip to main content"
 msgstr "メインコンテンツへスキップ"
+
+#: contact.html%2Bhtml.body.nav[aria-label]:20-3
+msgid "Main"
+msgstr "メイン"
 
 #: contact.html%2Bhtml.body.nav.div.a[aria-label]:22-12
 msgid "Erica Saffron home"
@@ -88,7 +92,7 @@ msgstr ""
 msgid "Feel free to get in touch to start a conversation."
 msgstr "まずはお気軽にご連絡ください。"
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.h3:57-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.h2:57-15
 msgid "Schedule a call"
 msgstr "オンライン面談を予約する。"
 
@@ -104,7 +108,7 @@ msgstr ""
 msgid "Book a meeting →"
 msgstr "無料相談をを予約する →"
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.h3:63-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.h2:63-15
 msgid "Find me online"
 msgstr " SNS・各種リンク"
 
@@ -152,7 +156,7 @@ msgstr ""
 "x2=\"8\" y2=\"13\" /><line x1=\"16\" y1=\"17\" x2=\"8\" y2=\"17\" /></svg>履"
 "歴書をダウンロード</a>"
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.h3:85-13
+#: contact.html%2Bhtml.body.main.section.div.div.div.h2:85-13
 msgid "Send a message"
 msgstr "メッセージを送信する"
 
@@ -178,80 +182,92 @@ msgstr "お名前"
 msgid "Your name"
 msgstr "お名前"
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:96-17
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div:92-39
+msgid "Please enter your name."
+msgstr "お名前を入力してください。"
+
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:97-17
 msgid "Email"
 msgstr "メールアドレス"
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.input[placeholder]:97-17
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.input[placeholder]:98-17
 msgid "your@email.com"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:100-17
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div:97-41
+msgid "Please enter a valid email address."
+msgstr "有効なメールアドレスを入力してください。"
+
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:102-17
 msgid "Subject"
 msgstr "件名"
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.input[placeholder]:101-17
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.input[placeholder]:103-17
 msgid "What's this about?"
 msgstr "例：プロジェクトのご相談"
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div:100-45
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div:102-45
 msgid "Please enter a subject."
 msgstr "件名を入力してください。"
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:105-17
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:107-17
 msgid "Message"
 msgstr "お問い合わせ内容"
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.textarea[placeholder]:106-17
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.textarea[placeholder]:108-17
 msgid "Tell me about your project..."
 msgstr "プロジェクトについてお聞かせください"
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div:105-45
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div:107-45
 msgid "Please enter a message."
 msgstr "メッセージを入力してください。"
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.button:110-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.button:112-15
 msgid "Send message →"
 msgstr "メッセージを送信 →"
 
 #. Shown if the visitor submits without completing hCaptcha. Use the wording of the checkbox as the visitor sees it in their language.
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:115-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:117-15
 msgid "Please tick the \"I'm not a robot\" box before sending."
 msgstr ""
 "送信する前に、ロボットではないことの確認（チェックボックス）を完了してくださ"
 "い。"
 
 #. Button text while the message is being sent.
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:116-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:118-15
 msgid "Sending…"
 msgstr "送信中…"
 
 #. Button text after sending. {n} is replaced by the seconds left (30 down to 1). Keep {n} exactly as it is.
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:117-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:119-15
 msgid "Send another in {n}s"
 msgstr "{n}秒後に別のものを送る"
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:118-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:120-15
 msgid "✓ Message sent! I'll reply within 12 hours."
 msgstr "✓ メッセージが送信されました！12時間以内に返信いたします。"
 
 #. Shown if sending fails. Do not change the email address.
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:119-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:121-15
 msgid ""
 "Something went wrong — please email me directly at ericasaffron@outlook.com"
 msgstr ""
 "何らかの問題が発生しました。お手数ですが、ericasaffron@outlook.comまで直接"
 "メールでご連絡ください。"
 
-#: contact.html%2Bhtml.body.main.div.div.h2:129-9
+#: contact.html%2Bhtml.body.main.div.div.h2:131-9
 msgid "Let's create your<br>next big idea."
 msgstr "次の大きなアイデアを、<br>一緒にかたちにしましょう。"
 
-#: contact.html%2Bhtml.body.main.div.div:129-76
+#: contact.html%2Bhtml.body.main.div.div:131-76
 msgid "Schedule a call →"
 msgstr "オンライン面談を予約する →"
 
-#: contact.html%2Bhtml.body.footer.div.nav:138-7
+#: contact.html%2Bhtml.body.footer.div.nav[aria-label]:140-7
+msgid "Footer"
+msgstr "フッター"
+
+#: contact.html%2Bhtml.body.footer.div.nav:140-7
 msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
@@ -261,6 +277,6 @@ msgstr ""
 "a><a href=\"blog.html\">ブログ</a><a href=\"about.html\">プロフィール</a><a "
 "href=\"contact.html\">お問い合わせ</a>"
 
-#: contact.html%2Bhtml.body.footer.div.p:145-7
+#: contact.html%2Bhtml.body.footer.div.p:147-7
 msgid "© 2026 Erica Saffron"
 msgstr "© 2026 和久井えりか"

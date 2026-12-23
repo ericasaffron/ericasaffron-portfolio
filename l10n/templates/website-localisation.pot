@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 19:50+0100\n"
+"POT-Creation-Date: 2026-12-23 23:29+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -29,6 +29,10 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.div:120-3
 msgid "Skip to main content"
+msgstr ""
+
+#: website-localisation.html%2Bhtml.body.nav[aria-label]:122-3
+msgid "Main"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.nav.div.a[aria-label]:124-7

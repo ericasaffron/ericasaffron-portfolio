@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 22:20+0100\n"
+"POT-Creation-Date: 2026-12-23 23:29+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -33,6 +33,10 @@ msgstr ""
 #: information-architecture.html%2Bhtml.body.div:145-3
 msgid "Skip to main content"
 msgstr "メインコンテンツへスキップ"
+
+#: information-architecture.html%2Bhtml.body.nav[aria-label]:147-3
+msgid "Main"
+msgstr "メイン"
 
 #: information-architecture.html%2Bhtml.body.nav.div.a[aria-label]:149-7
 msgid "Erica Saffron home"

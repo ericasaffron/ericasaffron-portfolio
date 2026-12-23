@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 23:06+0100\n"
+"POT-Creation-Date: 2026-12-23 23:29+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -28,6 +28,10 @@ msgstr ""
 
 #: about.html%2Bhtml.body.div:17-3
 msgid "Skip to main content"
+msgstr ""
+
+#: about.html%2Bhtml.body.nav[aria-label]:19-3
+msgid "Main"
 msgstr ""
 
 #: about.html%2Bhtml.body.nav.div.a[aria-label]:21-7
@@ -288,6 +292,10 @@ msgstr ""
 #: about.html%2Bhtml.body.main.div.div.div:173-9
 msgctxt "about.html+main.div.div.div:135-6"
 msgid "Read CV →"
+msgstr ""
+
+#: about.html%2Bhtml.body.footer.div.nav[aria-label]:183-7
+msgid "Footer"
 msgstr ""
 
 #: about.html%2Bhtml.body.footer.div.nav:183-7

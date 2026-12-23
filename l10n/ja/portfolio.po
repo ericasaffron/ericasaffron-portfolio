@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 20:13+0100\n"
+"POT-Creation-Date: 2026-12-23 23:29+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,6 +31,10 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.div:21-3
 msgid "Skip to main content"
 msgstr "メインコンテンツへスキップ"
+
+#: portfolio.html%2Bhtml.body.nav[aria-label]:23-3
+msgid "Main"
+msgstr "メイン"
 
 #: portfolio.html%2Bhtml.body.nav.div.a[aria-label]:25-13
 msgid "Erica Saffron home"
@@ -459,6 +463,10 @@ msgstr "次の大きなアイデアを、<br>一緒にかたちにしましょ�
 #: portfolio.html%2Bhtml.body.main.div.div:253-76
 msgid "Schedule a call →"
 msgstr "オンライン面談を予約する →"
+
+#: portfolio.html%2Bhtml.body.footer.div.nav[aria-label]:262-7
+msgid "Footer"
+msgstr "フッター"
 
 #: portfolio.html%2Bhtml.body.footer.div.nav:262-7
 msgid ""

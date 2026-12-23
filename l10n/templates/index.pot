@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 21:30+0100\n"
+"POT-Creation-Date: 2026-12-23 23:29+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -28,6 +28,10 @@ msgstr ""
 
 #: index.html%2Bhtml.body.div:17-3
 msgid "Skip to main content"
+msgstr ""
+
+#: index.html%2Bhtml.body.nav[aria-label]:20-3
+msgid "Main"
 msgstr ""
 
 #: index.html%2Bhtml.body.nav.div.a[aria-label]:22-7
@@ -402,6 +406,10 @@ msgstr ""
 
 #: index.html%2Bhtml.body.main.div.div:304-76
 msgid "Schedule a call →"
+msgstr ""
+
+#: index.html%2Bhtml.body.footer.div.nav[aria-label]:313-7
+msgid "Footer"
 msgstr ""
 
 #: index.html%2Bhtml.body.footer.div.nav:313-7

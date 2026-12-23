@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 14:15+0100\n"
+"POT-Creation-Date: 2026-12-23 23:29+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -28,6 +28,10 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.div:114-3
 msgid "Skip to main content"
+msgstr ""
+
+#: skincare-app-localisation.html%2Bhtml.body.nav[aria-label]:116-3
+msgid "Main"
 msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.nav.div.a[aria-label]:118-7
@@ -270,12 +274,13 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.pre:191-1
 msgid ""
-"<span class=\"c\">// Fine lines are smaller/thinner/milder wrinkles</span>\n"
-"target_lines: <span class=\"s\">'小じわ'</span>,\n"
-"target_wrinkles: <span class=\"s\">'シワ'</span>,\n"
-"\n"
-"<span class=\"c\">// Similar to dullness</span>\n"
-"target_lackluster: <span class=\"s\">'光沢のないトーン'</span>,\n"
+"<span class=\"c\">// Fine lines are smaller/thinner/milder wrinkles</span>"
+"\r\n"
+"target_lines: <span class=\"s\">'小じわ'</span>,\r\n"
+"target_wrinkles: <span class=\"s\">'シワ'</span>,\r\n"
+"\r\n"
+"<span class=\"c\">// Similar to dullness</span>\r\n"
+"target_lackluster: <span class=\"s\">'光沢のないトーン'</span>,\r\n"
 "target_dullness: <span class=\"s\">'くすみ'</span>,"
 msgstr ""
 

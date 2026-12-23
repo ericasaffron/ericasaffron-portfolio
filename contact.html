@@ -11,13 +11,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261223">
   <script src="https://js.hcaptcha.com/1/api.js" async defer></script>
 </head>
 <body>
   <div><a href="#main" class="skip-link">Skip to main content</a></div>
 
-  <nav class="nav">
+  <nav class="nav" aria-label="Main">
     <div class="nav__inner">
            <a href="index.html" class="nav__logo" aria-label="Erica Saffron home">
         <img src="images/logo-black.jpg" alt="Erica Saffron" style="width:40px;height:40px;border-radius:999px;object-fit:cover;display:block;">
@@ -54,13 +54,13 @@
           <div style="display:flex;flex-direction:column;gap:24px;">
 
             <div class="contact-card">
-              <h3>Schedule a call</h3>
+              <h2>Schedule a call</h2>
               <p>Book a free 30-minute consultation via Calendly. I'll reply to booking requests within 12 hours.</p>
               <a href="https://calendly.com/ericasaffron/initial-consultation" target="_blank" rel="noopener" class="btn btn--primary" style="width:fit-content;">Book a meeting →</a>
             </div>
 
             <div class="contact-card">
-              <h3>Find me online</h3>
+              <h2>Find me online</h2>
               <p>Connect with me on LinkedIn or see my graphic design and illustration work on ArtStation.</p>
               <div class="contact-links">
                 <a href="https://www.linkedin.com/in/ericasaffron" target="_blank" rel="noopener" class="contact-link">
@@ -82,7 +82,7 @@
 
           <!-- Right: message form -->
           <div class="contact-card">
-            <h3>Send a message</h3>
+            <h2>Send a message</h2>
             <p>Prefer to write? Send me a message and I'll reply within 12 hours.</p>
             <form id="contactForm" novalidate>
               <input type="hidden" name="access_key" value="0bf2b426-7b29-4762-b055-c6d1f517f14d">
@@ -90,11 +90,13 @@
               <input type="checkbox" name="botcheck" style="display:none;">
               <div class="form-group">
                 <label for="name">Name</label>
-                <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required aria-describedby="nameError">
+                <span id="nameError" style="display:none;font-size:12px;color:#c0392b;margin-top:4px;">Please enter your name.</span>
               </div>
               <div class="form-group">
                 <label for="email">Email</label>
-                <input type="email" id="email" name="email" autocomplete="email" placeholder="your@email.com" required>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="your@email.com" required aria-describedby="emailError">
+                <span id="emailError" style="display:none;font-size:12px;color:#c0392b;margin-top:4px;">Please enter a valid email address.</span>
               </div>
               <div class="form-group">
                 <label for="subject">Subject</label>
@@ -108,7 +110,7 @@
               </div>
               <div class="h-captcha" data-sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2" style="margin-bottom:16px;"></div>
               <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;" id="submitBtn">Send message →</button>
-              <p id="formMsg" style="font-size:13px;margin-top:12px;text-align:center;display:none;"></p>
+              <div role="status"><p id="formMsg" style="font-size:13px;margin-top:12px;text-align:center;display:none;"></p></div>
             </form>
             <!-- Messages the form script shows. Kept in HTML so they can be translated. -->
             <div id="formStrings" hidden>
@@ -135,7 +137,7 @@
 
   <footer>
     <div class="footer__inner">
-      <nav class="footer__nav">
+      <nav class="footer__nav" aria-label="Footer">
         <a href="index.html">Home</a>
         <a href="portfolio.html">Case studies</a>
         <a href="blog.html">Blog</a>
@@ -146,8 +148,12 @@
     </div>
   </footer>
 
-  <script src="js/nav.js"></script><script src="js/effects.js"></script>
+  <script src="js/nav.js?v=20261223"></script><script src="js/effects.js?v=20261223"></script>
   <script>
+    const nameInput = document.getElementById('name');
+    const emailInput = document.getElementById('email');
+    const nameError = document.getElementById('nameError');
+    const emailError = document.getElementById('emailError');
     const subjectInput = document.getElementById('subject');
     const messageInput = document.getElementById('message');
     const subjectError = document.getElementById('subjectError');
@@ -158,8 +164,12 @@
     function setError(input, errorEl, show) {
       errorEl.style.display = show ? 'block' : 'none';
       input.style.outline = show ? '2px solid #c0392b' : '';
+      if (show) input.setAttribute('aria-invalid', 'true');
+      else input.removeAttribute('aria-invalid');
     }
 
+    nameInput.addEventListener('input', () => setError(nameInput, nameError, false));
+    emailInput.addEventListener('input', () => setError(emailInput, emailError, false));
     subjectInput.addEventListener('input', () => setError(subjectInput, subjectError, false));
     messageInput.addEventListener('input', () => setError(messageInput, messageError, false));
 
@@ -168,13 +178,17 @@
       const btn = document.getElementById('submitBtn');
       const msg = document.getElementById('formMsg');
 
-      const subjectEmpty = !subjectInput.value.trim();
-      const messageEmpty = !messageInput.value.trim();
-      setError(subjectInput, subjectError, subjectEmpty);
-      setError(messageInput, messageError, messageEmpty);
-      if (subjectEmpty || messageEmpty) {
-        if (subjectEmpty) subjectInput.focus();
-        else messageInput.focus();
+      // Check every field, show each error, then move focus to the first problem.
+      const checks = [
+        [nameInput, nameError, !nameInput.value.trim()],
+        [emailInput, emailError, !emailInput.value.trim() || !emailInput.validity.valid],
+        [subjectInput, subjectError, !subjectInput.value.trim()],
+        [messageInput, messageError, !messageInput.value.trim()],
+      ];
+      checks.forEach(([input, errorEl, bad]) => setError(input, errorEl, bad));
+      const firstBad = checks.find(([, , bad]) => bad);
+      if (firstBad) {
+        firstBad[0].focus();
         return;
       }
 
@@ -205,8 +219,8 @@
           msg.style.display = 'block';
           this.reset();
           hcaptcha.reset();
-          setError(subjectInput, subjectError, false);
-          setError(messageInput, messageError, false);
+          [[nameInput, nameError], [emailInput, emailError], [subjectInput, subjectError], [messageInput, messageError]]
+            .forEach(([input, errorEl]) => setError(input, errorEl, false));
 
           let remaining = 30;
           btn.textContent = t('countdown', remaining);
