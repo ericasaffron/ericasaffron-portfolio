@@ -1418,9 +1418,9 @@ footer {
 }
 
 /* ------------------------------------------
-   EFFECTS (only when js/effects.js has added .fx to <html>)
+   EFFECTS (homepage only, when js/effects.js has added .fx to <html>)
 ------------------------------------------ */
-.fx :is(.home-hero h1 em, .about-hero__note-hl):not(.is-drawn) {
+.fx .home-hero h1 em:not(.is-drawn) {
   background-size: 0% 36%;
 }
 

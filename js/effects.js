@@ -1,10 +1,12 @@
-/* Light interactive touches: highlights draw themselves in, sections ease in as they scroll into view,
-   and the homepage headline briefly cycles through a few words.
+/* A little movement on the homepage only: the headline highlight draws
+   itself in, the headline briefly cycles through a few words, and sections
+   and case study cards ease in as they scroll into view.
    Everything is skipped for visitors who ask their device to reduce motion,
    and without JavaScript the page shows in its final, static state. */
 (function () {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce || !('IntersectionObserver' in window)) return;
+  if (!document.querySelector('.home-hero')) return;
 
   var root = document.documentElement;
   root.classList.add('fx');
@@ -18,7 +20,7 @@
       }
     });
   }, { threshold: 0.6 });
-  document.querySelectorAll('.home-hero h1 em, .about-hero__note-hl').forEach(function (el) {
+  document.querySelectorAll('.home-hero h1 em').forEach(function (el) {
     draw.observe(el);
   });
 
