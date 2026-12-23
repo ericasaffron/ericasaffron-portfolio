@@ -1256,7 +1256,31 @@ footer {
    HOME PAGE HERO
 ------------------------------------------ */
 .home-hero {
+  position: relative;
+  overflow: hidden;
   padding: 72px 0 56px;
+}
+
+/* Soft navy, teal and pink glow in the empty space to the right of the
+   heading, in the same colours as the About page statement card. */
+.home-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  /* fade out at the edges so the glow never ends in a hard line */
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 12%, #000 72%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 12%, #000 72%, transparent 100%);
+  background:
+    radial-gradient(circle at 78% 24%, rgba(201, 208, 240, 0.8) 0, rgba(201, 208, 240, 0) 30%),
+    radial-gradient(circle at 60% 64%, rgba(189, 235, 221, 0.75) 0, rgba(189, 235, 221, 0) 28%),
+    radial-gradient(circle at 90% 76%, rgba(249, 207, 221, 0.75) 0, rgba(249, 207, 221, 0) 26%);
+}
+
+.home-hero .container {
+  position: relative;
+  z-index: 1;
 }
 
 .home-hero__eyebrow {
@@ -1293,6 +1317,10 @@ footer {
   font-style: italic;
   font-weight: 300;
   letter-spacing: -1px;
+  padding: 0 0.06em;
+  background: linear-gradient(transparent 64%, rgba(61, 191, 160, 0.38) 64%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 .home-hero__sub {
