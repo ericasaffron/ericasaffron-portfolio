@@ -208,8 +208,8 @@ msgid "Lively Studio"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div:107-13
-msgid "Jan 2024 to Jul 2025"
-msgstr "2024年1月から2025年7月まで"
+msgid "Jan 2024 to Jul 2024"
+msgstr "2024年1月から2024年7月まで"
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:109-15
 msgid "UX/UI Designer"
