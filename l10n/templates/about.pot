@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 21:30+0100\n"
+"POT-Creation-Date: 2026-12-23 22:20+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -160,7 +160,7 @@ msgid "Independent"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div:93-13
-msgid "Aug 2024 to June 2025"
+msgid "Aug 2024 to Jun 2025"
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.div.div:95-15

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 19:50+0100\n"
+"POT-Creation-Date: 2026-12-23 22:20+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -23,7 +23,7 @@ msgstr ""
 #: kindness-box.html%2Bhtml.head.meta[content]:7-1
 msgid ""
 "A team interaction design project designing an interactive vending machine "
-"for kindness at King's Cross station."
+"for kindness at King's Cross Station."
 msgstr ""
 
 #: kindness-box.html%2Bhtml.body.div:145-3
@@ -418,7 +418,7 @@ msgstr ""
 msgid ""
 "Before designing any solution, we mapped the existing journeys of both "
 "personas through King's Cross, tracking not just tasks but emotions at each "
-"stage. Both journeys end with missed opportunity: Helen wanting to help "
+"stage. Both journeys end with a missed opportunity: Helen wanting to help "
 "someone but not knowing how; John arriving home deflated after an encounter "
 "with a rude stranger."
 msgstr ""
@@ -560,8 +560,8 @@ msgstr ""
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:317-115
 msgid ""
-"Shown four types of kindness. She explores Positive Affirmation and Personal "
-"Postcard before choosing video."
+"Shown four types of kindness. She explores Positive Affirmations and "
+"Personal Postcard before choosing video."
 msgstr ""
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:318-33
@@ -718,7 +718,7 @@ msgstr ""
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:357-84
 msgid ""
 "Shows animated content, quotes, and affirmations. Motion-sensor triggered to "
-"engage passersby before they approach."
+"engage passers-by before they approach."
 msgstr ""
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:358-33
@@ -728,7 +728,7 @@ msgstr ""
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:358-85
 msgid ""
 "The core binary choice that branches into four categories: Positive "
-"Affirmation, Food &amp; Drink, Entertainment, Donate to Charity."
+"Affirmations, Food &amp; Drink, Entertainment, Donate to Charity."
 msgstr ""
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:359-33
