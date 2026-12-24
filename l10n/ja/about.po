@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 23:57+0100\n"
+"POT-Creation-Date: 2026-12-24 00:01+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -78,7 +78,7 @@ msgstr "ナビゲーションメニューを閉じる"
 
 #: about.html%2Bhtml.body.main.section.div.h1:42-9
 msgid "Crafting intuitive experiences, one pixel at a time."
-msgstr "直感的な体験を、<br>ひとつひとつの<wbr>ピクセルから。"
+msgstr "迷わず使える体験を、<br>ひとつひとつの<wbr>ピクセルから。"
 
 #: about.html%2Bhtml.body.main.section.div.div.img[alt]:44-11
 msgctxt "about.html+main.section.div.div.img:6-8[alt]"
