@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 00:26+0100\n"
+"POT-Creation-Date: 2026-12-24 00:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -424,23 +424,24 @@ msgid "Reflection"
 msgstr ""
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:275-11
-msgid "Test with a wider range of players earlier"
+msgid "Broader participant recruitment"
 msgstr ""
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.p:276-11
 msgid ""
-"Next time I'd involve a wider range of players earlier, to get an honest "
-"read on how people new to the game experience it."
+"Testing earlier with a more diverse group of players would have strengthened "
+"the findings, particularly in understanding the expectations of people new "
+"to both the game and spatial computing."
 msgstr ""
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:279-11
-msgid "Gestures for more bodies"
+msgid "Accessibility beyond the core gesture set"
 msgstr ""
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.p:280-11
 msgid ""
-"I'd add alternative gestures for accessibility, including ways to play that "
-"don't need two hands."
+"Given more time, I would explore alternative input options for players with "
+"limited mobility, including one-handed play."
 msgstr ""
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:284-9
