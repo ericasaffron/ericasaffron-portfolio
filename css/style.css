@@ -607,6 +607,49 @@ main {
   gap: 10px;
 }
 
+/* Card with two links: the case study link covers the whole card, and the
+   external project link sits on top of it so it can still be clicked. */
+.project-card--split {
+  position: relative;
+}
+.project-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-top: 14px;
+}
+.project-card__links .project-card__arrow {
+  margin-top: 0;
+  text-decoration: none;
+}
+.project-card__main::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+.project-card__extra {
+  position: relative;
+  z-index: 2;
+}
+.project-card__extra:hover {
+  text-decoration: underline;
+}
+.project-card__main:focus-visible {
+  outline: none;
+}
+.project-card__main:focus-visible::after {
+  outline: 3px solid var(--black);
+  outline-offset: -3px;          /* inside the card, which clips anything outside */
+  border-radius: var(--radius-lg);
+}
+.project-card__extra:focus-visible {
+  outline: 3px solid var(--black);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
 /* ------------------------------------------
    SERVICES ROW
 ------------------------------------------ */

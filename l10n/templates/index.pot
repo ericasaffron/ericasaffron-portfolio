@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 00:01+0100\n"
+"POT-Creation-Date: 2026-12-24 00:26+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -251,28 +251,35 @@ msgctxt "index.html+main.section.div.div.a.div.div:153-12"
 msgid "View project ↗"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:199-15
-msgctxt "index.html+main.section.div.div.a.div.img:160-12[alt]"
+#: index.html%2Bhtml.body.main.section.div.div.article.div.img[alt]:199-15
+msgctxt "index.html+main.section.div.div.article.div.img:160-12[alt]"
 msgid "Warped Kart Racers for Apple Vision Pro"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:202-15
+#: index.html%2Bhtml.body.main.section.div.div.article.div.div:202-15
 msgid ""
 "<span class=\"tag\">UI/UX</span> <span class=\"tag\">Mixed Reality</span>"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:206-15
-msgctxt "index.html+main.section.div.div.a.div.div:167-12"
+#: index.html%2Bhtml.body.main.section.div.div.article.div.div:206-15
+msgctxt "index.html+main.section.div.div.article.div.div:167-12"
 msgid "Warped Kart Racers for Apple Vision Pro"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.p:207-15
-msgid "UI/UX design for the first kart racing game on Apple Vision Pro."
+#: index.html%2Bhtml.body.main.section.div.div.article.div.p:207-15
+msgid ""
+"UI/UX design for one of the first kart racing games on Apple Vision Pro."
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:208-15
-msgctxt "index.html+main.section.div.div.a.div.div:169-12"
-msgid "View project ↗"
+#: index.html%2Bhtml.body.main.section.div.div.article.div.div:208-15
+msgid ""
+"<a href=\"warped-kart-racers.html\" class=\"project-card__arrow project-"
+"card__main\">View case study<span class=\"visually-hidden\">: Warped Kart "
+"Racers for Apple Vision Pro</span> →</a><a href=\"https://livelystudio.com/"
+"insight-opinion-and-news/warped-kart-racer-avp/\" target=\"_blank\" "
+"rel=\"noopener\" class=\"project-card__arrow project-card__extra\">View "
+"project<span class=\"visually-hidden\">: article on Lively's website (opens "
+"in new tab)</span> ↗</a>"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:215-15

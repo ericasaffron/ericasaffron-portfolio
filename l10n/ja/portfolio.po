@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 00:01+0100\n"
+"POT-Creation-Date: 2026-12-24 00:26+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -169,31 +169,45 @@ msgctxt "portfolio.html+projectsGrid.a.div.div:27-6"
 msgid "View project ↗"
 msgstr "プロジェクトを見る ↗"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:97-15
-msgctxt "portfolio.html+projectsGrid.a.div.img:33-6[alt]"
+#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.img[alt]:97-15
+msgctxt "portfolio.html+projectsGrid.article.div.img:33-6[alt]"
 msgid "Warped Kart Racers for Apple Vision Pro"
 msgstr "Warped Kart Racers（Apple Vision Pro版）"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:100-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.div:100-15
 msgid ""
 "<span class=\"tag\">UI/UX</span> <span class=\"tag\">Mixed Reality</span>"
 msgstr ""
 "<span class=\"tag\">UI/UX</span> <span class=\"tag\">ミックスドリアリティ</"
 "span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:104-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:40-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.div:104-15
+msgctxt "portfolio.html+projectsGrid.article.div.div:40-6"
 msgid "Warped Kart Racers for Apple Vision Pro"
 msgstr "Warped Kart Racers（Apple Vision Pro版）"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:105-15
-msgid "UI/UX design for the first kart racing game on Apple Vision Pro."
-msgstr "Apple Vision Pro初のカートレースゲームのUI/UXデザイン。"
+#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.p:105-15
+msgid ""
+"UI/UX design for one of the first kart racing games on Apple Vision Pro."
+msgstr "Apple Vision Proで最初期に登場したカートレースゲームのUI/UXデザイン。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:106-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:42-6"
-msgid "View project ↗"
-msgstr "プロジェクトを見る ↗"
+#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.div:106-15
+msgid ""
+"<a href=\"warped-kart-racers.html\" class=\"project-card__arrow project-"
+"card__main\">View case study<span class=\"visually-hidden\">: Warped Kart "
+"Racers for Apple Vision Pro</span> →</a><a href=\"https://livelystudio.com/"
+"insight-opinion-and-news/warped-kart-racer-avp/\" target=\"_blank\" "
+"rel=\"noopener\" class=\"project-card__arrow project-card__extra\">View "
+"project<span class=\"visually-hidden\">: article on Lively's website (opens "
+"in new tab)</span> ↗</a>"
+msgstr ""
+"<a href=\"warped-kart-racers.html\" class=\"project-card__arrow project-"
+"card__main\">ケーススタディを見る<span class=\"visually-hidden\">：Warped "
+"Kart Racers（Apple Vision Pro版）</span> →</a><a href=\"https://"
+"livelystudio.com/insight-opinion-and-news/warped-kart-racer-avp/\" "
+"target=\"_blank\" rel=\"noopener\" class=\"project-card__arrow project-"
+"card__extra\">プロジェクトを見る<span class=\"visually-hidden\">：Livelyの"
+"ウェブサイトの記事（新しいタブで開きます）</span> ↗</a>"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:112-15
 msgid "Warped Kart Racers for iOS"
@@ -485,6 +499,14 @@ msgstr "© 2026 和久井えりか"
 #: portfolio.html%2Bhtml.body.button[aria-label]:273-3
 msgid "Back to top"
 msgstr "ページの先頭へ戻る"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:40-6"
+#~ msgid "Warped Kart Racers for Apple Vision Pro"
+#~ msgstr "Warped Kart Racers（Apple Vision Pro版）"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:42-6"
+#~ msgid "View project ↗"
+#~ msgstr "プロジェクトを見る ↗"
 
 #~ msgid ""
 #~ "Sole UX designer during early development of the Apple Arcade game, creating "

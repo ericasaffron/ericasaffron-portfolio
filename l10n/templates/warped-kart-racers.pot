@@ -1,0 +1,529 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 00:26+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Translate Toolkit 3.17.5\n"
+
+#: warped-kart-racers.html%2Bhtml[lang]:2-1
+msgid "en"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.head.title:6-1
+msgid "Warped Kart Racers on Apple Vision Pro | Erica Saffron"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.head.meta[content]:7-1
+msgid ""
+"Researching and designing gesture controls and spatial UI for Warped Kart "
+"Racers on Apple Vision Pro."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.div:142-3
+msgid "Skip to main content"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.nav[aria-label]:144-3
+msgid "Main"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.nav.div.a[aria-label]:146-7
+msgid "Erica Saffron home"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.nav.div.a.img[alt]:147-9
+msgid "Erica Saffron"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:150-9
+msgctxt "warped-kart-racers.html+navLinks.li:1-2"
+msgid "Home"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:151-9
+msgctxt "warped-kart-racers.html+navLinks.li:2-2"
+msgid "Case studies"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:152-9
+msgctxt "warped-kart-racers.html+navLinks.li:3-2"
+msgid "Blog"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:153-9
+msgctxt "warped-kart-racers.html+navLinks.li:4-2"
+msgid "About"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:154-9
+msgctxt "warped-kart-racers.html+navLinks.li:5-2"
+msgid "Contact"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.nav.div.button[aria-label]:156-7
+msgid "Open navigation menu"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.nav.div.button[data-label-close]:156-7
+msgid "Close navigation menu"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div:164-3
+msgid "All case studies"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:168-9
+msgid ""
+"<span class=\"tag\">Interaction Design</span> <span class=\"tag\">Spatial "
+"Computing</span> <span class=\"tag\">Playtesting</span> <span class=\"tag\">"
+"User Research</span>"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.h1:174-9
+msgid "Warped Kart Racers on Apple Vision Pro"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.p:175-9
+msgid ""
+"Taking a fast-paced kart racer from touch screens to hands and eyes. I "
+"worked on the research and design of the gesture controls and spatial UI for "
+"one of the first kart racing games on Apple Vision Pro, on a platform with "
+"no established conventions to follow."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.img[alt]:177-11
+msgid ""
+"Warped Kart Racers playing on a floating spatial screen in a living room, "
+"with an item button in the corner"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:181-9
+msgid ""
+"<span class=\"meta-label\">Role</span><span class=\"meta-value\">UX "
+"Designer</span>"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:182-9
+msgid ""
+"<span class=\"meta-label\">Studio</span><span class=\"meta-value\">Lively</"
+"span>"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:183-9
+msgid ""
+"<span class=\"meta-label\">Platform</span><span class=\"meta-value\">Apple "
+"Vision Pro, Apple Arcade</span>"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:184-9
+msgid ""
+"<span class=\"meta-label\">Methods</span><span class=\"meta-value\">"
+"Competitor review, playtesting</span>"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:185-9
+msgid ""
+"<span class=\"meta-label\">Launched</span><span class=\"meta-value\">June "
+"2024</span>"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:193-7
+msgid "Overview"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:194-7
+msgid ""
+"Warped Kart Racers is a fast-paced kart racing game on Apple Arcade. For its "
+"Apple Vision Pro version, players steer, drift and use items with their "
+"hands instead of touch controls or a gamepad."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:195-7
+msgid ""
+"As part of the design team, I worked on gesture controls and spatial UI, "
+"helped run playtests and worked closely with engineering to iterate on the "
+"interaction design."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:197-27
+msgid "Input methods"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:197-70
+msgid "2"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:197-101
+msgid "Gaze-and-pinch and direct touch, side by side"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:198-27
+msgid "Race gestures"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:198-70
+msgid "6"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:198-101
+msgid "Steer, drift, brake, jump, use item, pause"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:199-27
+msgid "Launch"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:199-63
+msgid "2024"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:199-97
+msgid "Released on Apple Arcade in June"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:204-7
+msgid "The challenge"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:205-7
+msgid ""
+"There were no established conventions for kart racing in spatial computing. "
+"Other spatial games showed how menus and UI could work in a 3D space, but "
+"none of them had to handle the speed of a racing game. We had to adapt "
+"existing patterns and design some new ones from scratch."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:206-7
+msgid ""
+"Most players would be new to spatial gaming. They had no experience with "
+"interfaces controlled only by eyes and hands, and many were coming from "
+"mobile or console games, bringing those habits with them."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:208-9
+msgid "What this meant"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.p:209-9
+msgid ""
+"We couldn't assume what would feel intuitive. We needed to watch how people "
+"actually behaved before committing to any interaction pattern."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:214-7
+msgid "The research question"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:215-7
+msgid ""
+"The central question was: <strong>how do players expect to interact with "
+"menus, items and controls in a spatial environment?</strong> We broke it "
+"down into four questions we could observe directly."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:217-33
+msgid "Unprompted gestures"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:217-83
+msgid "Which gestures do players try without being told?"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:218-33
+msgid "Hesitation"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:218-74
+msgid ""
+"Where do players hesitate, and what does that tell us about their mental "
+"model?"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:219-33
+msgid "Failure"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:219-71
+msgid "Which interactions cause visible confusion or repeated failure?"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:220-33
+msgid "Carried-over habits"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:220-83
+msgid "What are players bringing with them from mobile and console games?"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:225-7
+msgid "How we approached it"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:226-7
+msgid ""
+"We started by reviewing spatial games already on the platform to see how "
+"they handled menus and UI layout. With no kart racing equivalent, this gave "
+"us a starting point rather than a direct reference."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:227-7
+msgid ""
+"From there we playtested early and often, watching where players hesitated, "
+"what they tried without being told, and where they got stuck. We kept the "
+"loop tight, test, share, prototype, test again, so problems surfaced before "
+"more engineering time went into them."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:231-7
+msgid "From what players did to what we designed"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:233-7
+msgid "Players reached for the UI"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:235-33
+msgctxt "warped-kart-racers.html+main.div.div.div.div.div:73-32"
+msgid "What we saw"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:235-75
+msgid ""
+"Apple's guidelines recommend gaze-and-pinch on Vision Pro, but players "
+"instinctively reached out to touch menus and buttons in the space around "
+"them."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:236-33
+msgctxt "warped-kart-racers.html+main.div.div.div.div.div:74-32"
+msgid "What we designed"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:236-80
+msgid ""
+"Direct touch alongside gaze-and-pinch, so players can use whichever feels "
+"natural."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:239-7
+msgid "Gestures had to be learned"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:241-33
+msgctxt "warped-kart-racers.html+main.div.div.div.div.div:79-32"
+msgid "What we saw"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:241-75
+msgid ""
+"Hesitation came from the gap between the gesture players expected and the "
+"one they had to perform."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:242-33
+msgctxt "warped-kart-racers.html+main.div.div.div.div.div:80-32"
+msgid "What we designed"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:242-80
+msgid ""
+"Tooltips tied to first-time actions, a progressive tutorial, and a controls "
+"screen players can check at any time."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:245-7
+msgid "Actions needed to feel physical"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:247-33
+msgctxt "warped-kart-racers.html+main.div.div.div.div.div:85-32"
+msgid "What we saw"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:247-75
+msgid ""
+"Items are thrown with an animation in the game, so the gesture needed to "
+"feel connected to what was happening in the game."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:248-33
+msgctxt "warped-kart-racers.html+main.div.div.div.div.div:86-32"
+msgid "What we designed"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:248-80
+msgid ""
+"A forward punch to use an item, mapping the action to a natural physical "
+"movement."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:251-7
+msgid "Controls had to fit every player"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:253-33
+msgctxt "warped-kart-racers.html+main.div.div.div.div.div:91-32"
+msgid "What we saw"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:253-75
+msgid ""
+"Hand-tracked gestures depend on each player's hands and reach, and people "
+"vary a lot."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:254-33
+msgctxt "warped-kart-racers.html+main.div.div.div.div.div:92-32"
+msgid "What we designed"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:254-80
+msgid ""
+"Gesture recognition tested across a range of hand sizes, so the controls "
+"feel consistent whoever is playing."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:259-7
+msgid "Working with engineering"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:261-9
+msgid "What I enjoyed most"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.p:262-9
+msgid ""
+"Working closely with engineers. Some interactions weren't technically "
+"feasible in the first iteration, so we found solutions together that "
+"balanced usability with what could be built."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:267-7
+msgid "Outcome"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:268-7
+msgid ""
+"The Vision Pro version launched on Apple Arcade in June 2024, announced in "
+"<a href=\"https://www.apple.com/newsroom/2024/06/apple-arcade-launches-two-"
+"hit-games-on-apple-vision-pro/\" target=\"_blank\" rel=\"noopener\">Apple's "
+"newsroom<span class=\"visually-hidden\"> (opens in new tab)</span></a>. The "
+"hand controls, steering, drifting and throwing items, were the feature that "
+"launch coverage highlighted."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:272-7
+msgid "Reflection"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:275-11
+msgid "Test with a wider range of players earlier"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.p:276-11
+msgid ""
+"Next time I'd involve a wider range of players earlier, to get an honest "
+"read on how people new to the game experience it."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:279-11
+msgid "Gestures for more bodies"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.p:280-11
+msgid ""
+"I'd add alternative gestures for accessibility, including ways to play that "
+"don't need two hands."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:284-9
+msgid "What I'm taking forward"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.p:285-9
+msgid ""
+"On a new platform with no established conventions, research isn't a phase "
+"you complete. It runs through every decision."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:287-7
+msgid "A more detailed walkthrough of this project is available on request."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:291-7
+msgid "Skills demonstrated"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div:292-7
+msgid ""
+"<span class=\"skill-tag\">Interaction design</span> <span class=\"skill-"
+"tag\">Spatial UI</span> <span class=\"skill-tag\">Gesture design</span> "
+"<span class=\"skill-tag\">Playtesting</span> <span class=\"skill-tag\">"
+"Competitor review</span> <span class=\"skill-tag\">Onboarding design</span> "
+"<span class=\"skill-tag\">Inclusive design</span> <span class=\"skill-tag\">"
+"Working with engineering</span>"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.div.div[aria-label]:308-3
+msgid "Expanded image preview"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.div.div.div:312-5
+msgid "Tap to zoom · Pinch to zoom · Drag to pan · Esc to close"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.div.div.div.button[aria-label]:314-7
+msgid "Close image preview"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.div.div.div.button:314-7
+msgid "Close"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.footer.div.div.h2:322-7
+msgid "Let's create your next big idea."
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.footer.div.div:322-43
+msgid "Schedule a call →"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:326-7
+msgctxt "warped-kart-racers.html+main.div.ul.li:164-6"
+msgid "Home"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:327-7
+msgctxt "warped-kart-racers.html+main.div.ul.li:165-6"
+msgid "Case studies"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:328-7
+msgctxt "warped-kart-racers.html+main.div.ul.li:166-6"
+msgid "Blog"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:329-7
+msgctxt "warped-kart-racers.html+main.div.ul.li:167-6"
+msgid "About"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:330-7
+msgctxt "warped-kart-racers.html+main.div.ul.li:168-6"
+msgid "Contact"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.footer.div.p:332-5
+msgid "© 2026 Erica Saffron"
+msgstr ""
+
+#: warped-kart-racers.html%2Bhtml.body.button[aria-label]:335-1
+msgid "Back to top"
+msgstr ""
