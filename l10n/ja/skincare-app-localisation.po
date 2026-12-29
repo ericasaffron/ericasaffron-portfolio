@@ -92,6 +92,8 @@ msgid ""
 "Translation</span> <span class=\"tag\">Mobile App</span> <span class=\"tag\">"
 "App Store</span>"
 msgstr ""
+"<span class=\"tag\">ローカライズ</span><span class=\"tag\">日本語翻訳</span>"
+"<span class=\"tag\">モバイルアプリ</span><span class=\"tag\">App Store</span>"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.h1:147-9
 msgid "Japanese Localisation: Skincare Routine App"
@@ -102,36 +104,49 @@ msgid ""
 "Translating and localising a skincare routine app from English to Japanese, "
 "covering the app interface, the website and the App Store screenshots."
 msgstr ""
+"Skincare Routineアプリを、<wbr>英語から<wbr>日本語に<wbr>翻訳・ローカライズし"
+"ました。<wbr>アプリの<wbr>画面、<wbr>ウェブサイト、<wbr>App Storeの<wbr>"
+"スクリーンショットまでを<wbr>担当しています。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.img[alt]:150-11
 msgid ""
 "The Japanese Skincare Routine website, with the app description and eight "
 "App Store screenshots captioned in Japanese"
 msgstr ""
+"Skincare Routineの日本語版ウェブサイト。アプリの説明と、日本語のキャプション"
+"を付けたApp Storeのスクリーンショット8枚を掲載。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:154-9
 msgid ""
 "<span class=\"meta-label\">Role</span><span class=\"meta-value\">Japanese "
 "Translator &amp; Localiser</span>"
 msgstr ""
+"<span class=\"meta-label\">役割</span><span class=\"meta-value\">翻訳者/"
+"ローカライザー</span>"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:155-9
 msgid ""
 "<span class=\"meta-label\">Client</span><span class=\"meta-value\">Skincare "
 "Routine app</span>"
 msgstr ""
+"<span class=\"meta-label\">クライアント</span><span class=\"meta-value\">"
+"Skincare Routineアプリ</span>"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:156-9
 msgid ""
 "<span class=\"meta-label\">Timeline</span><span class=\"meta-value\">Jan to "
 "Mar 2020, remote</span>"
 msgstr ""
+"<span class=\"meta-label\">期間</span><span class=\"meta-value\">2020年1月～3"
+"月、<wbr>リモート</span>"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:157-9
 msgid ""
 "<span class=\"meta-label\">Tools</span><span class=\"meta-value\">"
 "StackBlitz</span>"
 msgstr ""
+"<span class=\"meta-label\">ツール</span><span class=\"meta-value\">"
+"StackBlitz</span>"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:158-9
 msgid ""
@@ -153,6 +168,14 @@ msgid ""
 "used together, and tracks how their skin changes over time. It comes pre-"
 "loaded with over 100 DECIEM products and supports products from any brand."
 msgstr ""
+"Skincare Routineは、<wbr>朝晩の<wbr>スキンケアの<wbr>手順を<wbr>整理できる"
+"、<wbr>iOS・Android向けの<wbr>アプリです。<wbr>使っている<wbr>アイテムを<wbr>"
+"登録すると、<wbr>アプリが<wbr>正しい<wbr>重ね付けの<wbr>順番に<wbr>並べてくれ"
+"ます。<wbr>一緒に<wbr>使わない<wbr>ほうが<wbr>いい組み合わせが<wbr>あれ"
+"ば<wbr>知らせてくれる<wbr>ほか、<wbr>肌の<wbr>変化を<wbr>記録して<wbr>振り返"
+"る<wbr>こともできます。<wbr>DECIEMの<wbr>アイテム100種類以上が<wbr>あらかじめ"
+"登録されている<wbr>ほか、<wbr>どの<wbr>ブランドの<wbr>アイテムでも<wbr>追加で"
+"きます。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:168-7
 msgid ""
@@ -161,10 +184,14 @@ msgid ""
 "user would see, from the app interface to the website and the App Store "
 "listing."
 msgstr ""
+"アプリが<wbr>対応言語を<wbr>増やしていく<wbr>中で、<wbr>日本語版の<wbr>制作"
+"を<wbr>依頼されました。<wbr>3か月かけて、<wbr>アプリの<wbr>画面から<wbr>"
+"ウェブサイト、<wbr>App Storeの<wbr>ページまで、<wbr>日本の<wbr>ユーザー"
+"が<wbr>目にする<wbr>もの<wbr>すべてを<wbr>翻訳・ローカライズしました。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:170-27
 msgid "Duration"
-msgstr ""
+msgstr "期間"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:170-65
 msgctxt "skincare-app-localisation.html+main.div.div.div.div.div:35-64"
@@ -173,11 +200,11 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:170-96
 msgid "Months, paid, remote"
-msgstr ""
+msgstr "か月・有償・リモート"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:171-27
 msgid "Platforms"
-msgstr ""
+msgstr "プラットフォーム"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:171-66
 msgctxt "skincare-app-localisation.html+main.div.div.div.div.div:36-65"
@@ -186,11 +213,11 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:171-97
 msgid "iOS, Android and the website"
-msgstr ""
+msgstr "iOS、<wbr>Android、<wbr>ウェブサイト"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:172-27
 msgid "Screenshots"
-msgstr ""
+msgstr "スクリーンショット"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:172-68
 msgid "8"
@@ -198,11 +225,11 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:172-99
 msgid "App Store captions localised"
-msgstr ""
+msgstr "App Storeの<wbr>キャプションを<wbr>ローカライズ"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:173-27
 msgid "App languages"
-msgstr ""
+msgstr "対応言語"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:173-70
 msgid "16"
@@ -210,23 +237,23 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:173-102
 msgid "Japanese among them"
-msgstr ""
+msgstr "日本語を<wbr>含む"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:176-34
 msgid "App interface"
-msgstr ""
+msgstr "アプリの<wbr>画面"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:176-84
 msgid "Every string in the iOS and Android app"
-msgstr ""
+msgstr "iOS・Androidアプリの<wbr>すべての<wbr>テキスト"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:177-34
 msgid "Website"
-msgstr ""
+msgstr "ウェブサイト"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:177-78
 msgid "The full Japanese site, including features and privacy text"
-msgstr ""
+msgstr "日本語サイト全体<wbr>（機能紹介や<wbr>プライバシーポリシーを<wbr>含む）"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:178-34
 msgid "App Store"
@@ -234,7 +261,7 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:178-80
 msgid "Screenshot captions and the update description"
-msgstr ""
+msgstr "スクリーンショットの<wbr>キャプションと<wbr>アップデート内容"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:183-7
 msgid "Workflow"
@@ -246,6 +273,11 @@ msgid ""
 "working in StackBlitz, an online editor. Each string came with a comment "
 "from the developer explaining where it appeared and what it did."
 msgstr ""
+"オンラインエディタの<wbr>StackBlitzを<wbr>使い、<wbr>アプリの<wbr>画面の<wbr>"
+"テキストを<wbr>日本語の<wbr>文字列ファイル上で<wbr>直接翻訳しました。<wbr>そ"
+"れぞれの<wbr>文字列には<wbr>開発者の<wbr>コメントが<wbr>付いていて、<wbr>どこ"
+"に<wbr>表示されるのか、<wbr>どんな<wbr>役割が<wbr>あるのかが<wbr>説明されてい"
+"ました。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:185-7
 msgid ""
@@ -253,10 +285,15 @@ msgid ""
 "Ordinary stay in English in Japanese too, so part of the job was deciding "
 "which strings should be left as they were."
 msgstr ""
+"ただ、<wbr>すべての<wbr>文字列を<wbr>訳す必要が<wbr>あったわけではありません"
+"。<wbr>The Ordinaryのような<wbr>ブランド名や<wbr>商品名は、<wbr>日本でも<wbr>"
+"英語表記の<wbr>まま<wbr>使われています。<wbr>そのため、<wbr>どの<wbr>文字列"
+"を<wbr>訳さずに<wbr>残すかを<wbr>判断する<wbr>ことも、<wbr>仕事の<wbr>ひとつ"
+"でした。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:187-9
 msgid "Why context matters"
-msgstr ""
+msgstr "なぜ文脈が<wbr>大切なのか"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.p:188-9
 msgid ""
@@ -266,16 +303,24 @@ msgid ""
 "screen or a door). The developer's comments made decisions like this "
 "possible without seeing every screen."
 msgstr ""
+"UIの<wbr>文字列は<wbr>短く、<wbr>それだけでは<wbr>意味が<wbr>あいまいな<wbr>"
+"ことが<wbr>よく<wbr>あります。<wbr>たとえば<wbr> “Open dates” は、<wbr>"
+"アイテムを<wbr>開封した<wbr>日の<wbr>ことなので、<wbr>「開封日」と<wbr>訳しま"
+"した。<wbr>開発者の<wbr>コメントの<wbr>おかげで、<wbr>すべての<wbr>画面"
+"を<wbr>見なくても、<wbr>こうした<wbr>判断が<wbr>できました。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:190-7
 msgid ""
 "The comments also separated terms that look like synonyms in English but "
 "needed different words in Japanese:"
 msgstr ""
+"英語では<wbr>似たような<wbr>言葉でも、<wbr>日本語では<wbr>使い分けが<wbr>必要"
+"な<wbr>ものが<wbr>あります。<wbr>そうした<wbr>言葉も、<wbr>コメントの<wbr>お"
+"かげで<wbr>区別できました。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.pre[aria-label]:191-1
 msgid "Excerpt from the Japanese strings file"
-msgstr ""
+msgstr "日本語の文字列ファイルからの抜粋"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.pre:191-1
 msgid ""
@@ -303,10 +348,14 @@ msgid ""
 "app with a friendly, personal tone, I wanted every string to read as if it "
 "had been written in Japanese from the start."
 msgstr ""
+"機械翻訳は<wbr>一切<wbr>使わず、<wbr>すべて<wbr>自分で<wbr>翻訳しました"
+"。<wbr>親しみやすく、<wbr>語りかけるような<wbr>トーンの<wbr>アプリなので"
+"、<wbr>すべての<wbr>文字列が<wbr>最初から<wbr>日本語で<wbr>書かれたよう"
+"に<wbr>読める<wbr>ことを<wbr>目指しました。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:202-7
 msgid "Terminology"
-msgstr ""
+msgstr "用語"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:203-7
 msgid ""
@@ -314,6 +363,10 @@ msgid ""
 "translations quickly feels foreign. These are some of the terms the app and "
 "website rely on."
 msgstr ""
+"スキンケアには<wbr>日本語ならではの<wbr>言い方が<wbr>あり、<wbr>直訳ばかり"
+"の<wbr>アプリは、<wbr>すぐに<wbr>翻訳っぽく<wbr>感じられてしまいます。<wbr>以"
+"下は、<wbr>アプリと<wbr>ウェブサイトで<wbr>よく<wbr>使われる<wbr>用語の<wbr>"
+"一部です。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:205-20
 msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:70-19"
@@ -323,7 +376,7 @@ msgstr "英語"
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:205-36
 msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:70-35"
 msgid "Japanese"
-msgstr ""
+msgstr "日本語"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:207-15
 msgid "Layering advice"
@@ -368,13 +421,18 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.h3:214-7
 msgid "Skin concerns"
-msgstr ""
+msgstr "肌の<wbr>悩み"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:215-7
 msgid ""
 "The app lets users tag what each product targets. These labels describe "
 "people's own skin, so their tone mattered as much as their accuracy."
 msgstr ""
+"アプリでは、<wbr>それぞれの<wbr>アイテムが<wbr>どんな<wbr>肌の<wbr>悩み"
+"に<wbr>向けた<wbr>ものかを、<wbr>タグで<wbr>登録できます。<wbr>これらの<wbr>"
+"ラベルは、<wbr>ユーザーが<wbr>自分の<wbr>肌を<wbr>表すための<wbr>言葉です"
+"。<wbr>そのため、<wbr>正確さと<wbr>同じくらい、<wbr>言葉の<wbr>トーンも<wbr>"
+"大切でした。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:217-20
 msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:82-19"
@@ -384,7 +442,7 @@ msgstr "英語"
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:217-36
 msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:82-35"
 msgid "Japanese"
-msgstr ""
+msgstr "日本語"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:219-15
 msgid "Signs of ageing"
@@ -444,7 +502,7 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:229-9
 msgid "Tone for skin concerns"
-msgstr ""
+msgstr "肌の<wbr>悩みを<wbr>伝える<wbr>ときの<wbr>トーン"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.p:230-9
 msgid ""
@@ -453,10 +511,16 @@ msgid ""
 "professional diagnosing a problem so it can be fixed, not like something "
 "pointing out flaws, so that nobody feels bad about their skin while using it."
 msgstr ""
+"肌の<wbr>悩みについては、<wbr>責められているように<wbr>聞こえる<wbr>言葉"
+"は<wbr>避け、<wbr>客観的で<wbr>中立的な<wbr>言い方で<wbr>書きました。<wbr>目"
+"指したのは、<wbr>欠点を<wbr>指摘する<wbr>アプリではなく、<wbr>専門家が<wbr>肌"
+"の<wbr>状態を<wbr>見て、<wbr>改善の<wbr>方法を<wbr>教えてくれるような<wbr>"
+"アプリです。<wbr>使う<wbr>人が、<wbr>自分の<wbr>肌の<wbr>ことで<wbr>嫌な<wbr>"
+"気持ちに<wbr>ならないように<wbr>したいと<wbr>考えました。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:235-7
 msgid "App Store screenshots"
-msgstr ""
+msgstr "App Storeの<wbr>スクリーンショット"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:236-7
 msgid ""
@@ -464,6 +528,11 @@ msgid ""
 "their captions had to work as marketing headlines as well as interface text. "
 "Each one is short enough to sit on top of a phone screenshot."
 msgstr ""
+"App Storeの<wbr>スクリーンショットは<wbr>アプリの<wbr>翻訳から<wbr>作られ"
+"る<wbr>ため、<wbr>キャプションは<wbr>画面の<wbr>テキストとしてだけでなく"
+"、<wbr>キャッチコピーとしても<wbr>通用する<wbr>必要が<wbr>ありました。<wbr>ど"
+"れも、<wbr>スマートフォンの<wbr>スクリーンショットの<wbr>上に<wbr>収まる<wbr>"
+"くらい<wbr>短くしています。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:238-20
 msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:103-19"
@@ -473,7 +542,7 @@ msgstr "英語"
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:238-36
 msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:103-35"
 msgid "Japanese"
-msgstr ""
+msgstr "日本語"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:240-15
 msgid "Organize your daily skincare regimen"
@@ -542,7 +611,7 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:253-7
 msgid "Beyond the app"
-msgstr ""
+msgstr "アプリ以外の<wbr>ローカライズ"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:254-7
 msgid ""
@@ -550,6 +619,10 @@ msgid ""
 "the app on the App Store or on the website, so each of those needed to read "
 "naturally too."
 msgstr ""
+"ローカライズは、<wbr>アプリの<wbr>画面だけでは<wbr>終わりませんでした。<wbr>"
+"日本の<wbr>ユーザーが<wbr>アプリを<wbr>最初に<wbr>知るのは、<wbr>App Store"
+"や<wbr>ウェブサイトかもしれません。<wbr>そのため、<wbr>どちらも<wbr>自然"
+"な<wbr>日本語で<wbr>読めるように<wbr>する<wbr>必要が<wbr>ありました。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:255-7
 msgid ""
@@ -557,6 +630,9 @@ msgid ""
 "privacy information, and the App Store update description announcing the "
 "Japanese version."
 msgstr ""
+"機能紹介や<wbr>プライバシーポリシーを<wbr>含むウェブサイト全体と、<wbr>日本語"
+"版の<wbr>リリースを<wbr>伝える<wbr>App Storeの<wbr>アップデート内容を<wbr>翻"
+"訳しました。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:259-7
 msgid "What I learned"
@@ -564,7 +640,7 @@ msgstr "学んだ<wbr>こと"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:262-11
 msgid "On natural but professional terminology"
-msgstr ""
+msgstr "自然で、<wbr>かつ<wbr>専門的な<wbr>用語について"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.p:263-11
 msgid ""
@@ -574,10 +650,18 @@ msgid ""
 "about skincare products. Each term had to sound natural to Japanese users "
 "and professional enough for them to trust the app."
 msgstr ""
+"いちばん<wbr>大変だったのは、<wbr>スキンケア用語が<wbr>日本語として<wbr>正し"
+"いか<wbr>どうかを<wbr>確かめる<wbr>ことでした。<wbr>直訳は<wbr>正確でも"
+"、<wbr>翻訳っぽく<wbr>聞こえてしまう<wbr>ことがあります。<wbr>かといって"
+"、<wbr>くだけた<wbr>言い方に<wbr>すると、<wbr>スキンケアの<wbr>アドバイス"
+"を<wbr>する<wbr>アプリとしては<wbr>軽すぎる<wbr>印象に<wbr>なります。<wbr>そ"
+"れぞれの<wbr>用語は、<wbr>日本の<wbr>ユーザーに<wbr>とって<wbr>自然に<wbr>聞"
+"こえると<wbr>同時に、<wbr>アプリを<wbr>信頼して<wbr>もらえるだけの<wbr>専門性"
+"を<wbr>備えている<wbr>必要が<wbr>ありました。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:266-11
 msgid "On one voice across every touchpoint"
-msgstr ""
+msgstr "統一した<wbr>語り口について"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.p:267-11
 msgid ""
@@ -586,10 +670,16 @@ msgid ""
 "user would meet the same term in every place, so the app felt like one "
 "product rather than three separate translations."
 msgstr ""
+"同じ<wbr>機能が、<wbr>アプリ、<wbr>ウェブサイト、<wbr>App Storeの<wbr>"
+"スクリーンショットの<wbr>それぞれに<wbr>出てきますが、<wbr>英語の<wbr>表現"
+"は<wbr>少しずつ<wbr>違っている<wbr>ことが<wbr>よく<wbr>ありました。<wbr>日本"
+"の<wbr>ユーザーが<wbr>どこを<wbr>見ても<wbr>同じ<wbr>用語に<wbr>出会えるよう"
+"に<wbr>そろえ、<wbr>3つの<wbr>別々の<wbr>翻訳ではなく、<wbr>ひとつの<wbr>製品"
+"として<wbr>感じられるようにしました。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:270-11
 msgid "On words as part of the interface"
-msgstr ""
+msgstr "言葉も<wbr>UIの<wbr>一部"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.p:271-11
 msgid ""
@@ -600,6 +690,15 @@ msgid ""
 "words in an interface are part of the design, and a label only works if you "
 "understand where and how the user will see it."
 msgstr ""
+"完成した<wbr>画面が<wbr>ないまま、<wbr>短い<wbr>文字列と<wbr>開発者の<wbr>"
+"コメントだけを<wbr>頼りに<wbr>作業した<wbr>ことで、<wbr>言葉の<wbr>意味"
+"が<wbr>いかに<wbr>文脈で<wbr>変わるかを<wbr>実感しました。<wbr>「小じわ」"
+"と<wbr>「シワ」の<wbr>どちらに<wbr>するか、<wbr>専門的な<wbr>言葉と<wbr>くだ"
+"けた<wbr>言葉の<wbr>どちらを<wbr>選ぶかで、<wbr>アプリの<wbr>使い心地が<wbr>"
+"変わりました。<wbr>私が<wbr>UXに<wbr>興味を<wbr>持ったのは、<wbr>まさに<wbr>"
+"そこからでした。<wbr>画面の<wbr>言葉も<wbr>デザインの<wbr>一部です。<wbr>"
+"ユーザーが<wbr>どこで、<wbr>どう<wbr>目にするかを<wbr>理解していなければ"
+"、<wbr>ラベルは<wbr>うまく<wbr>伝わりません。"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:277-7
 msgid "Skills demonstrated"
@@ -614,6 +713,11 @@ msgid ""
 "class=\"skill-tag\">Website localisation</span> <span class=\"skill-tag\">"
 "Working with developers</span>"
 msgstr ""
+"<span class=\"skill-tag\">英語→日本語翻訳</span><span class=\"skill-tag\">"
+"ソフトウェアローカライズ</span><span class=\"skill-tag\">UI文字列翻訳</span>"
+"<span class=\"skill-tag\">スキンケア用語</span><span class=\"skill-tag\">App "
+"Storeローカライズ</span><span class=\"skill-tag\">ウェブサイトローカライズ</"
+"span><span class=\"skill-tag\">開発者との<wbr>連携</span>"
 
 #: skincare-app-localisation.html%2Bhtml.body.footer.div.div.h2:295-7
 msgid "Let's create your next big idea."
