@@ -85,12 +85,13 @@ msgid ""
 "I'd love to discuss how my experience in UX design and user research can "
 "help support your project, team, or business goals."
 msgstr ""
-"UXデザインとユーザーリサーチの経験を、プロジェクトやチーム、ビジネスの目標達"
-"成にどう活かせるか、ぜひお話しできればうれしいです。"
+"UXデザインと<wbr>ユーザーリサーチの<wbr>経験を、<wbr>プロジェクトや<wbr>"
+"チーム、<wbr>ビジネスの<wbr>目標達成に<wbr>どう<wbr>活かせるか、<wbr>ぜ"
+"ひ<wbr>お話しできればうれしいです。"
 
 #: contact.html%2Bhtml.body.main.section.div.p:45-9
 msgid "Feel free to get in touch to start a conversation."
-msgstr "まずはお気軽にご連絡ください。"
+msgstr "まずは<wbr>お気軽に<wbr>ご連絡ください。"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.h2:57-15
 msgid "Schedule a call"

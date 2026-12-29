@@ -96,9 +96,10 @@ msgid ""
 "user-centred approach from Human-Computer Interaction Design, giving each "
 "project the care it needs to create experiences people remember."
 msgstr ""
-"ゲーム業界で育んだ遊び心と、ヒューマンコンピューターインタラクションデザイン"
-"で培ったユーザー視点。その両方を活かして、ひとつひとつのプロジェクトにじっく"
-"り向き合い、使う人の心に残る体験をつくります。"
+"ゲーム業界で<wbr>育んだ<wbr>遊び心と、<wbr>ヒューマンコンピューター<wbr>"
+"インタラクション<wbr>デザインで<wbr>培った<wbr>ユーザー視点。<wbr>その<wbr>両"
+"方を<wbr>活かして、<wbr>ひとつひとつの<wbr>プロジェクトに<wbr>じっくり<wbr>向"
+"き合い、<wbr>使う<wbr>人の<wbr>心に<wbr>残る<wbr>体験を<wbr>つくります。"
 
 #: index.html%2Bhtml.body.main.section.div.div:50-9
 msgid "View my work →"
@@ -258,17 +259,18 @@ msgid ""
 "A cosy Apple Arcade game where players collect over 100 Pusheens, decorate "
 "rooms and play puzzle minigames. I worked on its UX design."
 msgstr ""
-"100匹以上のプシーンを集め、お部屋のデコレーションやパズルミニゲームを楽しむ"
-"Apple Arcadeの癒し系ゲーム。UXデザインを担当。"
+"100匹以上の<wbr>プシーンを<wbr>集め、<wbr>お部屋の<wbr>デコレーションや<wbr>"
+"パズルミニゲームを<wbr>楽しむ<wbr>Apple Arcadeの<wbr>癒し系ゲーム。<wbr>UX"
+"デザインを<wbr>担当。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.p:177-15
 msgid ""
 "<span class=\"project-card__role-label\">My role:</span> Sole UX designer in "
 "early development: wireframes, flowcharts and internal playtests."
 msgstr ""
-"<span class=\"project-card__role-label\">担当：</span>初期開発フェーズで唯一"
-"のUXデザイナーとして、ワイヤーフレーム、フローチャート、社内プレイテストを担"
-"当。"
+"<span class=\"project-card__role-label\">担当：</span>初期開発フェーズで<wbr>"
+"唯一の<wbr>UXデザイナーとして、<wbr>ワイヤーフレーム、<wbr>フローチャート"
+"、<wbr>社内プレイテストを<wbr>担当。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:178-15
 msgctxt "index.html+main.section.div.div.a.div.div:139-12"
@@ -294,16 +296,16 @@ msgid ""
 "UI/UX design for FIFA Heroes, the officially licensed FIFA 5v5 mobile "
 "football game."
 msgstr ""
-"FIFA公式ライセンスを取得した5対5のモバイルサッカーゲーム『FIFA Heroes』のUI/"
-"UXデザイン。"
+"FIFA公式ライセンスを<wbr>取得した<wbr>5対5の<wbr>モバイルサッカーゲーム『FIFA"
+" Heroes』の<wbr>UI/UXデザイン。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.p:193-15
 msgid ""
 "<span class=\"project-card__role-label\">My role:</span> Screen layouts, "
 "player profiles and usability improvements."
 msgstr ""
-"<span class=\"project-card__role-label\">担当：</span>画面レイアウト、"
-"プレイヤープロフィール、ユーザビリティの改善。"
+"<span class=\"project-card__role-label\">担当：</span>画面レイアウト、<wbr>"
+"プレイヤープロフィール、<wbr>ユーザビリティの<wbr>改善。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:194-15
 msgctxt "index.html+main.section.div.div.a.div.div:155-12"
@@ -330,15 +332,18 @@ msgstr "Warped Kart Racers（Apple Vision Pro版）"
 #: index.html%2Bhtml.body.main.section.div.div.article.div.p:209-15
 msgid ""
 "UI/UX design for one of the first kart racing games on Apple Vision Pro."
-msgstr "Apple Vision Proで最初期に登場したカートレースゲームのUI/UXデザイン。"
+msgstr ""
+"Apple Vision Proで<wbr>最初期に<wbr>登場した<wbr>カートレースゲームの<wbr>UI/"
+"UXデザイン。"
 
 #: index.html%2Bhtml.body.main.section.div.div.article.div.p:210-15
 msgid ""
 "<span class=\"project-card__role-label\">My role:</span> Custom spatial "
 "controls, front-end screens, HUD and FTUE tooltips."
 msgstr ""
-"<span class=\"project-card__role-label\">担当：</span>空間操作に合わせた独自"
-"の操作方法、フロントエンド画面、HUD、FTUEツールチップ。"
+"<span class=\"project-card__role-label\">担当：</span>空間操作に<wbr>合わせ"
+"た<wbr>独自の<wbr>操作方法、<wbr>フロントエンド画面、<wbr>HUD、<wbr>FTUE"
+"ツールチップ。"
 
 #: index.html%2Bhtml.body.main.section.div.div.article.div.div:211-15
 msgid ""
@@ -372,7 +377,7 @@ msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.p:226-15
 msgid "UI/UX design for the iOS kart racing game from Electric Square."
-msgstr "Electric Square社開発のiOS向けカートレースゲームのUI/UXデザイン。"
+msgstr "Electric Square社開発の<wbr>iOS向けカートレースゲームの<wbr>UI/UXデザイン。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.p:227-15
 msgid ""
@@ -380,9 +385,9 @@ msgid ""
 "and screen layouts for Arcade and League, plus onboarding improvements and "
 "FTUE tooltips."
 msgstr ""
-"<span class=\"project-card__role-label\">担当：</span>ArcadeやLeagueなど"
-"ライブ運営機能のUXフローと画面レイアウト、オンボーディングの改善とFTUE"
-"ツールチップ。"
+"<span class=\"project-card__role-label\">担当：</span>Arcadeや<wbr>Leagueな"
+"ど<wbr>ライブ運営機能の<wbr>UXフローと<wbr>画面レイアウト、<wbr>"
+"オンボーディングの<wbr>改善と<wbr>FTUEツールチップ。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:228-15
 msgctxt "index.html+main.section.div.div.a.div.div:189-12"
@@ -408,15 +413,17 @@ msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.p:243-15
 msgid "UI/UX and vector graphics for EA's flagship racing franchise."
-msgstr "EAの看板レーシングゲームシリーズのUI/UXデザインとグラフィックデザイン。"
+msgstr ""
+"EAの<wbr>看板レーシングゲームシリーズの<wbr>UI/UXデザインと<wbr>"
+"グラフィックデザイン。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.p:244-15
 msgid ""
 "<span class=\"project-card__role-label\">My role:</span> Designed in-game "
 "customisation icons, and helped refine screens in-engine."
 msgstr ""
-"<span class=\"project-card__role-label\">担当：</span>ゲーム内のカスタマイズ"
-"用アイコンのデザインと、エンジン上での画面調整。"
+"<span class=\"project-card__role-label\">担当：</span>ゲーム内の<wbr>"
+"カスタマイズ用アイコンの<wbr>デザインと、<wbr>エンジン上での<wbr>画面調整。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:245-15
 msgctxt "index.html+main.section.div.div.a.div.div:206-12"
@@ -447,8 +454,8 @@ msgid ""
 "Designing an interactive vending machine to promote acts of kindness at "
 "King's Cross Station."
 msgstr ""
-"キングス・クロス駅で親切な行動を促す、インタラクティブな自動販売機のデザイン"
-"。"
+"キングス・クロス駅で<wbr>親切な<wbr>行動を<wbr>促す、<wbr>インタラクティブ"
+"な<wbr>自動販売機の<wbr>デザイン。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:262-15
 msgctxt "index.html+main.section.div.div.a.div.div:223-12"
@@ -476,8 +483,9 @@ msgid ""
 "Full IA project — domain model, card sorting, sitemap, and wireframes for a "
 "skincare platform."
 msgstr ""
-"スキンケアプラットフォームの情報アーキテクチャ（IA）を一貫して設計 ― "
-"ドメインモデル、カードソーティング、サイトマップ、ワイヤーフレームの作成。"
+"スキンケアプラットフォームの<wbr>情報アーキテクチャ（IA）を<wbr>一貫して<wbr>"
+"設計 ― ドメインモデル、<wbr>カードソーティング、<wbr>サイトマップ、<wbr>"
+"ワイヤーフレームの<wbr>作成。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:278-15
 msgctxt "index.html+main.section.div.div.a.div.div:239-12"
@@ -505,8 +513,8 @@ msgid ""
 "Community co-design at Spitalfields City Farm using Lego Serious Play to "
 "surface insights."
 msgstr ""
-"スピタルフィールズ・シティファームで、Lego Serious Playを活用してインサイトを"
-"引き出す、コミュニティとのコ・デザイン。"
+"スピタルフィールズ・シティファームで、<wbr>Lego Serious Playを<wbr>活用し"
+"て<wbr>インサイトを<wbr>引き出す、<wbr>コミュニティとの<wbr>コ・デザイン。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:294-15
 msgctxt "index.html+main.section.div.div.a.div.div:255-12"
@@ -552,9 +560,10 @@ msgstr "ページの先頭へ戻る"
 #~ "Computer Interaction Design, I bring creativity and technical expertise to "
 #~ "every project."
 #~ msgstr ""
-#~ "ゲーム業界で育んだ遊び心と、ヒューマンコンピューターインタラクションデザイン"
-#~ "で培ったユーザー視点。その両方を活かして、ひとつひとつのプロジェクトにじっく"
-#~ "り向き合い、使う人の心に残る体験をつくります。"
+#~ "ゲーム業界で<wbr>育んだ<wbr>遊び心と、<wbr>ヒューマンコンピューター<wbr>"
+#~ "インタラクション<wbr>デザインで<wbr>培った<wbr>ユーザー視点。<wbr>その<wbr>両"
+#~ "方を<wbr>活かして、<wbr>ひとつひとつの<wbr>プロジェクトに<wbr>じっくり<wbr>向"
+#~ "き合い、<wbr>使う<wbr>人の<wbr>心に<wbr>残る<wbr>体験を<wbr>つくります。"
 
 #~ msgid ""
 #~ "<span class=\"project-card__role-label\">My role:</span> In-game icons "

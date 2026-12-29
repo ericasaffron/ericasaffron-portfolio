@@ -1596,6 +1596,15 @@ html:lang(ja) {
                'Yu Gothic UI', 'Yu Gothic', Meiryo, sans-serif;
   line-break: strict;         /* Japanese line-breaking rules (kinsoku) */
   overflow-wrap: anywhere;
+  word-break: auto-phrase;    /* break between phrases, not mid-word (Chromium; others ignore it) */
+}
+
+/* The most visible paragraphs carry <wbr> between phrases (added in the translations),
+   so every browser, Safari included, breaks only there and never mid-word. */
+html:lang(ja) :is(.home-hero__sub, .portfolio-hero p, .about-hero p, .contact-hero p,
+                  .hero-desc, .project-card p) {
+  word-break: keep-all;
+  text-wrap: pretty;          /* avoid a lone word on the last line (where supported) */
 }
 
 html:lang(ja) body {
@@ -1626,9 +1635,6 @@ html:lang(ja) .about-hero__note-lead {
   line-height: 1.45;
   letter-spacing: 0;
 }
-html:lang(ja) :is(.about-hero__note-lead, .about-hero__note-sub) {
-  word-break: auto-phrase;
-}
 
 /* Japanese sites lead with the catchphrase and show the name smaller, like a
    signature, rather than making the name the headline. */
@@ -1648,11 +1654,6 @@ html:lang(ja) .home-hero__tagline {
 html:lang(ja) em {
   font-style: normal;
   font-weight: 700;
-}
-
-/* Narrow card text: break between phrases, not mid-word (Chromium; others ignore it) */
-html:lang(ja) :is(.wf-card p, .deliverable-desc, .stat-desc, .meta-value) {
-  word-break: auto-phrase;
 }
 
 /* Journey card titles are narrow: break only at the <wbr> between phrases,
