@@ -540,7 +540,7 @@ main {
 ------------------------------------------ */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
   gap: 24px;
 }
 
@@ -1666,4 +1666,16 @@ html:lang(ja) .meta-label {
   flex-shrink: 0;
   white-space: nowrap;
   margin-right: 16px;
+}
+
+/* ------------------------------------------
+   PHONE FIXES
+------------------------------------------ */
+/* Case-study pages: the main column is a flex item, so a long unbroken line
+   (like the code snippet) could stretch it wider than the screen. */
+main.page { width: 100%; min-width: 0; }
+
+/* Small phones: a little less padding so the contact cards fit. */
+@media (max-width: 420px) {
+  .contact-card { padding: 24px 20px; }
 }
