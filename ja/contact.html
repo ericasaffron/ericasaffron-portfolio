@@ -12,7 +12,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css?v=20261229b">
-  <script src="https://js.hcaptcha.com/1/api.js?hl=ja" async defer></script>
+  <script>
+    /* Draw hCaptcha ourselves so small phones get the compact box (the standard one is wider than the card). */
+    window.renderCaptcha = function () {
+      var draw = function () {
+        var el = document.querySelector(".h-captcha");
+        hcaptcha.render(el, { sitekey: el.getAttribute("data-sitekey"), size: window.matchMedia("(max-width: 420px)").matches ? "compact" : "normal" });
+      };
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", draw); else draw();
+    };
+  </script>
+  <script src="https://js.hcaptcha.com/1/api.js?onload=renderCaptcha&render=explicit" async defer></script>
 </head>
 <body>
   <div><a href="#main" class="skip-link">メインコンテンツへスキップ</a></div>
@@ -98,7 +108,6 @@
                 <span id="messageError" style="display:none;font-size:12px;color:#c0392b;margin-top:4px;">メッセージを入力してください。</span>
               </div>
               <div class="h-captcha" data-sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2" style="margin-bottom:16px;"></div>
-              <script>/* the standard hCaptcha box is wider than small phones allow */ if (window.matchMedia("(max-width: 420px)").matches) document.querySelector(".h-captcha").setAttribute("data-size", "compact");</script>
               <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;" id="submitBtn">メッセージを送信 →</button>
               <div role="status"><p id="formMsg" style="font-size:13px;margin-top:12px;text-align:center;display:none;"></p></div>
             </form>
