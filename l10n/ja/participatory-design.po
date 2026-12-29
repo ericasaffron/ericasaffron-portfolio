@@ -216,7 +216,7 @@ msgstr ""
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:211-103
 msgid "Tourists, students, farm staff"
-msgstr "観光客、<wbr>学生、<wbr>農場スタッフ"
+msgstr "観光客、<wbr>学生、<wbr>ファームのスタッフ"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:212-27
 msgid "Community groups"
