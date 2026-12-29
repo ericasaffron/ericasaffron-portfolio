@@ -18,7 +18,7 @@ msgstr "ja"
 
 #: skincare-app-localisation.html%2Bhtml.head.title:6-1
 msgid "Japanese Localisation: Skincare Routine App | Erica Saffron"
-msgstr "日本語ローカライズ：Skincare Routineアプリ｜和久井えりか"
+msgstr "Skincare Routineアプリの日本語ローカライズ｜和久井えりか"
 
 #: skincare-app-localisation.html%2Bhtml.head.meta[content]:7-1
 msgid ""
@@ -95,7 +95,7 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.h1:147-9
 msgid "Japanese Localisation: Skincare Routine App"
-msgstr "日本語ローカライズ：Skincare Routineアプリ"
+msgstr "Skincare Routineアプリの日本語ローカライズ"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.p:148-9
 msgid ""

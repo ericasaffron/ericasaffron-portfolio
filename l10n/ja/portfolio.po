@@ -435,7 +435,7 @@ msgstr "<span class=\"tag\">ローカライズ</span> <span class=\"tag\">日本
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:216-15
 msgid "Japanese Localisation: Skincare Routine App"
-msgstr "日本語ローカライズ：Skincare Routineアプリ"
+msgstr "Skincare Routineアプリの日本語ローカライズ"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:217-15
 msgid ""
