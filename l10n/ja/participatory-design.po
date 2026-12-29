@@ -420,10 +420,9 @@ msgid ""
 "set a comfortable, judgment-free tone before anyone picked up a brick."
 msgstr ""
 "最終版の<wbr>進行台本は、<wbr>5つの<wbr>グラウンドルールから<wbr>始まります"
-"。<wbr>パイロットを<wbr>経て<wbr>見直した<wbr>もので、<wbr>誰かが<wbr>"
-"ブロックを<wbr>手に<wbr>取る<wbr>前に、<wbr>どんな<wbr>意見も<wbr>否定されな"
-"い、<wbr>安心して<wbr>参加できる<wbr>雰囲気を<wbr>つくる<wbr>ことを<wbr>目指"
-"しました。"
+"。<wbr>ルールは<wbr>パイロットの<wbr>あとに<wbr>見直し、<wbr>誰かが<wbr>"
+"ブロックを<wbr>手に<wbr>取る<wbr>前に、<wbr>どんな<wbr>意見も<wbr>否定されず"
+"、<wbr>安心して<wbr>参加できる<wbr>雰囲気を<wbr>つくれるようにしました。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div:265-7
 msgid ""
