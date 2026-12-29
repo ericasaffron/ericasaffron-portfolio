@@ -1599,13 +1599,26 @@ html:lang(ja) {
   word-break: auto-phrase;    /* break between phrases, not mid-word (Chromium; others ignore it) */
 }
 
-/* The most visible paragraphs carry <wbr> between phrases (added in the translations),
-   so every browser, Safari included, breaks only there and never mid-word. */
-html:lang(ja) :is(.home-hero__sub, .portfolio-hero p, .about-hero p, .contact-hero p,
-                  .hero-desc, .project-card p) {
+/* Japanese body text carries <wbr> between phrases (added in the translations), so
+   every browser, Safari included, breaks only there and never mid-word. */
+html:lang(ja) :is(main, footer) {
   word-break: keep-all;
   text-wrap: pretty;          /* avoid a lone word on the last line (where supported) */
 }
+
+/* A clause that should move to the next line as a whole when it doesn't fit
+   (wider screens only: on a phone it would leave a short line before it) */
+@media (min-width: 641px) {
+  .jp-keep { display: inline-block; }
+}
+
+/* The Japanese Case Studies intro fits on one line on desktop (38 characters) */
+html:lang(ja) .portfolio-hero p { max-width: 40em; }
+
+/* Japanese Contact intro: the second clause fits on one line, and the closing
+   invitation sits apart from it */
+html:lang(ja) .contact-hero p { max-width: 40em; }
+html:lang(ja) .contact-hero p + p { margin-top: 1em; }
 
 html:lang(ja) body {
   line-height: 1.8;           /* Japanese text needs more leading than Latin */

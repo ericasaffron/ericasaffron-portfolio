@@ -26,7 +26,7 @@ msgstr "Mediumで公開している記事の一覧です（英語）。"
 
 #: blog.html%2Bhtml.body.div:68-3
 msgid "Skip to main content"
-msgstr "メインコンテンツへスキップ"
+msgstr "メインコンテンツへ<wbr>スキップ"
 
 #: blog.html%2Bhtml.body.nav[aria-label]:70-3
 msgid "Main"
@@ -82,12 +82,12 @@ msgstr "ブログ"
 msgid ""
 "Thoughts on UX, research, and design — cross-posted from my Medium page."
 msgstr ""
-"UX、<wbr>リサーチ、<wbr>デザインに<wbr>ついて<wbr>考えた<wbr>ことを、<wbr>"
-"Mediumで<wbr>発信しています。<wbr>記事は<wbr>英語で<wbr>書いています。"
+"UX、<wbr>リサーチ、<wbr>デザインに<wbr>ついて<wbr>考えた<wbr>ことを<wbr>"
+"Mediumで<wbr>発信しています。"
 
 #: blog.html%2Bhtml.body.main.section.div.div:95-9
 msgid "Read on Medium →"
-msgstr "Mediumで読む →"
+msgstr "Mediumで<wbr>読む →"
 
 #: blog.html%2Bhtml.body.main.section.div.p:131-9
 msgid ""
@@ -95,26 +95,28 @@ msgid ""
 "href=\"https://medium.com/@ericasaffron\" target=\"_blank\" rel=\"noopener\" "
 "style=\"text-decoration:underline;\">Medium ↗</a>."
 msgstr ""
-"記事を読み込めませんでした。<a href=\"https://medium.com/@ericasaffron\" "
-"target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline;\">"
-"Medium ↗</a>から直接お読みいただけます。"
+"記事を<wbr>読み込めませんでした。<wbr><a href=\"https://medium.com/"
+"@ericasaffron\" target=\"_blank\" rel=\"noopener\" style=\"text-"
+"decoration:underline;\">Medium ↗</a>から<wbr>直接<wbr>お読みいただけます。"
 
 #: blog.html%2Bhtml.body.main.section.div.p:136-9
 msgid "No articles published yet — check back soon."
-msgstr "まだ記事は公開されていません。しばらくしてから再度ご確認ください。"
+msgstr ""
+"まだ<wbr>記事は<wbr>公開されていません。<wbr>しばらくしてから<wbr>再度ご確認"
+"ください。"
 
 #. Link text on each article card. The articles themselves are in English.
 #: blog.html%2Bhtml.body.main.section.div.p:139-9
 msgid "Read on Medium ↗"
-msgstr "Mediumで読む ↗"
+msgstr "Mediumで<wbr>読む ↗"
 
 #: blog.html%2Bhtml.body.main.div.div.h2:146-9
 msgid "Let's create your<br>next big idea."
-msgstr "次の大きなアイデアを、<br>一緒にかたちにしましょう。"
+msgstr "次の<wbr>大きな<wbr>アイデアを、<wbr><br>一緒にかたちに<wbr>しましょう。"
 
 #: blog.html%2Bhtml.body.main.div.div:146-76
 msgid "Schedule a call →"
-msgstr "オンライン面談を予約する →"
+msgstr "オンライン面談を<wbr>予約する<wbr> →"
 
 #: blog.html%2Bhtml.body.footer.div.nav[aria-label]:155-7
 msgid "Footer"

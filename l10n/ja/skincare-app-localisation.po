@@ -31,7 +31,7 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.div:114-3
 msgid "Skip to main content"
-msgstr "メインコンテンツへスキップ"
+msgstr "メインコンテンツへ<wbr>スキップ"
 
 #: skincare-app-localisation.html%2Bhtml.body.nav[aria-label]:116-3
 msgid "Main"
@@ -84,7 +84,7 @@ msgstr "ナビゲーションメニューを閉じる"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div:137-3
 msgid "All case studies"
-msgstr "すべてのケーススタディ"
+msgstr "すべての<wbr>ケーススタディ"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div:141-9
 msgid ""
@@ -95,7 +95,7 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.h1:147-9
 msgid "Japanese Localisation: Skincare Routine App"
-msgstr "Skincare Routineアプリの日本語ローカライズ"
+msgstr "Skincare Routineアプリの<wbr>日本語ローカライズ"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.p:148-9
 msgid ""
@@ -560,7 +560,7 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:259-7
 msgid "What I learned"
-msgstr "学んだこと"
+msgstr "学んだ<wbr>こと"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:262-11
 msgid "On natural but professional terminology"
@@ -603,7 +603,7 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:277-7
 msgid "Skills demonstrated"
-msgstr "活かしたスキル"
+msgstr "活かした<wbr>スキル"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div:278-7
 msgid ""
@@ -617,11 +617,11 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.footer.div.div.h2:295-7
 msgid "Let's create your next big idea."
-msgstr "次の大きなアイデアを、一緒にかたちにしましょう。"
+msgstr "次の<wbr>大きな<wbr>アイデアを、<wbr>一緒にかたちに<wbr>しましょう。"
 
 #: skincare-app-localisation.html%2Bhtml.body.footer.div.div:295-43
 msgid "Schedule a call →"
-msgstr "オンライン面談を予約する →"
+msgstr "オンライン面談を<wbr>予約する<wbr> →"
 
 #: skincare-app-localisation.html%2Bhtml.body.footer.div.ul.li:299-7
 msgctxt "skincare-app-localisation.html+main.div.ul.li:164-6"

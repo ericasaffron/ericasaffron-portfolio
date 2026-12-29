@@ -28,7 +28,7 @@ msgstr ""
 
 #: participatory-design.html%2Bhtml.body.div:154-3
 msgid "Skip to main content"
-msgstr "メインコンテンツへスキップ"
+msgstr "メインコンテンツへ<wbr>スキップ"
 
 #: participatory-design.html%2Bhtml.body.nav[aria-label]:156-3
 msgid "Main"
@@ -81,7 +81,7 @@ msgstr "ナビゲーションメニューを閉じる"
 
 #: participatory-design.html%2Bhtml.body.main.div:177-3
 msgid "All case studies"
-msgstr "すべてのケーススタディ"
+msgstr "すべての<wbr>ケーススタディ"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div:181-9
 msgid ""
@@ -514,7 +514,7 @@ msgstr ""
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h2:321-7
 msgid "What I learned"
-msgstr "学んだこと"
+msgstr "学んだ<wbr>こと"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:324-11
 msgid "On facilitation"
@@ -568,7 +568,7 @@ msgstr ""
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h2:343-7
 msgid "Skills demonstrated"
-msgstr "活かしたスキル"
+msgstr "活かした<wbr>スキル"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div:344-7
 msgid ""
@@ -587,7 +587,9 @@ msgstr "拡大画像のプレビュー"
 
 #: participatory-design.html%2Bhtml.body.div.div.div:365-5
 msgid "Tap to zoom · Pinch to zoom · Drag to pan · Esc to close"
-msgstr "タップで拡大 · ピンチで拡大縮小 · ドラッグで移動 · Escで閉じる"
+msgstr ""
+"タップで<wbr>拡大 · ピンチで<wbr>拡大縮小 · ドラッグで<wbr>移動 · Escで<wbr>"
+"閉じる"
 
 #: participatory-design.html%2Bhtml.body.div.div.div.button[aria-label]:367-7
 msgid "Close image preview"
@@ -599,11 +601,11 @@ msgstr "閉じる"
 
 #: participatory-design.html%2Bhtml.body.footer.div.div.h2:375-7
 msgid "Let's create your next big idea."
-msgstr "次の大きなアイデアを、一緒にかたちにしましょう。"
+msgstr "次の<wbr>大きな<wbr>アイデアを、<wbr>一緒にかたちに<wbr>しましょう。"
 
 #: participatory-design.html%2Bhtml.body.footer.div.div:375-43
 msgid "Schedule a call →"
-msgstr "オンライン面談を予約する →"
+msgstr "オンライン面談を<wbr>予約する<wbr> →"
 
 #: participatory-design.html%2Bhtml.body.footer.div.ul.li:379-7
 msgctxt "participatory-design.html+main.div.ul.li:204-6"

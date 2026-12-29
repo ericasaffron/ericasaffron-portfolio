@@ -28,7 +28,7 @@ msgstr ""
 
 #: warped-kart-racers.html%2Bhtml.body.div:142-3
 msgid "Skip to main content"
-msgstr "メインコンテンツへスキップ"
+msgstr "メインコンテンツへ<wbr>スキップ"
 
 #: warped-kart-racers.html%2Bhtml.body.nav[aria-label]:144-3
 msgid "Main"
@@ -77,7 +77,7 @@ msgstr "ナビゲーションメニューを閉じる"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div:164-3
 msgid "All case studies"
-msgstr "すべてのケーススタディ"
+msgstr "すべての<wbr>ケーススタディ"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:168-9
 msgid ""
@@ -460,7 +460,7 @@ msgstr ""
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:291-7
 msgid "Skills demonstrated"
-msgstr "活かしたスキル"
+msgstr "活かした<wbr>スキル"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div:292-7
 msgid ""
@@ -478,7 +478,9 @@ msgstr "拡大画像のプレビュー"
 
 #: warped-kart-racers.html%2Bhtml.body.div.div.div:312-5
 msgid "Tap to zoom · Pinch to zoom · Drag to pan · Esc to close"
-msgstr "タップで拡大 · ピンチで拡大縮小 · ドラッグで移動 · Escで閉じる"
+msgstr ""
+"タップで<wbr>拡大 · ピンチで<wbr>拡大縮小 · ドラッグで<wbr>移動 · Escで<wbr>"
+"閉じる"
 
 #: warped-kart-racers.html%2Bhtml.body.div.div.div.button[aria-label]:314-7
 msgid "Close image preview"
@@ -490,11 +492,11 @@ msgstr "閉じる"
 
 #: warped-kart-racers.html%2Bhtml.body.footer.div.div.h2:322-7
 msgid "Let's create your next big idea."
-msgstr "次の大きなアイデアを、一緒にかたちにしましょう。"
+msgstr "次の<wbr>大きな<wbr>アイデアを、<wbr>一緒にかたちに<wbr>しましょう。"
 
 #: warped-kart-racers.html%2Bhtml.body.footer.div.div:322-43
 msgid "Schedule a call →"
-msgstr "オンライン面談を予約する →"
+msgstr "オンライン面談を<wbr>予約する<wbr> →"
 
 #: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:326-7
 msgctxt "warped-kart-racers.html+main.div.ul.li:164-6"

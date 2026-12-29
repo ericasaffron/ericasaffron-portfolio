@@ -31,7 +31,7 @@ msgstr ""
 
 #: kindness-box.html%2Bhtml.body.div:145-3
 msgid "Skip to main content"
-msgstr "メインコンテンツへスキップ"
+msgstr "メインコンテンツへ<wbr>スキップ"
 
 #: kindness-box.html%2Bhtml.body.nav[aria-label]:147-3
 msgid "Main"
@@ -84,7 +84,7 @@ msgstr "ナビゲーションメニューを閉じる"
 
 #: kindness-box.html%2Bhtml.body.main.div:168-3
 msgid "All case studies"
-msgstr "すべてのケーススタディ"
+msgstr "すべての<wbr>ケーススタディ"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div:172-9
 msgid ""
@@ -130,8 +130,8 @@ msgid ""
 "MSc HCID, Interaction Design module</span>"
 msgstr ""
 "<span class=\"meta-label\">背景</span><span class=\"meta-value\">"
-"ヒューマンコンピューターインタラクションデザイン修士コース「"
-"インタラクションデザイン」科目（INM452）</span>"
+"ヒューマンコンピューター<wbr>インタラクション<wbr>デザイン修士コース「"
+"インタラクションデザイン」科目<wbr>（INM452）</span>"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div:187-9
 msgid ""
@@ -139,7 +139,7 @@ msgid ""
 "Saffron, Sriram Venkitachalam, Iriani Amirudin, Karen Leung</span>"
 msgstr ""
 "<span class=\"meta-label\">チーム</span><span class=\"meta-value\">和久井えり"
-"か、Sriram Venkitachalam、Iriani Amirudin、Karen Leung</span>"
+"か、<wbr>Sriram Venkitachalam、<wbr>Iriani Amirudin、<wbr>Karen Leung</span>"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div:188-9
 msgid ""
@@ -147,15 +147,15 @@ msgid ""
 "fidelity prototype + poster</span>"
 msgstr ""
 "<span class=\"meta-label\">成果物</span><span class=\"meta-value\">"
-"ハイファイプロトタイプ、ポスター</span>"
+"ハイファイプロトタイプ、<wbr>ポスター</span>"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div:189-9
 msgid ""
 "<span class=\"meta-label\">Location</span><span class=\"meta-value\">King's "
 "Cross Station, London</span>"
 msgstr ""
-"<span class=\"meta-label\">場所</span><span class=\"meta-value\">ロンドン、"
-"キングス・クロス駅</span>"
+"<span class=\"meta-label\">場所</span><span class=\"meta-value\">ロンドン"
+"、<wbr>キングス・クロス駅</span>"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.h2:197-7
 msgid "Overview"
@@ -170,11 +170,14 @@ msgid ""
 "because its diverse, transitory crowd made it both a challenging and "
 "meaningful context for kindness."
 msgstr ""
-"課題は、屋外の公共空間で「親切な行動」を生み出し、訪れる人の体験を豊かにする"
-"、創造的でインタラクティブなデジタル技術をデザインすることでした。私たちが選"
-"んだのは、イギリス国内やヨーロッパ各地から旅行者や通勤客が集まる主要な交通拠"
-"点、キングス・クロス駅です。さまざまな人が行き交い、すぐに通り過ぎていく場所"
-"だからこそ、親切を生むのは難しく、同時に意味があると考えました。"
+"課題は、<wbr>屋外の<wbr>公共空間で<wbr>「親切な<wbr>行動」を<wbr>生み出し"
+"、<wbr>訪れる<wbr>人の<wbr>体験を<wbr>豊かに<wbr>する、<wbr>創造的で<wbr>"
+"インタラクティブな<wbr>デジタル技術を<wbr>デザインする<wbr>ことでした。<wbr>"
+"私たちが<wbr>選んだのは、<wbr>イギリス国内や<wbr>ヨーロッパ各地から<wbr>旅行"
+"者や<wbr>通勤客が<wbr>集まる<wbr>主要な<wbr>交通拠点、<wbr>キングス・クロス駅"
+"です。<wbr>さまざまな<wbr>人が<wbr>行き交い、<wbr>すぐに<wbr>通り過ぎてい"
+"く<wbr>場所だからこそ、<wbr>親切を<wbr>生むのは<wbr>難しく、<wbr>同時に<wbr>"
+"意味が<wbr>あると<wbr>考えました。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:200-27
 msgid "Interviews"
@@ -186,7 +189,9 @@ msgstr "15"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:200-99
 msgid "Travellers, commuters, staff &amp; homeless individuals"
-msgstr "旅行者、通勤客、駅のスタッフ、路上生活をしている人"
+msgstr ""
+"旅行者、<wbr>通勤客、<wbr>駅の<wbr>スタッフ、<wbr>路上生活を<wbr>してい"
+"る<wbr>人"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:201-27
 msgctxt "kindness-box.html+main.div.div.div.div.div:35-26"
@@ -200,7 +205,7 @@ msgstr "2"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:201-96
 msgid "A giver and a receiver of kindness"
-msgstr "親切の送り手と受け手"
+msgstr "親切の<wbr>送り手と<wbr>受け手"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:202-27
 msgctxt "kindness-box.html+main.div.div.div.div.div:36-26"
@@ -213,11 +218,11 @@ msgstr "4"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:202-101
 msgid "Existing (×2) and future (×2) mapped"
-msgstr "現状（×2）と将来（×2）を作成"
+msgstr "現状<wbr>（×2）と<wbr>将来<wbr>（×2）を<wbr>作成"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:203-27
 msgid "Prototype stages"
-msgstr "プロトタイプの段階"
+msgstr "プロトタイプの<wbr>段階"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:203-73
 msgctxt "kindness-box.html+main.div.div.div.div.div:37-72"
@@ -234,7 +239,7 @@ msgstr "リサーチレポート"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:206-86
 msgid "Full written report covering all phases"
-msgstr "すべてのフェーズをまとめたレポート"
+msgstr "すべての<wbr>フェーズを<wbr>まとめた<wbr>レポート"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:207-34
 msgctxt "kindness-box.html+main.div.div.div.div.div:41-33"
@@ -243,7 +248,7 @@ msgstr "ペルソナ"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:207-79
 msgid "Helen (giver) and John (receiver)"
-msgstr "ヘレン（送り手）とジョン（受け手）"
+msgstr "ヘレン<wbr>（送り手）と<wbr>ジョン<wbr>（受け手）"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:208-34
 msgctxt "kindness-box.html+main.div.div.div.div.div:42-33"
@@ -252,7 +257,7 @@ msgstr "ユーザージャーニー"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:208-84
 msgid "Before and after Kindness Box interaction"
-msgstr "親切ボックス利用前と利用後"
+msgstr "親切ボックス利用前と<wbr>利用後"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:209-34
 msgid "Hi-fi prototype"
@@ -260,7 +265,7 @@ msgstr "ハイファイプロトタイプ"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:209-86
 msgid "Full interaction flow for the vending machine"
-msgstr "自動販売機のインタラクションフロー全体"
+msgstr "自動販売機の<wbr>インタラクションフロー全体"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:210-34
 msgid "Poster"
@@ -268,11 +273,11 @@ msgstr "ポスター"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:210-77
 msgid "On-site communications piece"
-msgstr "駅に掲示する告知用ポスター"
+msgstr "駅に<wbr>掲示する<wbr>告知用ポスター"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.h2:215-7
 msgid "The research challenge"
-msgstr "リサーチの課題"
+msgstr "リサーチの<wbr>課題"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.p:216-7
 msgid ""
@@ -281,10 +286,12 @@ msgid ""
 "interactive technology make kindness feel possible, easy, and meaningful in "
 "a space defined by movement and anonymity?"
 msgstr ""
-"キングス・クロスはロンドンでも特に利用者の多い交通の要所ですが、ほとんどの人"
-"にとっては通り過ぎるだけの場所です。私たちが立てたリサーチクエスチョンは、「"
-"人が絶えず行き交い、互いに見知らぬ人ばかりの空間で、インタラクティブな"
-"テクノロジーは、どうすれば親切を身近で、手軽で、意味のあるものに感じさせられ"
+"キングス・クロスは<wbr>ロンドンでも<wbr>特に<wbr>利用者の<wbr>多い<wbr>交通"
+"の<wbr>要所ですが、<wbr>ほとんどの<wbr>人に<wbr>とっては<wbr>通り過ぎるだけ"
+"の<wbr>場所です。<wbr>私たちが<wbr>立てたリサーチクエスチョンは、<wbr>「人"
+"が<wbr>絶えず<wbr>行き交い、<wbr>互いに<wbr>見知らぬ<wbr>人ばかりの<wbr>空間"
+"で、<wbr>インタラクティブな<wbr>テクノロジーは、<wbr>どうすれば<wbr>親切"
+"を<wbr>身近で、<wbr>手軽で、<wbr>意味の<wbr>ある<wbr>ものに<wbr>感じさせられ"
 "るか」でした。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.p:217-7
@@ -293,13 +300,14 @@ msgid ""
 "the people who actually used this space, and whether they even associated "
 "King's Cross with it at all."
 msgstr ""
-"その問いに答えるには、まずこの場所を実際に利用する人たちにとって「親切」とは"
-"何か、そしてそもそもキングス・クロス駅を親切と結びつけて考えているのかを理解"
-"する必要がありました。"
+"その<wbr>問いに<wbr>答えるには、<wbr>まず<wbr>この<wbr>場所を<wbr>実際に<wbr>"
+"利用する<wbr>人たちに<wbr>とって<wbr>「親切」とは<wbr>何か、<wbr>そして<wbr>"
+"そもそも<wbr>キングス・クロス駅を<wbr>親切と<wbr>結びつけて<wbr>考えているの"
+"かを<wbr>理解する<wbr>必要が<wbr>ありました。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div:219-9
 msgid "Key finding from interviews"
-msgstr "インタビューから得られた主な知見"
+msgstr "インタビューから<wbr>得られた<wbr>主な<wbr>知見"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.p:220-9
 msgid ""
@@ -309,15 +317,17 @@ msgid ""
 "It would also need to make the space itself feel like a more inviting "
 "context for it."
 msgstr ""
-"参加者は、親切そのものは思い浮かべられても、それをキングス・クロス駅と結びつ"
-"けるのは難しいと感じていました。多くの参加者が、駅を冷たく無機質な場所だと感"
-"じていました。このことから、親切を届けるための仕組みを用意するだけでは不十分"
-"だとわかりました。駅という場所そのものも、親切を交わしたくなるような温かい場"
-"所に感じさせる必要がありました。"
+"参加者は、<wbr>親切<wbr>そのものは<wbr>思い浮かべられても、<wbr>それを<wbr>"
+"キングス・クロス駅と<wbr>結びつけるのは<wbr>難しいと<wbr>感じていました"
+"。<wbr>多くの<wbr>参加者が、<wbr>駅を<wbr>冷たく<wbr>無機質な<wbr>場所だ"
+"と<wbr>感じていました。<wbr>この<wbr>ことから、<wbr>親切を<wbr>届ける<wbr>た"
+"めの<wbr>仕組みを<wbr>用意するだけでは<wbr>不十分だと<wbr>わかりました。<wbr>"
+"駅と<wbr>いう<wbr>場所<wbr>そのものも、<wbr>親切を<wbr>交わしたくなるよう"
+"な<wbr>温かい<wbr>場所に<wbr>感じさせる<wbr>必要が<wbr>ありました。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.h2:225-7
 msgid "User research &amp; personas"
-msgstr "ユーザーリサーチとペルソナ"
+msgstr "ユーザーリサーチと<wbr>ペルソナ"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.p:226-7
 msgid ""
@@ -326,10 +336,12 @@ msgid ""
 "employees, homeless individuals, and tourists. The interviews surfaced two "
 "distinct user needs that shaped all subsequent design decisions."
 msgstr ""
-"さまざまな曜日・時間帯にキングス・クロス駅を訪れて観察を行い、その後、長距離"
-"列車の利用客、通勤客、駅員、路上生活をしている人、観光客など15人に"
-"インタビューしました。インタビューから見えてきた2つの異なるユーザーニーズが、"
-"その後のデザイン判断すべての土台になりました。"
+"さまざまな<wbr>曜日・時間帯に<wbr>キングス・クロス駅を<wbr>訪れて<wbr>観察"
+"を<wbr>行い、<wbr>その後、<wbr>長距離列車の<wbr>利用客、<wbr>通勤客、<wbr>駅"
+"員、<wbr>路上生活を<wbr>している<wbr>人、<wbr>観光客など<wbr>15人に<wbr>"
+"インタビューしました。<wbr>インタビューから<wbr>見えてきた<wbr>2つの<wbr>異な"
+"る<wbr>ユーザーニーズが、<wbr>その後の<wbr>デザイン判断すべての<wbr>土台"
+"に<wbr>なりました。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:230-37
 msgid "Helen Sharpe persona portrait"
@@ -337,7 +349,7 @@ msgstr "ヘレン・シャープのペルソナ"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:231-11
 msgid "Helen Sharpe, 70"
-msgstr "ヘレン・シャープ、70歳"
+msgstr "ヘレン・シャープ、<wbr>70歳"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:232-11
 msgid "Travel writer · London · the giver"
@@ -348,8 +360,8 @@ msgid ""
 "\"Kindness means the whole world. It's about being good to one another, and "
 "thinking about how other people feel.\""
 msgstr ""
-"「親切は、私にとってすべてです。お互いを思いやり、周りの人の気持ちを考えるこ"
-"とだと思います。」"
+"「親切は、<wbr>私に<wbr>とって<wbr>すべてです。お互いを思いやり、周りの人の気"
+"持ちを考えることだと思います。」"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:237-38
 msgctxt "kindness-box.html+main.div.div.div.div.div.div.div:71-37"
@@ -358,15 +370,15 @@ msgstr "目標"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:237-84
 msgid "Help someone in need"
-msgstr "困っている人を助ける"
+msgstr "困っている<wbr>人を<wbr>助ける"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:237-113
 msgid "Have a positive commute"
-msgstr "気持ちよく通勤する"
+msgstr "気持ちよく<wbr>通勤する"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:237-145
 msgid "Brighten someone's day"
-msgstr "誰かの一日を明るくする"
+msgstr "誰かの<wbr>一日を<wbr>明るく<wbr>する"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:238-38
 msgctxt "kindness-box.html+main.div.div.div.div.div.div.div:72-37"
@@ -375,19 +387,19 @@ msgstr "不満"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:238-91
 msgid "People ignoring those in need"
-msgstr "困っている人を見て見ぬふりする人が多い"
+msgstr "困っている<wbr>人を<wbr>見て見ぬふりする<wbr>人が<wbr>多い"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:238-129
 msgid "Station feels cold &amp; impersonal"
-msgstr "駅が冷たく無機質に感じる"
+msgstr "駅が<wbr>冷たく<wbr>無機質に<wbr>感じる"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:238-173
 msgid "Overwhelmed in rush hour"
-msgstr "ラッシュ時の人混みに圧倒される"
+msgstr "ラッシュ時の<wbr>人混みに<wbr>圧倒される"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div:243-7
 msgid "Opportunity: Helen"
-msgstr "デザインの機会：ヘレン"
+msgstr "デザインの<wbr>機会：ヘレン"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.p:244-9
 msgid ""
@@ -395,10 +407,11 @@ msgid ""
 "engage. How can it be easier to give? How can kindness become a significant, "
 "visible presence in what feels like an impersonal, transitory place?"
 msgstr ""
-"ヘレンのような人は、困っている人を見かけても、どう声をかければいいのかわかり"
-"ません。どうすれば、もっと気軽に親切を届けられるでしょうか？人が通り過ぎるだ"
-"けの無機質な場所で、どうすれば親切が、誰の目にも留まる確かな存在になれるでし"
-"ょうか？"
+"ヘレンのような<wbr>人は、<wbr>困っている<wbr>人を<wbr>見かけても、<wbr>ど"
+"う<wbr>声を<wbr>かければいいのかわかりません。<wbr>どうすれば、<wbr>もっ"
+"と<wbr>気軽に<wbr>親切を<wbr>届けられるでしょうか？<wbr>人が<wbr>通り過ぎるだ"
+"けの<wbr>無機質な<wbr>場所で、<wbr>どうすれば<wbr>親切が、<wbr>誰の<wbr>目に"
+"も<wbr>留まる<wbr>確かな<wbr>存在に<wbr>なれるでしょうか？"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:248-37
 msgid "John Heading persona portrait"
@@ -406,7 +419,7 @@ msgstr "ジョン・ヘディングのペルソナ"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:249-11
 msgid "John Heading, 35"
-msgstr "ジョン・ヘディング、35歳"
+msgstr "ジョン・ヘディング、<wbr>35歳"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:250-11
 msgid "Accounts manager · Brighton · the receiver"
@@ -417,8 +430,9 @@ msgid ""
 "\"There's not much kindness around King's Cross. Smiling isn't difficult, is "
 "it? Maybe a hello would be nice.\""
 msgstr ""
-"「キングス・クロスのあたりって、あまり親切を感じないんですよね。ニコッとする"
-"くらい、難しくないですよね？ひと言でも挨拶があると、うれしいんですけどね。」"
+"「キングス・クロスの<wbr>あたりって、<wbr>あまり<wbr>親切を<wbr>感じないんで"
+"すよね。<wbr>ニコッと<wbr>する<wbr>くらい、<wbr>難しくないですよね？ひと言で"
+"も挨拶があると、うれしいんですけどね。」"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:255-38
 msgctxt "kindness-box.html+main.div.div.div.div.div.div.div:89-37"
@@ -427,15 +441,15 @@ msgstr "目標"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:255-84
 msgid "Stress-free journey home"
-msgstr "ストレスなく帰宅する"
+msgstr "ストレスなく<wbr>帰宅する"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:255-117
 msgid "Decompress after work"
-msgstr "仕事の後にひと息つく"
+msgstr "仕事の<wbr>後に<wbr>ひと息つく"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:255-147
 msgid "Memorable family visits"
-msgstr "家族との時間を思い出に残るものにする"
+msgstr "家族との<wbr>時間を<wbr>思い出に<wbr>残る<wbr>ものに<wbr>する"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:256-38
 msgctxt "kindness-box.html+main.div.div.div.div.div.div.div:90-37"
@@ -444,19 +458,19 @@ msgstr "不満"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:256-91
 msgid "People rushing and being rude"
-msgstr "急いでいて態度の悪い人が多い"
+msgstr "急いでいて<wbr>態度の<wbr>悪い<wbr>人が<wbr>多い"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:256-129
 msgid "Feeling alone at the station"
-msgstr "駅で孤独を感じる"
+msgstr "駅で<wbr>孤独を<wbr>感じる"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:256-166
 msgid "King's Cross feeling transitory"
-msgstr "キングス・クロスが通り過ぎるだけの場所に感じる"
+msgstr "キングス・クロスが<wbr>通り過ぎるだけの<wbr>場所に<wbr>感じる"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div:262-9
 msgid "Opportunity: John"
-msgstr "デザインの機会：ジョン"
+msgstr "デザインの<wbr>機会：ジョン"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.p:263-9
 msgid ""
@@ -464,14 +478,15 @@ msgid ""
 "How can warmth be spread outward? How can kindness become more than an "
 "occasional random act, and feel like part of the character of the space?"
 msgstr ""
-"駅にぬくもりが感じられれば、多くの人にとって心の支えになるはずです。どうすれ"
-"ば、そのぬくもりを周りに広げていけるでしょうか？どうすれば親切が、たまに起こ"
-"る偶然の出来事ではなく、この場所らしさの一部として感じられるようになるでしょ"
-"うか？"
+"駅に<wbr>ぬくもりが<wbr>感じられれば、<wbr>多くの<wbr>人に<wbr>とって<wbr>心"
+"の<wbr>支えに<wbr>なるはずです。<wbr>どうすれば、<wbr>その<wbr>ぬくもり"
+"を<wbr>周りに<wbr>広げていけるでしょうか？<wbr>どうすれば<wbr>親切が、<wbr>た"
+"まに<wbr>起こる<wbr>偶然の<wbr>出来事ではなく、<wbr>この<wbr>場所らしさ"
+"の<wbr>一部と<wbr>して<wbr>感じられるようになるでしょうか？"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.h2:268-7
 msgid "Existing user journeys"
-msgstr "現状のユーザージャーニー"
+msgstr "現状の<wbr>ユーザージャーニー"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.p:269-7
 msgid ""
@@ -481,11 +496,13 @@ msgid ""
 "someone but not knowing how; John arriving home deflated after an encounter "
 "with a rude stranger."
 msgstr ""
-"解決策を考える前に、2人のペルソナがキングス・クロス駅を通る現状の"
-"ユーザージャーニーをマッピングし、各段階での行動だけでなく、感情も書き出しま"
-"した。どちらのジャーニーも、親切が生まれるはずだった場面を逃したまま終わりま"
-"す。ヘレンは誰かを助けたいと思いながらも、どうすればいいのかわからず、ジョン"
-"は態度の悪い見知らぬ人に出くわし、沈んだ気持ちで帰宅します。"
+"解決策を<wbr>考える<wbr>前に、<wbr>2人の<wbr>ペルソナが<wbr>キングス・クロス"
+"駅を<wbr>通る<wbr>現状の<wbr>ユーザージャーニーを<wbr>マッピングし、<wbr>各段"
+"階での<wbr>行動だけでなく、<wbr>感情も<wbr>書き出しました。<wbr>どちらの<wbr>"
+"ジャーニーも、<wbr>親切が<wbr>生まれるは<wbr>ずだった<wbr>場面を<wbr>逃したま"
+"ま<wbr>終わります。<wbr>ヘレンは<wbr>誰かを<wbr>助けたいと<wbr>思いながらも"
+"、<wbr>どうすればいいのかわからず、<wbr>ジョンは<wbr>態度の<wbr>悪い<wbr>見知"
+"らぬ<wbr>人に<wbr>出くわし、<wbr>沈んだ<wbr>気持ちで<wbr>帰宅します。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.p:270-7
 msgid ""
@@ -493,9 +510,11 @@ msgid ""
 "needed to intervene at the \"waiting in King's Cross\" phase, the moment of "
 "emotional low, and transform it into a high point."
 msgstr ""
-"こうした感情の浮き沈みから、デザインの具体的な目標が見えてきました。親切"
-"ボックスは、気持ちが最も沈む「キングス・クロス駅で待つ」段階に働きかけ、その"
-"ひとときを、気持ちが上向く瞬間に変える必要がありました。"
+"こうした<wbr>感情の<wbr>浮き沈みから、<wbr>デザインの<wbr>具体的な<wbr>目標"
+"が<wbr>見えてきました。<wbr>親切ボックスは、<wbr>気持ちが<wbr>最も<wbr>沈"
+"む<wbr>「キングス・クロス駅で<wbr>待つ」段階に<wbr>働きかけ、<wbr>その<wbr>ひ"
+"とときを、<wbr>気持ちが<wbr>上向く<wbr>瞬間に<wbr>変える<wbr>必要が<wbr>あり"
+"ました。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:274-62
 msgid "Helen's existing user journey through King's Cross"
@@ -503,11 +522,13 @@ msgstr "キングス・クロス駅でのヘレンの現状のユーザージャ
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:277-11
 msgid "Helen Sharpe, the giver"
-msgstr "ヘレン・シャープ（送り手）"
+msgstr "ヘレン・シャープ<wbr>（送り手）"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:278-11
 msgid "Existing journey: wants to help, no outlet to do so"
-msgstr "現状：助けたい気持ちはあるが、そのための手段がない"
+msgstr ""
+"現状：助けたい<wbr>気持ちは<wbr>あるが、<wbr>その<wbr>ための<wbr>手段が<wbr>"
+"ない"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:283-62
 msgid "John's existing user journey through King's Cross"
@@ -515,15 +536,17 @@ msgstr "キングス・クロス駅でのジョンの現状のユーザージャ
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:286-11
 msgid "John Heading, the receiver"
-msgstr "ジョン・ヘディング（受け手）"
+msgstr "ジョン・ヘディング<wbr>（受け手）"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:287-11
 msgid "Existing journey: deflated after a rude encounter at the station"
-msgstr "現状：駅で態度の悪い人に出くわし、気持ちが沈んだまま"
+msgstr ""
+"現状：駅で<wbr>態度の<wbr>悪い<wbr>人に<wbr>出くわし、<wbr>気持ちが<wbr>沈ん"
+"だまま"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.h2:293-7
 msgid "Conceptual design: the cardboard prototype"
-msgstr "コンセプトデザイン：段ボール製のプロトタイプ"
+msgstr "コンセプトデザイン：段ボール製の<wbr>プロトタイプ"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.p:294-7
 msgid ""
@@ -533,10 +556,12 @@ msgid ""
 "observing how passers-by reacted. The prototype posed two questions in "
 "writing:"
 msgstr ""
-"いきなり画面のデザインに取りかかるのではなく、まずは段ボール箱を2つ組み合わせ"
-"て、自動販売機に見立てたラフなプロトタイプを作りました。キングス・クロス駅と"
-"その周辺のさまざまな場所に置き、通行人の反応を観察しました。プロトタイプには"
-"、次の2つの質問を書いておきました。"
+"いきなり画面の<wbr>デザインに<wbr>取りかかるのではなく、<wbr>まずは<wbr>段"
+"ボール箱を<wbr>2つ組み合わせて、<wbr>自動販売機に<wbr>見立てた<wbr>ラフ"
+"な<wbr>プロトタイプを<wbr>作りました。<wbr>キングス・クロス駅と<wbr>その<wbr>"
+"周辺の<wbr>さまざまな<wbr>場所に<wbr>置き、<wbr>通行人の<wbr>反応を<wbr>観察"
+"しました。<wbr>プロトタイプには、<wbr>次の<wbr>2つの<wbr>質問を<wbr>書い"
+"て<wbr>おきました。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.p:296-9
 msgid ""
@@ -560,14 +585,15 @@ msgid ""
 "directly seeded the four kindness categories in the final design: Positive "
 "Affirmations, Food &amp; Drink, Entertainment, and Donate to Charity."
 msgstr ""
-"寄せられた回答には、笑顔やハグ、ダンス、温かいコーヒー、ちょっとした手助けな"
-"どがあり、これらがそのまま最終デザインの4つの親切カテゴリー「励ましの言葉」「"
-"食べ物・飲み物」「エンターテインメント」「チャリティへの寄付」のもとになりま"
-"した。"
+"寄せられた<wbr>回答には、<wbr>笑顔や<wbr>ハグ、<wbr>ダンス、<wbr>温かい<wbr>"
+"コーヒー、<wbr>ちょっとした<wbr>手助けなどが<wbr>あり、<wbr>これらが<wbr>その"
+"まま<wbr>最終デザインの<wbr>4つの<wbr>親切カテゴリー<wbr>「励ましの<wbr>言葉"
+"」<wbr>「食べ物・飲み物」<wbr>「エンターテインメント」<wbr>「チャリティへ"
+"の<wbr>寄付」のもとになりました。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div:301-9
 msgid "What the prototype told us"
-msgstr "プロトタイプが教えてくれたこと"
+msgstr "プロトタイプが<wbr>教えてくれた<wbr>こと"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.p:302-9
 msgid ""
@@ -576,11 +602,13 @@ msgid ""
 "machine felt safer and more anonymous than a person. This validated the "
 "vending machine format as the right interaction model."
 msgstr ""
-"人がいちばん気軽に参加してくれたのは、シンプルで負担の少ない問いかけがあった"
-"ときでした。段ボール箱は、見知らぬ人に声をかけるときの気まずさを取り除いてく"
-"れました。相手が人ではなく機械なので、より安心で、匿名のまま関われると感じら"
-"れたからです。これにより、自動販売機という形式が、インタラクションモデルとし"
-"て適切だと確認できました。"
+"人が<wbr>いちばん気軽に<wbr>参加してくれたのは、<wbr>シンプルで<wbr>負担"
+"の<wbr>少ない<wbr>問いかけが<wbr>あった<wbr>ときでした。<wbr>段ボール箱は"
+"、<wbr>見知らぬ<wbr>人に<wbr>声を<wbr>かける<wbr>ときの<wbr>気まずさを<wbr>取"
+"り除いてくれました。<wbr>相手が<wbr>人ではなく<wbr>機械なので、<wbr>より<wbr>"
+"安心で、<wbr>匿名の<wbr>まま<wbr>関われると<wbr>感じられたからです。<wbr>これ"
+"に<wbr>より、<wbr>自動販売機と<wbr>いう<wbr>形式が、<wbr>"
+"インタラクションモデルと<wbr>して<wbr>適切だと<wbr>確認できました。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.figure.img[alt]:305-9
 msgid ""
@@ -592,7 +620,7 @@ msgstr ""
 
 #: kindness-box.html%2Bhtml.body.main.div.div.h2:310-7
 msgid "Future user journeys"
-msgstr "将来のユーザージャーニー"
+msgstr "将来の<wbr>ユーザージャーニー"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.p:311-7
 msgid ""
@@ -600,14 +628,15 @@ msgid ""
 "change with the Kindness Box present. Both journeys now end with a rising "
 "emotional arc, a significant reversal from the existing journeys."
 msgstr ""
-"コンセプトが確認できたので、次に、親切ボックスがあることでヘレンとジョンの"
-"ジャーニーがどう変わるかをマッピングしました。どちらのジャーニーも、最後は気"
-"持ちが上向いて終わるようになり、現状のジャーニーとは正反対の結果になりました"
-"。"
+"コンセプトが<wbr>確認できたので、<wbr>次に、<wbr>親切ボックスが<wbr>ある<wbr>"
+"ことで<wbr>ヘレンと<wbr>ジョンの<wbr>ジャーニーが<wbr>どう<wbr>変わるか"
+"を<wbr>マッピングしました。<wbr>どちらの<wbr>ジャーニーも、<wbr>最後は<wbr>気"
+"持ちが<wbr>上向いて<wbr>終わるようになり、<wbr>現状の<wbr>ジャーニーとは<wbr>"
+"正反対の<wbr>結果に<wbr>なりました。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.h3:313-7
 msgid "Helen's journey: giving kindness"
-msgstr "ヘレンのジャーニー：親切を届ける"
+msgstr "ヘレンの<wbr>ジャーニー：親切を<wbr>届ける"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:315-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:149-32"
@@ -623,8 +652,8 @@ msgstr "ボックスに<wbr>近づく"
 msgid ""
 "She spots the Box near tickets. The stickers about kindness make her curious."
 msgstr ""
-"券売機の近くで、ボックスを見つけます。親切をテーマにしたステッカーに、興味を"
-"ひかれます。"
+"券売機の<wbr>近くで、<wbr>ボックスを<wbr>見つけます。<wbr>親切を<wbr>テーマ"
+"に<wbr>した<wbr>ステッカーに、<wbr>興味を<wbr>ひかれます。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:316-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:150-32"
@@ -640,8 +669,8 @@ msgstr "最初の<wbr>インタラクション"
 msgid ""
 "The Box greets her and gives the option to give or take. She chooses to give."
 msgstr ""
-"ボックスがあいさつをして、親切を「届ける」か「受け取る」かを選べるようにしま"
-"す。「届ける」を選びます。"
+"ボックスが<wbr>あいさつを<wbr>して、<wbr>親切を<wbr>「届ける」か<wbr>「受け取"
+"る」かを<wbr>選べるようにします。<wbr>「届ける」を<wbr>選びます。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:317-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:151-32"
@@ -657,8 +686,8 @@ msgid ""
 "Shown four types of kindness. She explores Positive Affirmations and "
 "Personal Postcard before choosing video."
 msgstr ""
-"4種類の親切が表示されます。「励ましの言葉」や「オリジナルポストカード」を見て"
-"から、「動画」を選びます。"
+"4種類の<wbr>親切が<wbr>表示されます。<wbr>「励ましの<wbr>言葉」や<wbr>「"
+"オリジナルポストカード」を<wbr>見てから、<wbr>「動画」を<wbr>選びます。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:318-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:152-32"
@@ -671,7 +700,9 @@ msgstr "メッセージを<wbr>録画する"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:318-121
 msgid "She records \"You are loved, take care of yourself\" and submits."
-msgstr "「あなたは愛されているよ。自分を大切にしてね」と録画して、送信します。"
+msgstr ""
+"「あなたは<wbr>愛されているよ。<wbr>自分を<wbr>大切に<wbr>してね」と<wbr>録画"
+"して、<wbr>送信します。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:319-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:153-32"
@@ -688,8 +719,9 @@ msgid ""
 "A QR code is printed. The Box shows how many people have shared kindness "
 "today. She leaves happy."
 msgstr ""
-"QRコードが印刷されます。ボックスには、今日親切を届けた人の数が表示されます。"
-"うれしい気持ちで、その場を後にします。"
+"QRコードが<wbr>印刷されます。<wbr>ボックスには、<wbr>今日親切を<wbr>届け"
+"た<wbr>人の<wbr>数が<wbr>表示されます。<wbr>うれしい<wbr>気持ちで、<wbr>そ"
+"の<wbr>場を<wbr>後にします。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:323-62
 msgid "Helen's future user journey with the Kindness Box"
@@ -697,17 +729,17 @@ msgstr "親切ボックスがある場合の、ヘレンの将来のユーザー
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:326-11
 msgid "Helen Sharpe, giving kindness"
-msgstr "ヘレン・シャープ（親切を届ける）"
+msgstr "ヘレン・シャープ<wbr>（親切を<wbr>届ける）"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:327-11
 msgid "Future journey: spots the Box, records a video message, leaves happy"
 msgstr ""
-"将来：ボックスを見つけ、動画メッセージを録画して、うれしい気持ちでその場を後"
-"にする"
+"将来：ボックスを<wbr>見つけ、<wbr>動画メッセージを<wbr>録画して、<wbr>うれし"
+"い<wbr>気持ちで<wbr>その<wbr>場を<wbr>後に<wbr>する"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.h3:331-7
 msgid "John's journey: receiving kindness"
-msgstr "ジョンのジャーニー：親切を受け取る"
+msgstr "ジョンの<wbr>ジャーニー：親切を<wbr>受け取る"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:333-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:167-32"
@@ -724,8 +756,9 @@ msgid ""
 "The motion sensor detects him. Animations and quotes catch his eye as he "
 "walks toward the platform."
 msgstr ""
-"モーションセンサーがジョンを検知します。ホームに向かって歩いていると、"
-"アニメーションや名言が目に留まります。"
+"モーションセンサーが<wbr>ジョンを<wbr>検知します。<wbr>ホームに<wbr>向かっ"
+"て<wbr>歩いていると、<wbr>アニメーションや<wbr>名言が<wbr>目に<wbr>留まります"
+"。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:334-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:168-32"
@@ -739,7 +772,9 @@ msgstr "最初の<wbr>インタラクション"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:334-119
 msgid "He chooses Entertainment, since he's not in the mood to give today."
-msgstr "今日は親切を届ける気分ではないので、「エンターテインメント」を選びます。"
+msgstr ""
+"今日は<wbr>親切を<wbr>届ける<wbr>気分ではないので、<wbr>「"
+"エンターテインメント」を<wbr>選びます。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:335-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:169-32"
@@ -753,8 +788,8 @@ msgstr "親切を<wbr>もらう"
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:335-115
 msgid "Shown Song, Jokes, Book, Surprise me! He clicks \"Surprise me!\""
 msgstr ""
-"「歌」「ジョーク」「本」「おまかせ！」が表示されます。「おまかせ！」を選びま"
-"す。"
+"「歌」<wbr>「ジョーク」<wbr>「本」<wbr>「おまかせ！」が<wbr>表示されます。「"
+"おまかせ！」を選びます。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:336-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:170-32"
@@ -767,7 +802,9 @@ msgstr "本を<wbr>受け取る"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:336-116
 msgid "He receives \"You, Me and Empathy\", donated by another user."
-msgstr "ほかのユーザーが寄贈した本『You, Me and Empathy』を受け取ります。"
+msgstr ""
+"ほかの<wbr>ユーザーが<wbr>寄贈した<wbr>本『You, Me and Empathy』を<wbr>受け取"
+"ります。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:337-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:171-32"
@@ -784,8 +821,9 @@ msgid ""
 "The Box tells him the book was donated by someone wanting to share kindness. "
 "He considers being a giver next time."
 msgstr ""
-"ボックスが、この本は親切を届けたいと願う誰かから寄贈されたものだと伝えます。"
-"次は自分が送り手になろうかと考えます。"
+"ボックスが、<wbr>この本は<wbr>親切を<wbr>届けたいと<wbr>願う<wbr>誰かか"
+"ら<wbr>寄贈された<wbr>ものだと<wbr>伝えます。<wbr>次は<wbr>自分が<wbr>送り手"
+"に<wbr>なろうかと<wbr>考えます。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:341-62
 msgid "John's future user journey with the Kindness Box"
@@ -793,15 +831,17 @@ msgstr "親切ボックスがある場合の、ジョンの将来のユーザー
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:344-11
 msgid "John Heading, receiving kindness"
-msgstr "ジョン・ヘディング（親切を受け取る）"
+msgstr "ジョン・ヘディング<wbr>（親切を<wbr>受け取る）"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:345-11
 msgid "Future journey: receives a donated book, considers becoming a giver"
-msgstr "将来：寄贈された本を受け取り、次は自分が送り手になろうかと考える"
+msgstr ""
+"将来：寄贈された<wbr>本を<wbr>受け取り、<wbr>次は<wbr>自分が<wbr>送り手"
+"に<wbr>なろうかと<wbr>考える"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.h2:351-7
 msgid "Detailed design: the high-fidelity prototype"
-msgstr "デザインの具体化：ハイファイプロトタイプ"
+msgstr "デザインの<wbr>具体化：ハイファイプロトタイプ"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.p:352-7
 msgid ""
@@ -811,11 +851,12 @@ msgid ""
 "holographic kiosk, visually distinctive enough to stop people in a busy "
 "station, but not intimidating."
 msgstr ""
-"段ボールのプロトタイプからさらに具体化を進め、キングス・クロス駅に設置したと"
-"きの姿がわかるよう、親切ボックスのハイファイプロトタイプと3D"
-"ビジュアライゼーションを作成しました。本体は、虹色に輝くホログラム調の、背の"
-"高い端末です。混雑した駅でも思わず足を止めたくなるほど目を引きますが、威圧感"
-"はありません。"
+"段ボールの<wbr>プロトタイプからさらに<wbr>具体化を<wbr>進め、<wbr>キングス・"
+"クロス駅に<wbr>設置した<wbr>ときの<wbr>姿が<wbr>わかるよう、<wbr>親切ボックス"
+"の<wbr>ハイファイプロトタイプと<wbr>3Dビジュアライゼーションを<wbr>作成しまし"
+"た。<wbr>本体は、<wbr>虹色に<wbr>輝く<wbr>ホログラム調の、<wbr>背の<wbr>高"
+"い<wbr>端末です。<wbr>混雑した<wbr>駅でも<wbr>思わず<wbr>足を<wbr>止めたくな"
+"る<wbr>ほど<wbr>目を<wbr>引きますが、<wbr>威圧感は<wbr>ありません。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.figure.img[alt]:354-9
 msgctxt "kindness-box.html+main.div.div.figure.img:188-8[alt]"
@@ -831,32 +872,35 @@ msgid ""
 "Shows animated content, quotes, and affirmations. Motion-sensor triggered to "
 "engage passers-by before they approach."
 msgstr ""
-"アニメーションや名言、励ましの言葉を表示します。モーションセンサーで作動し、"
-"通行人が近づく前から興味をひきます。"
+"アニメーションや<wbr>名言、<wbr>励ましの<wbr>言葉を<wbr>表示します。<wbr>"
+"モーションセンサーで<wbr>作動し、<wbr>通行人が<wbr>近づく<wbr>前から<wbr>興味"
+"を<wbr>ひきます。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:358-33
 msgid "Give or take kindness"
-msgstr "親切を届けるか、受け取るか"
+msgstr "親切を<wbr>届けるか、<wbr>受け取るか"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:358-85
 msgid ""
 "The core binary choice that branches into four categories: Positive "
 "Affirmations, Food &amp; Drink, Entertainment, Donate to Charity."
 msgstr ""
-"中心となる二択から、「励ましの言葉」「食べ物・飲み物」「エンターテインメント"
-"」「チャリティへの寄付」の4つのカテゴリーに分かれます。"
+"中心と<wbr>なる<wbr>二択から、<wbr>「励ましの<wbr>言葉」<wbr>「食べ物・飲み物"
+"」<wbr>「エンターテインメント」<wbr>「チャリティへの<wbr>寄付」の<wbr>4つ"
+"の<wbr>カテゴリーに<wbr>分かれます。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:359-33
 msgid "Multi-format input"
-msgstr "多様な入力方法"
+msgstr "多様な<wbr>入力方法"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:359-82
 msgid ""
 "Givers can share kindness as text, audio, video, or a personal postcard, "
 "lowering the barrier to participation."
 msgstr ""
-"送り手は、テキスト、音声、動画、オリジナルポストカードから選んで親切を届けら"
-"れるため、参加のハードルが下がります。"
+"送り手は、<wbr>テキスト、<wbr>音声、<wbr>動画、<wbr>オリジナルポストカードか"
+"ら<wbr>選んで<wbr>親切を<wbr>届けられる<wbr>ため、<wbr>参加の<wbr>ハードル"
+"が<wbr>下がります。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:360-33
 msgid "QR code sharing"
@@ -867,8 +911,9 @@ msgid ""
 "Messages are printed as a QR code to take home and share. Community impact "
 "counter shows how many people have engaged."
 msgstr ""
-"メッセージはQRコードとして印刷され、持ち帰って共有できます。カウンターで、こ"
-"れまでに何人が参加したかを表示します。"
+"メッセージは<wbr>QRコードと<wbr>して<wbr>印刷され、<wbr>持ち帰って<wbr>共有で"
+"きます。<wbr>カウンターで、<wbr>これまでに<wbr>何人が<wbr>参加したかを<wbr>表"
+"示します。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:361-33
 msgid "Floor stickers"
@@ -879,21 +924,22 @@ msgid ""
 "\"Hey.\" \"How are you?\" \"Do you have some time for kindness?\" Physical "
 "stickers lead people toward the Box and prime them before they arrive."
 msgstr ""
-"「こんにちは」「元気ですか？」「親切のために、少しお時間ありますか？」床に貼"
-"ったステッカーが人をボックスへと導き、たどり着く前から気持ちの準備をさせます"
+"「こんにちは」<wbr>「元気ですか？」<wbr>「親切の<wbr>ために、<wbr>少し<wbr>お"
+"時間ありますか？」床に<wbr>貼った<wbr>ステッカーが<wbr>人を<wbr>ボックスへ"
+"と<wbr>導き、<wbr>たどり着く<wbr>前から<wbr>気持ちの<wbr>準備を<wbr>させます"
 "。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:362-33
 msgid "On-site poster"
-msgstr "駅構内のポスター"
+msgstr "駅構内の<wbr>ポスター"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:362-78
 msgid ""
 "An illustrative poster explaining the concept, how to interact, and what "
 "kinds of kindness are available."
 msgstr ""
-"イラストを使って、コンセプトや使い方、選べる親切の種類を説明するポスターです"
-"。"
+"イラストを<wbr>使って、<wbr>コンセプトや<wbr>使い方、<wbr>選べる<wbr>親切"
+"の<wbr>種類を<wbr>説明する<wbr>ポスターです。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.figure.img[alt]:365-9
 msgctxt "kindness-box.html+main.div.div.figure.img:199-8[alt]"
@@ -902,15 +948,15 @@ msgstr "親切ボックスのハイファイプロトタイプ（3Dビジュア�
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div:367-7
 msgid "View interactive Figma prototype ↗"
-msgstr "インタラクティブなFigmaプロトタイプを見る ↗"
+msgstr "インタラクティブな<wbr>Figmaプロトタイプを<wbr>見る<wbr> ↗"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.h2:373-7
 msgid "What I learned"
-msgstr "学んだこと"
+msgstr "学んだ<wbr>こと"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:376-11
 msgid "On designing for emotional context, not just task completion"
-msgstr "タスクの完了だけでなく、気持ちに寄り添うデザイン"
+msgstr "タスクの<wbr>完了だけでなく、<wbr>気持ちに<wbr>寄り添う<wbr>デザイン"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:377-11
 msgid ""
@@ -919,15 +965,17 @@ msgid ""
 "low, not just as a passive fixture. The motion sensor and floor stickers "
 "exist to intercept people before they've fully disengaged from the space."
 msgstr ""
-"ユーザージャーニーから得られた最も重要な発見は、機能についてではありませんで"
-"した。大切なのは、タイミングでした。親切ボックスは、ただそこに置かれているだ"
-"けでなく、気持ちが沈んでいるまさにその瞬間に、目の前に現れる必要がありました"
-"。モーションセンサーとフロアステッカーは、人が周りへの関心を完全に失ってしま"
-"う前に、呼び止めるためのものです。"
+"ユーザージャーニーから<wbr>得られた<wbr>最も<wbr>重要な<wbr>発見は、<wbr>機能"
+"に<wbr>ついてではありませんでした。<wbr>大切なのは、<wbr>タイミングでした"
+"。<wbr>親切ボックスは、<wbr>ただ<wbr>そこに<wbr>置かれているだけでなく、<wbr>"
+"気持ちが<wbr>沈んでいるまさに<wbr>その<wbr>瞬間に、<wbr>目の前に<wbr>現れ"
+"る<wbr>必要が<wbr>ありました。<wbr>モーションセンサーと<wbr>フロアステッカー"
+"は、<wbr>人が<wbr>周りへの<wbr>関心を<wbr>完全に<wbr>失ってしまう<wbr>前に"
+"、<wbr>呼び止める<wbr>ための<wbr>ものです。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:380-11
 msgid "On the value of low-fidelity field prototyping"
-msgstr "ローファイなプロトタイプを現地で試す価値"
+msgstr "ローファイな<wbr>プロトタイプを<wbr>現地で<wbr>試す価値"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:381-11
 msgid ""
@@ -938,16 +986,18 @@ msgid ""
 "could have felt gimmicky, as genuinely resonant with how people thought "
 "about the exchange."
 msgstr ""
-"キングス・クロス駅に置いた段ボール箱からは、どんなインタビューの質問よりも、"
-"デザインに活かせるデータが多く得られました。実際の場所で、実際の人たちが見せ"
-"る自然な反応は、スタジオでのセッションでは再現できないかたちで、親切とは何か"
-"を教えてくれました。また、「自動販売機」というアイデアは奇抜に見えるかもしれ"
-"ませんが、親切のやりとりに対する人々の感覚にしっかり合っていることも確認でき"
-"ました。"
+"キングス・クロス駅に<wbr>置いた<wbr>段ボール箱からは、<wbr>どんな<wbr>"
+"インタビューの<wbr>質問よりも、<wbr>デザインに<wbr>活かせる<wbr>データが<wbr>"
+"多く<wbr>得られました。<wbr>実際の<wbr>場所で、<wbr>実際の<wbr>人たちが<wbr>"
+"見せる<wbr>自然な<wbr>反応は、<wbr>スタジオでの<wbr>セッションでは<wbr>再現で"
+"きないかたちで、<wbr>親切とは<wbr>何かを<wbr>教えてくれました。<wbr>また"
+"、<wbr>「自動販売機」と<wbr>いう<wbr>アイデアは<wbr>奇抜に<wbr>見えるかもしれ"
+"ませんが、<wbr>親切の<wbr>やりとりに<wbr>対する<wbr>人々の<wbr>感覚に<wbr>し"
+"っかり<wbr>合っている<wbr>ことも<wbr>確認できました。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:384-11
 msgid "On designing for both sides of an interaction"
-msgstr "送り手と受け手、両方のためのデザイン"
+msgstr "送り手と<wbr>受け手、<wbr>両方の<wbr>ための<wbr>デザイン"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:385-11
 msgid ""
@@ -957,15 +1007,18 @@ msgid ""
 "and needed a low-effort path to receiving warmth. The four kindness "
 "categories emerged directly from holding both user needs in parallel."
 msgstr ""
-"「送り手」と「受け手」の両方を同時にデザインすることで、プロジェクト全体を通"
-"して、いい意味での緊張感が生まれました。すべての機能は、意味のあることをした"
-"いと願うヘレンにも、疲れ切っていて、気軽にぬくもりを受け取れる方法を必要とし"
-"ていたジョンにも、うまく機能する必要がありました。4つの親切のカテゴリーは、2"
-"人のニーズを同時に考え続けたことから生まれたものです。"
+"「送り手」と<wbr>「受け手」の<wbr>両方を<wbr>同時に<wbr>デザインする<wbr>こと"
+"で、<wbr>プロジェクト全体を<wbr>通して、<wbr>いい<wbr>意味での<wbr>緊張感"
+"が<wbr>生まれました。<wbr>すべての<wbr>機能は、<wbr>意味の<wbr>ある<wbr>こと"
+"を<wbr>したいと<wbr>願う<wbr>ヘレンにも、<wbr>疲れ切っていて、<wbr>気軽"
+"に<wbr>ぬくもりを<wbr>受け取れる<wbr>方法を<wbr>必要と<wbr>していた<wbr>"
+"ジョンにも、<wbr>うまく<wbr>機能する<wbr>必要が<wbr>ありました。<wbr>4つ"
+"の<wbr>親切の<wbr>カテゴリーは、<wbr>2人の<wbr>ニーズを<wbr>同時に<wbr>考え続"
+"けた<wbr>ことから<wbr>生まれた<wbr>ものです。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:388-11
 msgid "On making kindness feel appropriate in a public space"
-msgstr "公共の場で、親切を自然なものにする"
+msgstr "公共の<wbr>場で、<wbr>親切を<wbr>自然な<wbr>ものに<wbr>する"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:389-11
 msgid ""
@@ -975,14 +1028,16 @@ msgid ""
 "stickers that address you directly. The Box needed to transform the "
 "emotional character of the space before anyone even touched it."
 msgstr ""
-"参加者は、親切をキングス・クロス駅と結びつけるのに苦労していました。そこで、"
-"虹色に輝くホログラム調の見た目や、前面の「こんにちは」の文字、見る人に直接語"
-"りかけるフロアステッカーで、ぬくもりを形にしたような存在をデザインしました。"
-"ボックスは、誰かが触れる前から、その場所の雰囲気を変える必要がありました。"
+"参加者は、<wbr>親切を<wbr>キングス・クロス駅と<wbr>結びつけるのに<wbr>苦労し"
+"ていました。<wbr>そこで、<wbr>虹色に<wbr>輝く<wbr>ホログラム調の<wbr>見た目や"
+"、<wbr>前面の<wbr>「こんにちは」の<wbr>文字、<wbr>見る<wbr>人に<wbr>直接語り"
+"かける<wbr>フロアステッカーで、<wbr>ぬくもりを<wbr>形に<wbr>したような<wbr>存"
+"在を<wbr>デザインしました。<wbr>ボックスは、<wbr>誰かが<wbr>触れる<wbr>前から"
+"、<wbr>その<wbr>場所の<wbr>雰囲気を<wbr>変える<wbr>必要が<wbr>ありました。"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.h2:395-7
 msgid "Skills demonstrated"
-msgstr "活かしたスキル"
+msgstr "活かした<wbr>スキル"
 
 #: kindness-box.html%2Bhtml.body.main.div.div.div:396-7
 msgid ""
@@ -1000,8 +1055,8 @@ msgstr ""
 "class=\"skill-tag\">コンセプトプロトタイピング</span> <span class=\"skill-"
 "tag\">ハイファイプロトタイピング</span> <span class=\"skill-tag\">"
 "インタラクションデザイン</span> <span class=\"skill-tag\">サービスデザイン</"
-"span> <span class=\"skill-tag\">リサーチの統合</span> <span class=\"skill-"
-"tag\">チームでの協働</span>"
+"span> <span class=\"skill-tag\">リサーチの<wbr>統合</span> <span "
+"class=\"skill-tag\">チームでの<wbr>協働</span>"
 
 #: kindness-box.html%2Bhtml.body.div.div[aria-label]:414-3
 msgid "Expanded image preview"
@@ -1009,7 +1064,9 @@ msgstr "拡大画像のプレビュー"
 
 #: kindness-box.html%2Bhtml.body.div.div.div:418-5
 msgid "Tap to zoom · Pinch to zoom · Drag to pan · Esc to close"
-msgstr "タップで拡大 · ピンチで拡大縮小 · ドラッグで移動 · Escで閉じる"
+msgstr ""
+"タップで<wbr>拡大 · ピンチで<wbr>拡大縮小 · ドラッグで<wbr>移動 · Escで<wbr>"
+"閉じる"
 
 #: kindness-box.html%2Bhtml.body.div.div.div.button[aria-label]:420-7
 msgid "Close image preview"
@@ -1021,11 +1078,11 @@ msgstr "閉じる"
 
 #: kindness-box.html%2Bhtml.body.footer.div.div.h2:428-7
 msgid "Let's create your next big idea."
-msgstr "次の大きなアイデアを、一緒にかたちにしましょう。"
+msgstr "次の<wbr>大きな<wbr>アイデアを、<wbr>一緒にかたちに<wbr>しましょう。"
 
 #: kindness-box.html%2Bhtml.body.footer.div.div:428-43
 msgid "Schedule a call →"
-msgstr "オンライン面談を予約する →"
+msgstr "オンライン面談を<wbr>予約する<wbr> →"
 
 #: kindness-box.html%2Bhtml.body.footer.div.ul.li:432-7
 msgctxt "kindness-box.html+main.div.ul.li:266-6"

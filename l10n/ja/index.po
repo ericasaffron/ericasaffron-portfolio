@@ -32,7 +32,7 @@ msgstr ""
 
 #: index.html%2Bhtml.body.div:17-3
 msgid "Skip to main content"
-msgstr "メインコンテンツへスキップ"
+msgstr "メインコンテンツへ<wbr>スキップ"
 
 #: index.html%2Bhtml.body.nav[aria-label]:20-3
 msgid "Main"
@@ -87,8 +87,9 @@ msgid ""
 "<span class=\"home-hero__name\">Erica Saffron</span> <span class=\"home-"
 "hero__tagline\">Crafting<br><em>intuitive</em><br>experiences.</span>"
 msgstr ""
-"<span class=\"home-hero__name\">和久井えりか</span><span class=\"home-"
-"hero__tagline\"><em>迷わず使える</em><br>体験を<br>つくる。</span>"
+"<span class=\"home-hero__name\">和久井えりか<wbr></span><span class=\"home-"
+"hero__tagline\"><em>迷わず<wbr>使える<wbr></em><br>体験を<wbr><br>つくる。</"
+"span>"
 
 #: index.html%2Bhtml.body.main.section.div.p:49-9
 msgid ""
@@ -97,13 +98,14 @@ msgid ""
 "project the care it needs to create experiences people remember."
 msgstr ""
 "ゲーム業界で<wbr>育んだ<wbr>遊び心と、<wbr>ヒューマンコンピューター<wbr>"
-"インタラクション<wbr>デザインで<wbr>培った<wbr>ユーザー視点。<wbr>その<wbr>両"
-"方を<wbr>活かして、<wbr>ひとつひとつの<wbr>プロジェクトに<wbr>じっくり<wbr>向"
-"き合い、<wbr>使う<wbr>人の<wbr>心に<wbr>残る<wbr>体験を<wbr>つくります。"
+"インタラクション<wbr>デザインで<wbr>培った<wbr>ユーザー視点。<wbr><span "
+"class=\"jp-keep\">その<wbr>両方を<wbr>活かして、<wbr>ひとつひとつの<wbr>"
+"プロジェクトに</span><wbr><span class=\"jp-keep\">じっくり<wbr>向き合い"
+"、<wbr>使う<wbr>人の<wbr>心に<wbr>残る<wbr>体験を<wbr>つくります。</span>"
 
 #: index.html%2Bhtml.body.main.section.div.div:50-9
 msgid "View my work →"
-msgstr "作品を見る →"
+msgstr "作品を<wbr>見る<wbr> →"
 
 #: index.html%2Bhtml.body.main.section.div.div:53-9
 msgid ""
@@ -116,12 +118,13 @@ msgid ""
 "class=\"visually-hidden\"> (opens in new tab)</span></a>"
 msgstr ""
 "<a href=\"https://www.linkedin.com/in/erica-saffron\" target=\"_blank\" "
-"rel=\"noopener\">LinkedIn <span class=\"visually-hidden\">（新しいタブで開き"
-"ます）</span></a> <a href=\"https://www.artstation.com/ericasaffron\" "
-"target=\"_blank\" rel=\"noopener\">ArtStation <span class=\"visually-"
-"hidden\">（新しいタブで開きます）</span></a> <a href=\"https://github.com/"
-"ericasaffron\" target=\"_blank\" rel=\"noopener\">GitHub <span "
-"class=\"visually-hidden\">（新しいタブで開きます）</span></a>"
+"rel=\"noopener\">LinkedIn <wbr><span class=\"visually-hidden\">（新しい<wbr>"
+"タブで<wbr>開きます）<wbr></span></a> <a href=\"https://www.artstation.com/"
+"ericasaffron\" target=\"_blank\" rel=\"noopener\">ArtStation <wbr><span "
+"class=\"visually-hidden\">（新しい<wbr>タブで<wbr>開きます）<wbr></span></a> "
+"<a href=\"https://github.com/ericasaffron\" target=\"_blank\" "
+"rel=\"noopener\">GitHub <wbr><span class=\"visually-hidden\">（新しい<wbr>"
+"タブで<wbr>開きます）</span></a>"
 
 #: index.html%2Bhtml.body.main.div.div:63-7
 msgid ""
@@ -151,13 +154,14 @@ msgid ""
 "helps. I create research-led experiences, shaped carefully around the people "
 "who use them."
 msgstr ""
-"ブライトンを拠点に活動するUXデザイナー/リサーチャーです。大切にしているのは、"
-"見た目の美しさだけでなく、本当に役立つこと。リサーチをもとに、ユーザーに寄り"
-"添った体験をつくっています。"
+"ブライトンを<wbr>拠点に<wbr>活動する<wbr>UXデザイナー/⁠リサーチャーです。<wbr>"
+"大切にしているのは、<wbr>見た目の<wbr>美しさだけでなく、<wbr>本当に<wbr>役立"
+"つこと。<wbr>リサーチを<wbr>もとに、<wbr>ユーザーに<wbr>寄り添った<wbr>体験"
+"を<wbr>つくっています。"
 
 #: index.html%2Bhtml.body.main.section.div.div.div:83-360
 msgid "More about me →"
-msgstr "プロフィールを詳しく見る →"
+msgstr "プロフィールを<wbr>詳しく<wbr>見る<wbr> →"
 
 #: index.html%2Bhtml.body.main.section.div.div:93-9
 msgid "What I do"
@@ -172,8 +176,9 @@ msgid ""
 "Wireframes, prototypes, and interaction flows that are intuitive and "
 "enjoyable to use."
 msgstr ""
-"使う人が直感的に、心地よく操作できるよう、ワイヤーフレームやプロトタイプ、"
-"インタラクションフローを設計します。"
+"使う<wbr>人が<wbr>直感的に、<wbr>心地よく<wbr>操作できるよう、<wbr>"
+"ワイヤーフレームや<wbr>プロトタイプ、<wbr>インタラクションフローを<wbr>設計し"
+"ます。"
 
 #: index.html%2Bhtml.body.main.section.div.div.div.div:112-13
 msgid "UI Design"
@@ -184,8 +189,8 @@ msgid ""
 "High-fidelity interfaces and design systems for web, mobile, and mixed "
 "reality platforms."
 msgstr ""
-"ウェブ、モバイル、MR（複合現実）向けのハイファイなインターフェースや"
-"デザインシステムをデザインします。"
+"ウェブ、<wbr>モバイル、<wbr>MR<wbr>（複合現実）<wbr>向けの<wbr>ハイファイ"
+"な<wbr>インターフェースや<wbr>デザインシステムを<wbr>デザインします。"
 
 #: index.html%2Bhtml.body.main.section.div.div.div.div:122-13
 msgid "User Research"
@@ -196,9 +201,9 @@ msgid ""
 "Interviews, card sorting, usability testing, and field observations to "
 "ground design in real needs."
 msgstr ""
-"インタビューやカードソーティング、ユーザビリティテスト、フィールド観察を通じ"
-"て、使う人の本当のニーズを捉え、そこから得たインサイトをデザインに活かします"
-"。"
+"インタビューや<wbr>カードソーティング、<wbr>ユーザビリティテスト、<wbr>"
+"フィールド観察を<wbr>通じて、<wbr>使う<wbr>人の<wbr>本当の<wbr>ニーズを<wbr>"
+"捉え、<wbr>そこから<wbr>得た<wbr>インサイトを<wbr>デザインに<wbr>活かします。"
 
 #: index.html%2Bhtml.body.main.section.div.div.div.div:133-13
 msgid "Information Architecture"
@@ -209,8 +214,8 @@ msgid ""
 "Sitemaps, navigation systems, and content structures that help users find "
 "what they need."
 msgstr ""
-"使う人が必要な情報にすぐたどり着けるよう、サイトマップやナビゲーション、"
-"コンテンツ構造を設計します。"
+"使う<wbr>人が<wbr>必要な<wbr>情報に<wbr>すぐた<wbr>どり着けるよう、<wbr>"
+"サイトマップや<wbr>ナビゲーション、<wbr>コンテンツ構造を<wbr>設計します。"
 
 #: index.html%2Bhtml.body.main.section.div.div.div.div:141-13
 msgid "Web Accessibility Audit"
@@ -220,8 +225,8 @@ msgstr "ウェブアクセシビリティ診断"
 msgid ""
 "Comprehensive audits to ensure digital products are accessible to all users."
 msgstr ""
-"デジタルプロダクトを誰もが利用しやすいものにするため、包括的な診断を行います"
-"。"
+"デジタルプロダクトを<wbr>誰もが<wbr>利用しやすい<wbr>ものに<wbr>する<wbr>ため"
+"、<wbr>包括的な<wbr>診断を<wbr>行います。"
 
 #: index.html%2Bhtml.body.main.section.div.div.div.div:151-13
 msgid "Web Design"
@@ -232,12 +237,12 @@ msgid ""
 "Responsive and visually appealing websites designed to provide an excellent "
 "user experience."
 msgstr ""
-"優れたユーザー体験を届ける、レスポンシブでデザイン性の高いウェブサイトを制作"
-"します。"
+"優れた<wbr>ユーザー体験を<wbr>届ける、<wbr>レスポンシブで<wbr>デザイン性"
+"の<wbr>高い<wbr>ウェブサイトを<wbr>制作します。"
 
 #: index.html%2Bhtml.body.main.section.div.div:161-9
 msgid "Selected Works"
-msgstr "主な作品"
+msgstr "主な<wbr>作品"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:168-15
 msgctxt "index.html+main.section.div.div.a.div.img:129-12[alt]"
@@ -275,7 +280,7 @@ msgstr ""
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:178-15
 msgctxt "index.html+main.section.div.div.a.div.div:139-12"
 msgid "View project ↗"
-msgstr "プロジェクトを見る ↗"
+msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:185-15
 msgctxt "index.html+main.section.div.div.a.div.img:146-12[alt]"
@@ -310,7 +315,7 @@ msgstr ""
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:194-15
 msgctxt "index.html+main.section.div.div.a.div.div:155-12"
 msgid "View project ↗"
-msgstr "プロジェクトを見る ↗"
+msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
 #: index.html%2Bhtml.body.main.section.div.div.article.div.img[alt]:201-15
 msgctxt "index.html+main.section.div.div.article.div.img:162-12[alt]"
@@ -356,12 +361,13 @@ msgid ""
 "in new tab)</span> ↗</a>"
 msgstr ""
 "<a href=\"warped-kart-racers.html\" class=\"project-card__arrow project-"
-"card__main\">ケーススタディを見る<span class=\"visually-hidden\">：Warped "
-"Kart Racers（Apple Vision Pro版）</span> →</a><a href=\"https://"
-"livelystudio.com/insight-opinion-and-news/warped-kart-racer-avp/\" "
-"target=\"_blank\" rel=\"noopener\" class=\"project-card__arrow project-"
-"card__extra\">プロジェクトを見る<span class=\"visually-hidden\">：Livelyの"
-"ウェブサイトの記事（新しいタブで開きます）</span> ↗</a>"
+"card__main\">ケーススタディを<wbr>見る<wbr><span class=\"visually-hidden\">："
+"Warped Kart Racers<wbr>（Apple Vision Pro版）<wbr></span> →</a><a "
+"href=\"https://livelystudio.com/insight-opinion-and-news/warped-kart-racer-"
+"avp/\" target=\"_blank\" rel=\"noopener\" class=\"project-card__arrow "
+"project-card__extra\">プロジェクトを<wbr>見る<wbr><span class=\"visually-"
+"hidden\">：Livelyの<wbr>ウェブサイトの<wbr>記事<wbr>（新しい<wbr>タブで<wbr>"
+"開きます）<wbr></span> ↗</a>"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:218-15
 msgid "Warped Kart Racers for iOS"
@@ -392,7 +398,7 @@ msgstr ""
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:228-15
 msgctxt "index.html+main.section.div.div.a.div.div:189-12"
 msgid "View project ↗"
-msgstr "プロジェクトを見る ↗"
+msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:235-15
 msgctxt "index.html+main.section.div.div.a.div.img:196-12[alt]"
@@ -428,7 +434,7 @@ msgstr ""
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:245-15
 msgctxt "index.html+main.section.div.div.a.div.div:206-12"
 msgid "View project ↗"
-msgstr "プロジェクトを見る ↗"
+msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:253-15
 msgid ""
@@ -460,7 +466,7 @@ msgstr ""
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:262-15
 msgctxt "index.html+main.section.div.div.a.div.div:223-12"
 msgid "View case study →"
-msgstr "ケーススタディを見る →"
+msgstr "ケーススタディを<wbr>見る<wbr> →"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:269-15
 msgid "Information Architecture sitemap for a skincare website"
@@ -476,7 +482,7 @@ msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:276-15
 msgid "Skincare Website Architecture"
-msgstr "スキンケアウェブサイトのアーキテクチャ"
+msgstr "スキンケアウェブサイトの<wbr>アーキテクチャ"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.p:277-15
 msgid ""
@@ -490,7 +496,7 @@ msgstr ""
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:278-15
 msgctxt "index.html+main.section.div.div.a.div.div:239-12"
 msgid "View case study →"
-msgstr "ケーススタディを見る →"
+msgstr "ケーススタディを<wbr>見る<wbr> →"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:285-15
 msgid "Lego Serious Play workshop at Spitalfields City Farm"
@@ -519,19 +525,19 @@ msgstr ""
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:294-15
 msgctxt "index.html+main.section.div.div.a.div.div:255-12"
 msgid "View case study →"
-msgstr "ケーススタディを見る →"
+msgstr "ケーススタディを<wbr>見る<wbr> →"
 
 #: index.html%2Bhtml.body.main.section.div.div:300-9
 msgid "View all work →"
-msgstr "すべての作品を見る →"
+msgstr "すべての<wbr>作品を<wbr>見る<wbr> →"
 
 #: index.html%2Bhtml.body.main.div.div.h2:309-9
 msgid "Let's create your<br>next big idea."
-msgstr "次の大きなアイデアを、<br>一緒にかたちにしましょう。"
+msgstr "次の<wbr>大きな<wbr>アイデアを、<wbr><br>一緒にかたちに<wbr>しましょう。"
 
 #: index.html%2Bhtml.body.main.div.div:309-76
 msgid "Schedule a call →"
-msgstr "オンライン面談を予約する →"
+msgstr "オンライン面談を<wbr>予約する<wbr> →"
 
 #: index.html%2Bhtml.body.footer.div.nav[aria-label]:318-7
 msgid "Footer"

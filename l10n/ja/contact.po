@@ -30,7 +30,7 @@ msgstr ""
 
 #: contact.html%2Bhtml.body.div:18-3
 msgid "Skip to main content"
-msgstr "メインコンテンツへスキップ"
+msgstr "メインコンテンツへ<wbr>スキップ"
 
 #: contact.html%2Bhtml.body.nav[aria-label]:20-3
 msgid "Main"
@@ -78,7 +78,7 @@ msgstr "ナビゲーションメニューを閉じる"
 
 #: contact.html%2Bhtml.body.main.section.div.h1:43-9
 msgid "Have an idea?<br>Let's connect."
-msgstr "アイデアをお持ちですか？<br>お気軽にご連絡ください。"
+msgstr "アイデアを<wbr>お持ちですか？<wbr><br>お気軽に<wbr>ご連絡ください。"
 
 #: contact.html%2Bhtml.body.main.section.div.p:44-9
 msgid ""
@@ -86,8 +86,8 @@ msgid ""
 "help support your project, team, or business goals."
 msgstr ""
 "UXデザインと<wbr>ユーザーリサーチの<wbr>経験を、<wbr>プロジェクトや<wbr>"
-"チーム、<wbr>ビジネスの<wbr>目標達成に<wbr>どう<wbr>活かせるか、<wbr>ぜ"
-"ひ<wbr>お話しできればうれしいです。"
+"チーム、<wbr><span class=\"jp-keep\">ビジネスの<wbr>目標達成に<wbr>どう<wbr>"
+"活かせるか、<wbr>ぜひお話しできればうれしいです。</span>"
 
 #: contact.html%2Bhtml.body.main.section.div.p:45-9
 msgid "Feel free to get in touch to start a conversation."
@@ -95,19 +95,19 @@ msgstr "まずは<wbr>お気軽に<wbr>ご連絡ください。"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.h2:57-15
 msgid "Schedule a call"
-msgstr "オンライン面談を予約する"
+msgstr "オンライン面談を<wbr>予約する"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.p:58-15
 msgid ""
 "Book a free 30-minute consultation via Calendly. I'll reply to booking "
 "requests within 12 hours."
 msgstr ""
-"Calendlyから30分の無料相談をご予約いただけます。予約リクエストには12時間以内"
-"に返信いたします。"
+"Calendlyから<wbr>30分の<wbr>無料相談を<wbr>ご予約いただけます。<wbr>予約"
+"リクエストには<wbr>12時間以内に<wbr>返信いたします。"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.div:58-114
 msgid "Book a meeting →"
-msgstr "無料相談をを予約する →"
+msgstr "無料相談をを<wbr>予約する<wbr> →"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.h2:63-15
 msgid "Find me online"
@@ -118,8 +118,8 @@ msgid ""
 "Connect with me on LinkedIn or see my graphic design and illustration work "
 "on ArtStation."
 msgstr ""
-"LinkedInのプロフィールもぜひご覧ください。グラフィックデザインやイラストの作"
-"品は、ArtStationで公開しています。"
+"LinkedInの<wbr>プロフィールも<wbr>ぜひご覧ください。<wbr>グラフィックデザイン"
+"や<wbr>イラストの<wbr>作品は、<wbr>ArtStationで<wbr>公開しています。"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.div:65-15
 msgid ""
@@ -155,17 +155,17 @@ msgstr ""
 "stroke-width=\"1.5\"><path d=\"M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 "
 "002-2V8z\" /><polyline points=\"14 2 14 8 20 8\" /><line x1=\"16\" y1=\"13\" "
 "x2=\"8\" y2=\"13\" /><line x1=\"16\" y1=\"17\" x2=\"8\" y2=\"17\" /></svg>履"
-"歴書をダウンロード</a>"
+"歴書を<wbr>ダウンロード</a>"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.h2:85-13
 msgid "Send a message"
-msgstr "メッセージを送信する"
+msgstr "メッセージを<wbr>送信する"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.p:86-13
 msgid "Prefer to write? Send me a message and I'll reply within 12 hours."
 msgstr ""
-"メッセージでのご連絡をご希望の場合は、こちらのフォームからお送りください。12"
-"時間以内に返信いたします。"
+"メッセージでの<wbr>ご連絡を<wbr>ご希望の<wbr>場合は、<wbr>こちらの<wbr>"
+"フォームから<wbr>お送りください。<wbr>12時間以内に<wbr>返信いたします。"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.form.input[value]:88-15
 msgid "0bf2b426-7b29-4762-b055-c6d1f517f14d"
@@ -185,7 +185,7 @@ msgstr "お名前"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.form.div:92-39
 msgid "Please enter your name."
-msgstr "お名前を入力してください。"
+msgstr "お名前を<wbr>入力してください。"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:97-17
 msgid "Email"
@@ -197,7 +197,7 @@ msgstr ""
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.form.div:97-41
 msgid "Please enter a valid email address."
-msgstr "有効なメールアドレスを入力してください。"
+msgstr "有効な<wbr>メールアドレスを<wbr>入力してください。"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:102-17
 msgid "Subject"
@@ -209,7 +209,7 @@ msgstr "例：プロジェクトのご相談"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.form.div:102-45
 msgid "Please enter a subject."
-msgstr "件名を入力してください。"
+msgstr "件名を<wbr>入力してください。"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:107-17
 msgid "Message"
@@ -221,7 +221,7 @@ msgstr "プロジェクトについてお聞かせください"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.form.div:107-45
 msgid "Please enter a message."
-msgstr "メッセージを入力してください。"
+msgstr "メッセージを<wbr>入力してください。"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.form.button:112-15
 msgid "Send message →"
@@ -231,8 +231,8 @@ msgstr "メッセージを送信 →"
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.p:117-15
 msgid "Please tick the \"I'm not a robot\" box before sending."
 msgstr ""
-"送信する前に、ロボットではないことの確認（チェックボックス）を完了してくださ"
-"い。"
+"送信する<wbr>前に、<wbr>ロボットではない<wbr>ことの<wbr>確認<wbr>（"
+"チェックボックス）を<wbr>完了してください。"
 
 #. Button text while the message is being sent.
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.p:118-15
@@ -242,27 +242,27 @@ msgstr "送信中…"
 #. Button text after sending. {n} is replaced by the seconds left (30 down to 1). Keep {n} exactly as it is.
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.p:119-15
 msgid "Send another in {n}s"
-msgstr "{n}秒後に別のものを送る"
+msgstr "{n}秒後に<wbr>別の<wbr>ものを<wbr>送る"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.p:120-15
 msgid "✓ Message sent! I'll reply within 12 hours."
-msgstr "✓ メッセージが送信されました！12時間以内に返信いたします。"
+msgstr "✓ メッセージが<wbr>送信されました！<wbr>12時間以内に<wbr>返信いたします。"
 
 #. Shown if sending fails. Do not change the email address.
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.p:121-15
 msgid ""
 "Something went wrong — please email me directly at ericasaffron@outlook.com"
 msgstr ""
-"何らかの問題が発生しました。お手数ですが、ericasaffron@outlook.comまで直接"
-"メールでご連絡ください。"
+"何らかの<wbr>問題が<wbr>発生しました。<wbr>お手数ですが、<wbr>"
+"ericasaffron@outlook.comまで<wbr>直接メールで<wbr>ご連絡ください。"
 
 #: contact.html%2Bhtml.body.main.div.div.h2:131-9
 msgid "Let's create your<br>next big idea."
-msgstr "次の大きなアイデアを、<br>一緒にかたちにしましょう。"
+msgstr "次の<wbr>大きな<wbr>アイデアを、<wbr><br>一緒にかたちに<wbr>しましょう。"
 
 #: contact.html%2Bhtml.body.main.div.div:131-76
 msgid "Schedule a call →"
-msgstr "オンライン面談を予約する →"
+msgstr "オンライン面談を<wbr>予約する<wbr> →"
 
 #: contact.html%2Bhtml.body.footer.div.nav[aria-label]:140-7
 msgid "Footer"

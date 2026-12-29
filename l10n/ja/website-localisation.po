@@ -32,7 +32,7 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.div:121-3
 msgid "Skip to main content"
-msgstr "メインコンテンツへスキップ"
+msgstr "メインコンテンツへ<wbr>スキップ"
 
 #: website-localisation.html%2Bhtml.body.nav[aria-label]:123-3
 msgid "Main"
@@ -85,7 +85,7 @@ msgstr "ナビゲーションメニューを閉じる"
 
 #: website-localisation.html%2Bhtml.body.main.div:144-3
 msgid "All case studies"
-msgstr "すべてのケーススタディ"
+msgstr "すべての<wbr>ケーススタディ"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div:148-9
 msgid ""
@@ -98,7 +98,7 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.h1:154-9
 msgid "Japanese Localisation: This Website"
-msgstr "ポートフォリオサイトの日本語ローカライズ"
+msgstr "ポートフォリオサイトの<wbr>日本語ローカライズ"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.p:155-9
 msgid ""
@@ -144,8 +144,9 @@ msgid ""
 "<span class=\"meta-label\">Tools</span><span class=\"meta-value\">OmegaT, "
 "Google Cloud Translation API, Translate Toolkit, Claude</span>"
 msgstr ""
-"<span class=\"meta-label\">ツール</span><span class=\"meta-value\">OmegaT、"
-"Google Cloud Translation API、Translate Toolkit、Claude</span>"
+"<span class=\"meta-label\">ツール</span><span class=\"meta-value\">OmegaT"
+"、<wbr>Google Cloud Translation API、<wbr>Translate Toolkit、<wbr>Claude</"
+"span>"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div:164-9
 msgid ""
@@ -169,12 +170,14 @@ msgid ""
 "for translation, and the Japanese pages are generated from the source and "
 "the translations."
 msgstr ""
-"これまで、ポートフォリオは英語版しかありませんでした。日本でも就労資格がある"
-"ため、日本の企業にも実績を読んでもらえるよう、日本語版をつくりたいと考えまし"
-"た。ページごとに手作業で翻訳して2つの版を別々に管理するのではなく、実際の製品"
-"と同じようにローカライズしました。英語のページだけを原文として管理し、"
-"テキストを抽出して翻訳したうえで、日本語のページは原文と翻訳から自動で生成す"
-"る仕組みです。"
+"これまで、<wbr>ポートフォリオは<wbr>英語版しか<wbr>ありませんでした。<wbr>日"
+"本でも<wbr>就労資格が<wbr>ある<wbr>ため、<wbr>日本の<wbr>企業にも<wbr>実績"
+"を<wbr>読んでもらえるよう、<wbr>日本語版を<wbr>つくりたいと<wbr>考えました"
+"。<wbr>ページごとに<wbr>手作業で<wbr>翻訳して<wbr>2つの<wbr>版を<wbr>別々"
+"に<wbr>管理するのではなく、<wbr>実際の<wbr>製品と<wbr>同じように<wbr>"
+"ローカライズしました。<wbr>英語の<wbr>ページだけを<wbr>原文と<wbr>して<wbr>管"
+"理し、<wbr>テキストを<wbr>抽出して<wbr>翻訳したうえで、<wbr>日本語の<wbr>"
+"ページは<wbr>原文と<wbr>翻訳から<wbr>自動で<wbr>生成する<wbr>仕組みです。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:174-7
 msgid ""
@@ -182,8 +185,9 @@ msgid ""
 "Japanese, not as a translation, for recruiters, hiring managers and design "
 "teams."
 msgstr ""
-"目指したのは、採用担当者やマネージャー、デザイナーが違和感なく読める、最初か"
-"ら日本語で書かれたようなサイトです。"
+"目指したのは、<wbr>採用担当者や<wbr>マネージャー、<wbr>デザイナーが<wbr>違和"
+"感なく<wbr>読める、<wbr>最初から<wbr>日本語で<wbr>書かれたような<wbr>サイトで"
+"す。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:176-27
 msgid "Pages"
@@ -195,7 +199,7 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:176-93
 msgid "Localised from one English source"
-msgstr "英語の原文からローカライズ"
+msgstr "英語の<wbr>原文から<wbr>ローカライズ"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:177-27
 msgid "Source words"
@@ -219,7 +223,7 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:178-97
 msgid "Terms fixed before translating"
-msgstr "翻訳前に確定した用語"
+msgstr "翻訳前に<wbr>確定した<wbr>用語"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:179-27
 msgid "Style rules"
@@ -231,7 +235,7 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:179-100
 msgid "Decided up front"
-msgstr "翻訳前に決めたルール"
+msgstr "翻訳前に<wbr>決めた<wbr>ルール"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h2:184-7
 msgid "Workflow"
@@ -242,8 +246,9 @@ msgid ""
 "The workflow follows standard localisation practice, so it would scale to "
 "more languages or a larger site."
 msgstr ""
-"このワークフローは標準的なローカライズの手順に沿っているため、対応言語が増え"
-"たり、サイトの規模が大きくなったりしても応用できます。"
+"この<wbr>ワークフローは<wbr>標準的な<wbr>ローカライズの<wbr>手順に<wbr>沿って"
+"いる<wbr>ため、<wbr>対応言語が<wbr>増えたり、<wbr>サイトの<wbr>規模が<wbr>大"
+"きくなったりしても<wbr>応用できます。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:187-34
 msgid "1. Extract"
@@ -253,7 +258,9 @@ msgstr "1. 抽出"
 msgid ""
 "Every translatable string is pulled from the English HTML into translation "
 "files"
-msgstr "英語のHTMLから、翻訳が必要な文字列をすべて翻訳ファイルに取り出します。"
+msgstr ""
+"英語の<wbr>HTMLから、<wbr>翻訳が<wbr>必要な<wbr>文字列を<wbr>すべて<wbr>翻訳"
+"ファイルに<wbr>取り出します。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:188-34
 msgid "2. Translate"
@@ -263,7 +270,9 @@ msgstr "2. 翻訳"
 msgid ""
 "Google's machine translation inside OmegaT, a CAT tool, with the glossary "
 "loaded"
-msgstr "CATツールのOmegaTで、用語集を読み込んだ状態でGoogleの機械翻訳を使用。"
+msgstr ""
+"CATツールの<wbr>OmegaTで、<wbr>用語集を<wbr>読み込んだ<wbr>状態で<wbr>Google"
+"の<wbr>機械翻訳を<wbr>使用。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:189-34
 msgid "3. Post-edit"
@@ -271,7 +280,9 @@ msgstr "3. ポストエディット"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:189-83
 msgid "Every segment reviewed and rewritten against the style guide"
-msgstr "スタイルガイドに沿って、すべてのセグメントを見直し・修正。"
+msgstr ""
+"スタイルガイドに<wbr>沿って、<wbr>すべての<wbr>セグメントを<wbr>見直し・修正"
+"。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:190-34
 msgid "4. Build"
@@ -279,11 +290,11 @@ msgstr "4. 生成"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:190-79
 msgid "Japanese pages generated, then checked in the browser"
-msgstr "日本語ページを生成し、ブラウザで表示を確認。"
+msgstr "日本語ページを<wbr>生成し、<wbr>ブラウザで<wbr>表示を<wbr>確認。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h3:192-7
 msgid "Machine translation through the Google API"
-msgstr "Google APIによる機械翻訳"
+msgstr "Google APIに<wbr>よる<wbr>機械翻訳"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:193-7
 msgid ""
@@ -293,11 +304,14 @@ msgid ""
 "terms for that sentence; I insert it with a shortcut and post-edit from "
 "there. The whole site fits well within the API's free monthly allowance."
 msgstr ""
-"自分のAPIキーを使って、OmegaTをGoogleのCloud Translation APIに接続しました。"
-"キーは翻訳以外に使えないよう制限しています。セグメントを開くたびに、OmegaTが"
-"Googleの翻訳候補を取得し、その文に該当する用語集の用語と並べて表示します。"
-"ショートカットで候補を挿入し、そこからポストエディットしていきます。サイト全"
-"体を翻訳しても、APIの毎月の無料枠に十分収まります。"
+"自分の<wbr>APIキーを<wbr>使って、<wbr>OmegaTを<wbr>Googleの<wbr>Cloud "
+"Translation APIに<wbr>接続しました。<wbr>キーは<wbr>翻訳以外に<wbr>使えないよ"
+"う<wbr>制限しています。<wbr>セグメントを<wbr>開く<wbr>たびに、<wbr>OmegaT"
+"が<wbr>Googleの<wbr>翻訳候補を<wbr>取得し、<wbr>その<wbr>文に<wbr>該当す"
+"る<wbr>用語集の<wbr>用語と<wbr>並べて<wbr>表示します。<wbr>ショートカット"
+"で<wbr>候補を<wbr>挿入し、<wbr>そこから<wbr>ポストエディットしていきます"
+"。<wbr>サイト全体を<wbr>翻訳しても、<wbr>APIの<wbr>毎月の<wbr>無料枠に<wbr>十"
+"分収まります。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:194-7
 msgid ""
@@ -305,9 +319,10 @@ msgid ""
 "translation and flags only the new or changed text, so the two languages "
 "never drift apart."
 msgstr ""
-"英語のページを更新したときは、もう一度抽出すれば既存の翻訳はそのまま残り、新"
-"しく追加・変更された部分だけに印が付きます。そのため、英語版と日本語版の内容"
-"がずれることはありません。"
+"英語の<wbr>ページを<wbr>更新した<wbr>ときは、<wbr>もう<wbr>一度<wbr>抽出すれ"
+"ば<wbr>既存の<wbr>翻訳は<wbr>そのまま<wbr>残り、<wbr>新しく<wbr>追加・<wbr>変"
+"更された<wbr>部分だけに<wbr>印が<wbr>付きます。<wbr>その<wbr>ため、<wbr>英語"
+"版と<wbr>日本語版の<wbr>内容が<wbr>ずれる<wbr>ことは<wbr>ありません。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:195-7
 msgid ""
@@ -319,13 +334,17 @@ msgid ""
 "HTML, so the site didn't need a framework or a content management system "
 "just to support a second language."
 msgstr ""
-"このワークフローは、無料のオープンソースのローカライズツール「Translate "
-"Toolkit」をもとに作りました。選んだ理由は3つあります。1つ目は、HTMLとPO"
-"ファイルを相互に変換できることです。POは、OmegaTなどのCATツールがそのまま読み"
-"込める標準的な形式です。2つ目は、英語のページを更新しても、新しいテキストだけ"
-"を既存のファイルに取り込み、翻訳済みの部分には手を加えないことです。3つ目は、"
-"HTMLのまま扱えるため、2つ目の言語に対応するためだけにフレームワークやCMSを導"
-"入する必要がなかったことです。"
+"この<wbr>ワークフローは、<wbr>無料の<wbr>オープンソースの<wbr>"
+"ローカライズツール<wbr>「Translate Toolkit」を<wbr>もとに<wbr>作りました"
+"。<wbr>選んだ<wbr>理由は<wbr>3つあります。<wbr>1つ目は、<wbr>HTMLと<wbr>PO"
+"ファイルを<wbr>相互に<wbr>変換できる<wbr>ことです。<wbr>POは、<wbr>OmegaTなど"
+"の<wbr>CATツールが<wbr>そのまま<wbr>読み込める<wbr>標準的な<wbr>形式です"
+"。<wbr>2つ目は、<wbr>英語の<wbr>ページを<wbr>更新しても、<wbr>新しい<wbr>"
+"テキストだけを<wbr>既存の<wbr>ファイルに<wbr>取り込み、<wbr>翻訳済みの<wbr>部"
+"分には<wbr>手を<wbr>加えない<wbr>ことです。<wbr>3つ目は、<wbr>HTMLの<wbr>ま"
+"ま<wbr>扱える<wbr>ため、<wbr>2つ目の<wbr>言語に<wbr>対応する<wbr>ためだけ"
+"に<wbr>フレームワークや<wbr>CMSを<wbr>導入する<wbr>必要が<wbr>なかった<wbr>こ"
+"とです。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:196-7
 msgid ""
@@ -333,13 +352,14 @@ msgid ""
 "defined the workflow, the style guide and every translation decision, and I "
 "post-edited every segment myself."
 msgstr ""
-"抽出と生成のスクリプトは、AIコーディングアシスタントのClaudeと一緒に作成しま"
-"した。ワークフローやスタイルガイド、翻訳の判断はすべて自分で決め、各"
-"セグメントのポストエディットも自分で行いました。"
+"抽出と<wbr>生成の<wbr>スクリプトは、<wbr>AIコーディングアシスタントの<wbr>"
+"Claudeと<wbr>一緒に<wbr>作成しました。<wbr>ワークフローや<wbr>スタイルガイド"
+"、<wbr>翻訳の<wbr>判断は<wbr>すべて<wbr>自分で<wbr>決め、<wbr>各セグメント"
+"の<wbr>ポストエディットも<wbr>自分で<wbr>行いました。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h2:200-7
 msgid "Preparing the site"
-msgstr "翻訳に向けたサイトの準備"
+msgstr "翻訳に<wbr>向けた<wbr>サイトの<wbr>準備"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:201-7
 msgid ""
@@ -347,9 +367,10 @@ msgid ""
 "language. This step, internationalisation, uncovered text that a translator "
 "would never have seen."
 msgstr ""
-"翻訳を始める前に、まずサイト自体をほかの言語に対応できる状態にする必要があり"
-"ました。この段階（国際化）で、普通の翻訳作業では見落とされてしまうテキストが"
-"見つかりました。"
+"翻訳を<wbr>始める<wbr>前に、<wbr>まず<wbr>サイト自体を<wbr>ほかの<wbr>言語"
+"に<wbr>対応できる<wbr>状態に<wbr>する<wbr>必要が<wbr>ありました。<wbr>こ"
+"の<wbr>段階<wbr>（国際化）で、<wbr>普通の<wbr>翻訳作業では<wbr>見落と<wbr>さ"
+"れてしまう<wbr>テキストが<wbr>見つかりました。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:203-34
 msgid "Hidden text"
@@ -360,8 +381,8 @@ msgid ""
 "Form messages and menu labels moved out of JavaScript so they could be "
 "translated"
 msgstr ""
-"フォームのメッセージやメニューのラベルをJavaScriptから分離し、翻訳できるよう"
-"にしました。"
+"フォームの<wbr>メッセージや<wbr>メニューの<wbr>ラベルを<wbr>JavaScriptか"
+"ら<wbr>分離し、<wbr>翻訳できるようにしました。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:204-34
 msgid "Accessibility"
@@ -369,7 +390,9 @@ msgstr "アクセシビリティ"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:204-84
 msgid "Screen-reader labels and placeholders included in the translation"
-msgstr "スクリーンリーダー用のラベルやプレースホルダーも翻訳の対象にしました。"
+msgstr ""
+"スクリーンリーダー用の<wbr>ラベルや<wbr>プレースホルダーも<wbr>翻訳の<wbr>対"
+"象に<wbr>しました。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:205-34
 msgid "Dates"
@@ -378,8 +401,8 @@ msgstr "日付"
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:205-76
 msgid "Blog dates follow the page language: 2026年12月21日"
 msgstr ""
-"ブログの日付がページの言語に合わせて表示されるようにしました（例：2026年12月"
-"21日）。"
+"ブログの<wbr>日付が<wbr>ページの<wbr>言語に<wbr>合わせて<wbr>表示されるように"
+"しました<wbr>（例：2026年12月21日）。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:206-34
 msgid "Typography"
@@ -387,11 +410,13 @@ msgstr "タイポグラフィ"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:206-81
 msgid "Japanese fonts, line-breaking rules and line height"
-msgstr "日本語フォント、改行ルール、行間を日本語向けに調整しました。"
+msgstr ""
+"日本語フォント、<wbr>改行ルール、<wbr>行間を<wbr>日本語向けに<wbr>調整しまし"
+"た。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div:209-9
 msgid "Finding what's missed"
-msgstr "見落としを見つける"
+msgstr "見落としを<wbr>見つける"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.p:210-9
 msgid ""
@@ -399,15 +424,16 @@ msgid ""
 "marked placeholder text. Anything still in plain English was hard-coded and "
 "would have stayed English on the Japanese site."
 msgstr ""
-"翻訳漏れを見つけるため、翻訳対象の文字列をすべて目印付きのダミーテキストに置"
-"き換えた「擬似ローカライズ版」のサイトをつくりました。それでも英語のまま表示"
-"される部分は、コードに直接書き込まれていて、翻訳ファイルに入っていない"
-"テキストです。そのままにしていたら、日本語版でも英語のまま残っていたところで"
-"した。"
+"翻訳漏れを<wbr>見つける<wbr>ため、<wbr>翻訳対象の<wbr>文字列を<wbr>すべ"
+"て<wbr>目印付きの<wbr>ダミーテキストに<wbr>置き換えた<wbr>「擬似ローカライズ"
+"版」の<wbr>サイトを<wbr>つくりました。<wbr>それでも<wbr>英語の<wbr>まま<wbr>"
+"表示される<wbr>部分は、<wbr>コードに<wbr>直接<wbr>書き込まれていて、<wbr>翻訳"
+"ファイルに<wbr>入っていない<wbr>テキストです。<wbr>そのままに<wbr>していたら"
+"、<wbr>日本語版でも<wbr>英語の<wbr>まま<wbr>残っていた<wbr>ところでした。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h2:215-7
 msgid "Style guide and glossary"
-msgstr "スタイルガイドと用語集"
+msgstr "スタイルガイドと<wbr>用語集"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:216-7
 msgid ""
@@ -415,8 +441,9 @@ msgid ""
 "could be post-edited against fixed rules instead of decided segment by "
 "segment."
 msgstr ""
-"重要なことは翻訳前に決めておいたので、セグメントごとにその都度判断するのでは"
-"なく、決めたルールに沿って機械翻訳をポストエディットできました。"
+"重要な<wbr>ことは<wbr>翻訳前に<wbr>決めて<wbr>おいたので、<wbr>セグメントごと"
+"に<wbr>その<wbr>都度判断するのではなく、<wbr>決めた<wbr>ルールに<wbr>沿っ"
+"て<wbr>機械翻訳を<wbr>ポストエディットできました。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:218-20
 msgid "Decision"
@@ -432,7 +459,7 @@ msgstr "文体"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:220-32
 msgid "Polite です/ます throughout"
-msgstr "全体を通してです・ます調"
+msgstr "全体を<wbr>通してです・ます調"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:221-15
 msgid "First person"
@@ -440,7 +467,7 @@ msgstr "一人称"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:221-36
 msgid "Left out where possible, as is natural in Japanese"
-msgstr "日本語として自然になるよう、できるだけ省略"
+msgstr "日本語と<wbr>して<wbr>自然に<wbr>なるよう、<wbr>できるだけ省略"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:222-15
 msgid "Job title"
@@ -456,7 +483,7 @@ msgstr "ゲーム名・プロジェクト名"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:223-47
 msgid "Kept in English, so recruiters can search for them"
-msgstr "採用担当者が検索できるよう、英語のまま表記"
+msgstr "採用担当者が<wbr>検索できるよう、<wbr>英語の<wbr>まま<wbr>表記"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:224-15
 msgid "Katakana compounds"
@@ -473,11 +500,12 @@ msgid ""
 "small distinctions: <span lang=\"ja\">カードソーティング</span> for the "
 "method and <span lang=\"ja\">カードソート</span> for a single session."
 msgstr ""
-"用語集には38の用語をまとめました。「<span lang=\"ja\">情報アーキテクチャ</"
-"span>」や「<span lang=\"ja\">参加型デザイン</span>」といった分野名のほか、手"
-"法を指す「<span lang=\"ja\">カードソーティング</span>」と1回のセッションを指"
-"す「<span lang=\"ja\">カードソート</span>」の使い分けのような、細かな違いも決"
-"めています。"
+"用語集には<wbr>38の<wbr>用語を<wbr>まとめました。<wbr>「<span lang=\"ja\">情"
+"報アーキテクチャ</span>」や<wbr>「<span lang=\"ja\">参加型デザイン</span>」"
+"と<wbr>いった<wbr>分野名の<wbr>ほか、<wbr>手法を<wbr>指す<wbr>「<span "
+"lang=\"ja\">カードソーティング</span>」と<wbr>1回の<wbr>セッションを<wbr>指"
+"す<wbr>「<span lang=\"ja\">カードソート</span>」の<wbr>使い分けのような"
+"、<wbr>細かな<wbr>違いも<wbr>決めています。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h2:231-7
 msgid "Post-editing"
@@ -491,11 +519,13 @@ msgid ""
 "Google's raw output from the v2 API; the right column is the post-edited "
 "version on the site."
 msgstr ""
-"機械翻訳でも意味は伝わりましたが、日本のサイトではまず使わないような表現にな"
-"っていることがよくありました。ポストエディットでは、誤りを直すことよりも、日"
-"本の読み手が自然だと感じる表現を選ぶことのほうが大切でした。中央の列はGoogle"
-"（v2 API）がそのまま出力した訳文、右の列はポストエディットしてサイトに掲載し"
-"た訳文です。"
+"機械翻訳でも<wbr>意味は<wbr>伝わりましたが、<wbr>日本の<wbr>サイトでは<wbr>ま"
+"ず<wbr>使わないような<wbr>表現に<wbr>なっている<wbr>ことが<wbr>よく<wbr>あり"
+"ました。<wbr>ポストエディットでは、<wbr>誤りを<wbr>直す<wbr>ことよりも、<wbr>"
+"日本の<wbr>読み手が<wbr>自然だと<wbr>感じる<wbr>表現を<wbr>選ぶことの<wbr>ほ"
+"うが<wbr>大切でした。<wbr>中央の<wbr>列は<wbr>Google<wbr>（v2 API）が<wbr>そ"
+"のまま<wbr>出力した<wbr>訳文、<wbr>右の<wbr>列は<wbr>ポストエディットし"
+"て<wbr>サイトに<wbr>掲載した<wbr>訳文です。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:234-20
 msgid "English"
@@ -503,7 +533,7 @@ msgstr "英語"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:234-36
 msgid "Google Translate (v2 API)"
-msgstr "Google翻訳（v2 API）"
+msgstr "Google翻訳<wbr>（v2 API）"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:234-70
 msgid "After post-editing"
@@ -559,15 +589,16 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div:245-9
 msgid "Why they changed"
-msgstr "修正した理由"
+msgstr "修正した<wbr>理由"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.ul.li:247-11
 msgid ""
 "\"Why choose me\" became a statement of strengths: asking the reader to "
 "choose you sounds pushy in Japanese."
 msgstr ""
-"「Why choose me」：日本語で「選んでください」と求めると押しつけがましく聞こえ"
-"るため、自分の強みを伝える見出しに変更"
+"「Why choose me」<wbr>：日本語で<wbr>「選んでください」と<wbr>求めると<wbr>押"
+"しつけが<wbr>ましく<wbr>聞こえる<wbr>ため、<wbr>自分の<wbr>強みを<wbr>伝え"
+"る<wbr>見出しに<wbr>変更"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.ul.li:248-11
 msgid ""
@@ -575,36 +606,39 @@ msgid ""
 "the contact page uses the standard <span lang=\"ja\">お気軽にご連絡ください</"
 "span>."
 msgstr ""
-"「<span lang=\"ja\">繋がりましょう</span>」：SNSのような印象になるため、定番"
-"の「<span lang=\"ja\">お気軽にご連絡ください</span>」に変更"
+"「<span lang=\"ja\">繋がりましょう</span>」：SNSのような<wbr>印象に<wbr>な"
+"る<wbr>ため、<wbr>定番の<wbr>「<span lang=\"ja\">お気軽に<wbr>ご連絡くださ"
+"い</span>」に<wbr>変更"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.ul.li:249-11
 msgid ""
 "<span lang=\"ja\">電話</span> means a phone call, but the booking is a video "
 "call, so it became <span lang=\"ja\">オンライン面談</span>."
 msgstr ""
-"「<span lang=\"ja\">電話</span>」：音声通話を思い浮かべるが、実際の予約は"
-"ビデオ通話のため「<span lang=\"ja\">オンライン面談</span>」に変更"
+"「<span lang=\"ja\">電話</span>」<wbr>：音声通話を<wbr>思い浮かべるが、<wbr>"
+"実際の<wbr>予約は<wbr>ビデオ通話の<wbr>ため<wbr>「<span lang=\"ja\">"
+"オンライン面談</span>」に<wbr>変更"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.ul.li:250-11
 msgid ""
 "<span lang=\"ja\">主題</span> is the theme of a novel; on a form, the "
 "subject line is <span lang=\"ja\">件名</span>."
 msgstr ""
-"「<span lang=\"ja\">主題</span>」：小説のテーマのような意味になるため、"
-"フォームの件名欄は「<span lang=\"ja\">件名</span>」に変更"
+"「<span lang=\"ja\">主題</span>」<wbr>：小説の<wbr>テーマのような<wbr>意味"
+"に<wbr>なる<wbr>ため、<wbr>フォームの<wbr>件名欄は<wbr>「<span lang=\"ja\">件"
+"名</span>」に<wbr>変更"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h2:256-7
 msgid "Beyond translation"
-msgstr "翻訳以外の工夫"
+msgstr "翻訳以外の<wbr>工夫"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:257-7
 msgid "Some changes were about the design, not the words."
-msgstr "言葉ではなく、デザインを変えた部分もあります。"
+msgstr "言葉ではなく、<wbr>デザインを<wbr>変えた<wbr>部分も<wbr>あります。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h3:258-7
 msgid "Leading with the message, not the name"
-msgstr "名前ではなく、メッセージを前面に出す"
+msgstr "名前ではなく、<wbr>メッセージを<wbr>前面に<wbr>出す"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:259-7
 msgid ""
@@ -613,14 +647,17 @@ msgid ""
 "like a signature, so on the Japanese site the name is a third of the size "
 "and <span lang=\"ja\">迷わず使える体験をつくる。</span> is the headline."
 msgstr ""
-"英語版のトップページでは、まず名前がとても大きな文字で表示されます。日本の"
-"ポートフォリオサイトでは、キャッチコピーを大きく見せ、名前は署名のように小さ"
-"く添えることが多くあります。そのため日本語版では名前を3分の1の大きさにし、"
-"「<span lang=\"ja\">迷わず使える体験をつくる。</span>」を見出しにしました。"
+"英語版の<wbr>トップページでは、<wbr>まず<wbr>名前が<wbr>とても<wbr>大き"
+"な<wbr>文字で<wbr>表示されます。<wbr>日本の<wbr>ポートフォリオサイトでは"
+"、<wbr>キャッチコピーを<wbr>大きく<wbr>見せ、<wbr>名前は<wbr>署名のよう"
+"に<wbr>小さく<wbr>添える<wbr>ことが<wbr>多く<wbr>あります。<wbr>その<wbr>ため"
+"日本語版では<wbr>名前を<wbr>3分の<wbr>1の<wbr>大きさにし、<wbr>「<span "
+"lang=\"ja\">迷わず<wbr>使える<wbr>体験を<wbr>つくる。</span>」を<wbr>見出し"
+"に<wbr>しました。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h3:260-7
 msgid "Rewriting, not translating"
-msgstr "翻訳ではなく、書き直す"
+msgstr "翻訳ではなく、<wbr>書き直す"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:261-7
 msgid ""
@@ -629,14 +666,15 @@ msgid ""
 "user-centred view, rather than listing qualifications that already appear "
 "further down the page."
 msgstr ""
-"ファーストビューの紹介文は正確に翻訳できていましたが、まるで履歴書のような文"
-"章でした。ページの下の方にすでに書いてある資格を並べるのではなく、ゲームで育"
-"んだ遊び心やユーザー視点といった、自分の経歴ならではの強みを軸に書き直しまし"
-"た。"
+"ファーストビューの<wbr>紹介文は<wbr>正確に<wbr>翻訳できていましたが、<wbr>ま"
+"るで<wbr>履歴書のような<wbr>文章でした。<wbr>ページの<wbr>下の<wbr>方に<wbr>"
+"すでに<wbr>書いてある<wbr>資格を<wbr>並べるのではなく、<wbr>ゲームで<wbr>育ん"
+"だ<wbr>遊び心や<wbr>ユーザー視点と<wbr>いった、<wbr>自分の<wbr>経歴ならでは"
+"の<wbr>強みを<wbr>軸に<wbr>書き直しました。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:263-20
 msgid "Post-edited translation"
-msgstr "ポストエディット後の翻訳"
+msgstr "ポストエディット後の<wbr>翻訳"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:263-52
 msgid "Rewritten"
@@ -657,7 +695,7 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h3:268-7
 msgid "Layout and forms"
-msgstr "レイアウトとフォーム"
+msgstr "レイアウトと<wbr>フォーム"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:269-7
 msgid ""
@@ -668,12 +706,16 @@ msgid ""
 "subject (<span lang=\"ja\">例：プロジェクトのご相談</span>), and its captcha "
 "always appears in Japanese, whatever language the visitor's browser uses."
 msgstr ""
-"全角の日本語は英字よりも幅を取るため、英語では1行に収まっていた見出しが、日本"
-"語では最後の1文字だけ次の行に送られてしまうことがありました。そこで、日本語の"
-"見出しは少し小さめの文字サイズにしています。お問い合わせフォームは日本語の"
-"フォームでよく使われる形に合わせ、<span lang=\"ja\">お名前</span>という項目名"
-"や件名の入力例（<span lang=\"ja\">プロジェクトのご相談</span>）を入れました。"
-"また、CAPTCHAは訪問者のブラウザの言語に関係なく、常に日本語で表示されます。"
+"全角の<wbr>日本語は<wbr>英字よりも<wbr>幅を<wbr>取る<wbr>ため、<wbr>英語で"
+"は<wbr>1行に<wbr>収まっていた<wbr>見出しが、<wbr>日本語では<wbr>最後の<wbr>1"
+"文字だけ次の<wbr>行に<wbr>送られてしまう<wbr>ことがありました。<wbr>そこで"
+"、<wbr>日本語の<wbr>見出しは<wbr>少し<wbr>小さめの<wbr>文字サイズに<wbr>して"
+"います。<wbr>お問い合わせフォームは<wbr>日本語の<wbr>フォームで<wbr>よく<wbr>"
+"使われる<wbr>形に<wbr>合わせ、<wbr><span lang=\"ja\">お名前</span>と<wbr>い"
+"う<wbr>項目名や<wbr>件名の<wbr>入力例<wbr>（<span lang=\"ja\">プロジェクト"
+"の<wbr>ご相談</span>）を<wbr>入れました。<wbr>また、<wbr>CAPTCHAは<wbr>訪問者"
+"の<wbr>ブラウザの<wbr>言語に<wbr>関係なく、<wbr>常に<wbr>日本語で<wbr>表示さ"
+"れます。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h2:273-7
 msgid "Quality checks"
@@ -704,20 +746,23 @@ msgid ""
 "added a step to the extract script that removes them from the translation "
 "files."
 msgstr ""
-"同じブラウザでの確認で、このページの比較表の英語の列が日本語で埋まっているこ"
-"ともわかりました。OmegaTが他のページの同じ表現を認識し、その訳を再利用してい"
-"たためです。そこで、HTMLでこれらのセルに「翻訳しない」という目印を付けました"
-"。さらに、Translate Toolkitがセクション内ではこの目印を無視することがわかった"
-"ため、目印の付いたテキストを翻訳ファイルから取り除く処理を抽出スクリプトに追"
-"加しました。"
+"同じ<wbr>ブラウザでの<wbr>確認で、<wbr>この<wbr>ページの<wbr>比較表の<wbr>英"
+"語の<wbr>列が<wbr>日本語で<wbr>埋まっている<wbr>ことも<wbr>わかりました"
+"。<wbr>OmegaTが<wbr>他の<wbr>ページの<wbr>同じ<wbr>表現を<wbr>認識し、<wbr>そ"
+"の<wbr>訳を<wbr>再利用していた<wbr>ためです。<wbr>そこで、<wbr>HTMLで<wbr>こ"
+"れらの<wbr>セルに<wbr>「翻訳しない」と<wbr>いう<wbr>目印を<wbr>付けました"
+"。<wbr>さらに、<wbr>Translate Toolkitが<wbr>セクション内では<wbr>この<wbr>目"
+"印を<wbr>無視する<wbr>ことが<wbr>わかった<wbr>ため、<wbr>目印の<wbr>付い"
+"た<wbr>テキストを<wbr>翻訳ファイルから<wbr>取り除く<wbr>処理を<wbr>抽出"
+"スクリプトに<wbr>追加しました。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h2:279-7
 msgid "What I learned"
-msgstr "学んだこと"
+msgstr "学んだ<wbr>こと"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:282-11
 msgid "On machine translation's real weakness"
-msgstr "機械翻訳の本当の弱点"
+msgstr "機械翻訳の<wbr>本当の<wbr>弱点"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.p:283-11
 msgid ""
@@ -727,16 +772,18 @@ msgid ""
 "\"Let's connect\". Post-editing was mostly about recognising text that was "
 "correct but unnatural, and replacing it with what a Japanese reader expects."
 msgstr ""
-"機械翻訳が意味を取り違えることは、ほとんどありませんでした。苦手だったのは、"
-"むしろ日本のサイトで実際に使われる言い回しです。たとえば、フォームの件名欄に"
-"「件名」ではなく「主題」を使ったり、「Let's connect」をSNSのような印象を与え"
-"る「繋がりましょう」と訳したりしていました。ポストエディットの大半は、正しく"
-"ても不自然な文章に気づき、日本の読み手にとって自然な表現に置き換える作業でし"
-"た。"
+"機械翻訳が<wbr>意味を<wbr>取り違える<wbr>ことは、<wbr>ほとんど<wbr>ありません"
+"でした。<wbr>苦手だったのは、<wbr>むしろ<wbr>日本の<wbr>サイトで<wbr>実際"
+"に<wbr>使われる<wbr>言い回しです。<wbr>たとえば、<wbr>フォームの<wbr>件名欄"
+"に<wbr>「件名」ではなく<wbr>「主題」を<wbr>使ったり、<wbr>「Let's connect」"
+"を<wbr>SNSのような<wbr>印象を<wbr>与える<wbr>「繋がりましょう」と<wbr>訳した"
+"りしていました。<wbr>ポストエディットの<wbr>大半は、<wbr>正しくても<wbr>不自"
+"然な<wbr>文章に<wbr>気づき、<wbr>日本の<wbr>読み手に<wbr>とって<wbr>自然"
+"な<wbr>表現に<wbr>置き換える<wbr>作業でした。"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h2:289-7
 msgid "Skills demonstrated"
-msgstr "活かしたスキル"
+msgstr "活かした<wbr>スキル"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div:290-7
 msgid ""
@@ -748,19 +795,19 @@ msgid ""
 "tag\">Transcreation</span> <span class=\"skill-tag\">Localisation QA</span>"
 msgstr ""
 "<span class=\"skill-tag\">英日翻訳</span> <span class=\"skill-tag\">機械翻訳"
-"のポストエディット</span> <span class=\"skill-tag\">OmegaT</span> <span "
+"の<wbr>ポストエディット</span> <span class=\"skill-tag\">OmegaT</span> <span "
 "class=\"skill-tag\">スタイルガイド・用語集</span> <span class=\"skill-tag\">"
-"国際化</span> <span class=\"skill-tag\">ウェブサイトのローカライズ</span> "
-"<span class=\"skill-tag\">トランスクリエーション</span> <span class=\"skill-"
-"tag\">ローカライズQA</span>"
+"国際化</span> <span class=\"skill-tag\">ウェブサイトの<wbr>ローカライズ</"
+"span> <span class=\"skill-tag\">トランスクリエーション</span> <span "
+"class=\"skill-tag\">ローカライズQA</span>"
 
 #: website-localisation.html%2Bhtml.body.footer.div.div.h2:308-7
 msgid "Let's create your next big idea."
-msgstr "次の大きなアイデアを、一緒にかたちにしましょう。"
+msgstr "次の<wbr>大きな<wbr>アイデアを、<wbr>一緒にかたちに<wbr>しましょう。"
 
 #: website-localisation.html%2Bhtml.body.footer.div.div:308-43
 msgid "Schedule a call →"
-msgstr "オンライン面談を予約する →"
+msgstr "オンライン面談を<wbr>予約する<wbr> →"
 
 #: website-localisation.html%2Bhtml.body.footer.div.ul.li:312-7
 msgctxt "website-localisation.html+main.div.ul.li:170-6"

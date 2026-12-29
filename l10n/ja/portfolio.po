@@ -30,7 +30,7 @@ msgstr ""
 
 #: portfolio.html%2Bhtml.body.div:21-3
 msgid "Skip to main content"
-msgstr "メインコンテンツへスキップ"
+msgstr "メインコンテンツへ<wbr>スキップ"
 
 #: portfolio.html%2Bhtml.body.nav[aria-label]:23-3
 msgid "Main"
@@ -85,8 +85,8 @@ msgid ""
 "I've had the opportunity to collaborate with a range of amazing teams and "
 "projects. Here are some of the works I'm most proud of."
 msgstr ""
-"これまでに<wbr>携わった<wbr>プロジェクトの<wbr>中から、<wbr>特に<wbr>思い入れ"
-"の<wbr>ある<wbr>作品を<wbr>紹介します。"
+"これまでに<wbr>携わった<wbr>プロジェクトの<wbr>中から、<wbr><span class=\"jp-"
+"keep\">特に<wbr>思い入れの<wbr>ある<wbr>作品を<wbr>紹介します。</span>"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.button:56-11
 msgid "All"
@@ -149,7 +149,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:78-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:14-6"
 msgid "View project ↗"
-msgstr "プロジェクトを見る ↗"
+msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:84-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:20-6[alt]"
@@ -185,7 +185,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:93-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:29-6"
 msgid "View project ↗"
-msgstr "プロジェクトを見る ↗"
+msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.article.div.img[alt]:99-15
 msgctxt "portfolio.html+projectsGrid.article.div.img:35-6[alt]"
@@ -231,12 +231,13 @@ msgid ""
 "in new tab)</span> ↗</a>"
 msgstr ""
 "<a href=\"warped-kart-racers.html\" class=\"project-card__arrow project-"
-"card__main\">ケーススタディを見る<span class=\"visually-hidden\">：Warped "
-"Kart Racers（Apple Vision Pro版）</span> →</a><a href=\"https://"
-"livelystudio.com/insight-opinion-and-news/warped-kart-racer-avp/\" "
-"target=\"_blank\" rel=\"noopener\" class=\"project-card__arrow project-"
-"card__extra\">プロジェクトを見る<span class=\"visually-hidden\">：Livelyの"
-"ウェブサイトの記事（新しいタブで開きます）</span> ↗</a>"
+"card__main\">ケーススタディを<wbr>見る<wbr><span class=\"visually-hidden\">："
+"Warped Kart Racers<wbr>（Apple Vision Pro版）<wbr></span> →</a><a "
+"href=\"https://livelystudio.com/insight-opinion-and-news/warped-kart-racer-"
+"avp/\" target=\"_blank\" rel=\"noopener\" class=\"project-card__arrow "
+"project-card__extra\">プロジェクトを<wbr>見る<wbr><span class=\"visually-"
+"hidden\">：Livelyの<wbr>ウェブサイトの<wbr>記事<wbr>（新しい<wbr>タブで<wbr>"
+"開きます）<wbr></span> ↗</a>"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:115-15
 msgid "Warped Kart Racers for iOS"
@@ -267,7 +268,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:125-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:61-6"
 msgid "View project ↗"
-msgstr "プロジェクトを見る ↗"
+msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:131-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:67-6[alt]"
@@ -305,7 +306,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:141-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:77-6"
 msgid "View project ↗"
-msgstr "プロジェクトを見る ↗"
+msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:147-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:83-6[alt]"
@@ -336,7 +337,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:157-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:93-6"
 msgid "View case study →"
-msgstr "ケーススタディを見る →"
+msgstr "ケーススタディを<wbr>見る<wbr> →"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:163-15
 msgid "Information Architecture"
@@ -352,7 +353,7 @@ msgstr ""
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:170-15
 msgid "Information Architecture: Skincare Website"
-msgstr "スキンケアサイトの情報アーキテクチャ"
+msgstr "スキンケアサイトの<wbr>情報アーキテクチャ"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:171-15
 msgid ""
@@ -366,7 +367,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:172-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:108-6"
 msgid "View case study →"
-msgstr "ケーススタディを見る →"
+msgstr "ケーススタディを<wbr>見る<wbr> →"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:178-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:114-6[alt]"
@@ -397,7 +398,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:187-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:123-6"
 msgid "View case study →"
-msgstr "ケーススタディを見る →"
+msgstr "ケーススタディを<wbr>見る<wbr> →"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:193-15
 msgid "This site's homepage in English and Japanese side by side"
@@ -413,7 +414,7 @@ msgstr ""
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:201-15
 msgid "Japanese Localisation: This Website"
-msgstr "ポートフォリオサイトの日本語ローカライズ"
+msgstr "ポートフォリオサイトの<wbr>日本語ローカライズ"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:202-15
 msgid ""
@@ -428,7 +429,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:203-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:139-6"
 msgid "View case study →"
-msgstr "ケーススタディを見る →"
+msgstr "ケーススタディを<wbr>見る<wbr> →"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:209-15
 msgid "Skincare Routine app screenshots with Japanese captions"
@@ -442,7 +443,7 @@ msgstr "<span class=\"tag\">ローカライズ</span> <span class=\"tag\">日本
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:216-15
 msgid "Japanese Localisation: Skincare Routine App"
-msgstr "Skincare Routineアプリの日本語ローカライズ"
+msgstr "Skincare Routineアプリの<wbr>日本語ローカライズ"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:217-15
 msgid ""
@@ -455,7 +456,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:218-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:154-6"
 msgid "View case study →"
-msgstr "ケーススタディを見る →"
+msgstr "ケーススタディを<wbr>見る<wbr> →"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:224-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:160-6[alt]"
@@ -487,7 +488,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:233-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:169-6"
 msgid "View on ArtStation ↗"
-msgstr "ArtStationで作品を見る ↗"
+msgstr "ArtStationで<wbr>作品を<wbr>見る<wbr> ↗"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:239-15
 msgid "World Cities poster"
@@ -516,7 +517,7 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:248-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:184-6"
 msgid "View on ArtStation ↗"
-msgstr "ArtStationで作品を見る ↗"
+msgstr "ArtStationで<wbr>作品を<wbr>見る<wbr> ↗"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:254-15
 msgctxt "portfolio.html+projectsGrid.a.div.img:190-6[alt]"
@@ -547,15 +548,15 @@ msgstr ""
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:263-15
 msgctxt "portfolio.html+projectsGrid.a.div.div:199-6"
 msgid "View on ArtStation ↗"
-msgstr "ArtStationで作品を見る ↗"
+msgstr "ArtStationで<wbr>作品を<wbr>見る<wbr> ↗"
 
 #: portfolio.html%2Bhtml.body.main.div.div.h2:274-9
 msgid "Let's create your<br>next big idea."
-msgstr "次の大きなアイデアを、<br>一緒にかたちにしましょう。"
+msgstr "次の<wbr>大きな<wbr>アイデアを、<wbr><br>一緒にかたちに<wbr>しましょう。"
 
 #: portfolio.html%2Bhtml.body.main.div.div:274-76
 msgid "Schedule a call →"
-msgstr "オンライン面談を予約する →"
+msgstr "オンライン面談を<wbr>予約する<wbr> →"
 
 #: portfolio.html%2Bhtml.body.footer.div.nav[aria-label]:283-7
 msgid "Footer"
