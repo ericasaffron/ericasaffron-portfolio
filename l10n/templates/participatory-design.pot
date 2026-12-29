@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 12:51+0100\n"
+"POT-Creation-Date: 2026-12-29 19:50+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -26,122 +26,122 @@ msgid ""
 "City Farm using Lego Serious Play."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.div:154-3
+#: participatory-design.html%2Bhtml.body.div:153-3
 msgid "Skip to main content"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.nav[aria-label]:156-3
+#: participatory-design.html%2Bhtml.body.nav[aria-label]:155-3
 msgid "Main"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.nav.div.a[aria-label]:158-7
+#: participatory-design.html%2Bhtml.body.nav.div.a[aria-label]:157-7
 msgid "Erica Saffron home"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.nav.div.a.img[alt]:159-9
+#: participatory-design.html%2Bhtml.body.nav.div.a.img[alt]:158-9
 msgid "Erica Saffron"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.nav.div.ul.li:162-9
+#: participatory-design.html%2Bhtml.body.nav.div.ul.li:161-9
 msgctxt "participatory-design.html+navLinks.li:1-2"
 msgid "Home"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.nav.div.ul.li:163-9
+#: participatory-design.html%2Bhtml.body.nav.div.ul.li:162-9
 msgctxt "participatory-design.html+navLinks.li:2-2"
 msgid "Case studies"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.nav.div.ul.li:164-9
+#: participatory-design.html%2Bhtml.body.nav.div.ul.li:163-9
 msgctxt "participatory-design.html+navLinks.li:3-2"
 msgid "Blog"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.nav.div.ul.li:165-9
+#: participatory-design.html%2Bhtml.body.nav.div.ul.li:164-9
 msgctxt "participatory-design.html+navLinks.li:4-2"
 msgid "About"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.nav.div.ul.li:166-9
+#: participatory-design.html%2Bhtml.body.nav.div.ul.li:165-9
 msgctxt "participatory-design.html+navLinks.li:5-2"
 msgid "Contact"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.nav.div.ul:166-47
+#: participatory-design.html%2Bhtml.body.nav.div.ul:165-47
 msgid "日本語"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.nav.div.button[aria-label]:169-7
+#: participatory-design.html%2Bhtml.body.nav.div.button[aria-label]:168-7
 msgid "Open navigation menu"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.nav.div.button[data-label-close]:169-7
+#: participatory-design.html%2Bhtml.body.nav.div.button[data-label-close]:168-7
 msgid "Close navigation menu"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div:177-3
+#: participatory-design.html%2Bhtml.body.main.div:176-3
 msgid "All case studies"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div:181-9
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div:180-9
 msgid ""
 "<span class=\"tag\">Participatory Design</span> <span class=\"tag\">User "
 "Research</span> <span class=\"tag\">Community Engagement</span> <span "
 "class=\"tag\">Lego Serious Play</span>"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.h1:187-9
+#: participatory-design.html%2Bhtml.body.main.div.div.div.h1:186-9
 msgid "The Magical Farm Workshop"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.p:188-9
+#: participatory-design.html%2Bhtml.body.main.div.div.div.p:187-9
 msgid ""
 "A participatory design project exploring community values and visions for "
 "Spitalfields City Farm, using Lego Serious Play to surface insights that "
 "traditional research methods often miss."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:190-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:189-11
 msgctxt "participatory-design.html+main.div.div.div.div.img:15-10[alt]"
 msgid "Erica Saffron"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div:194-9
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div:193-9
 msgid ""
 "<span class=\"meta-label\">Role</span><span class=\"meta-value\">Lead "
 "Facilitator &amp; Researcher</span>"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div:195-9
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div:194-9
 msgid ""
 "<span class=\"meta-label\">Context</span><span class=\"meta-value\">INM391 "
 "Creativity in Design, MSc HCID</span>"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div:196-9
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div:195-9
 msgid ""
 "<span class=\"meta-label\">Methods</span><span class=\"meta-value\">Lego "
 "Serious Play, Workshops, Field Research</span>"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div:197-9
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div:196-9
 msgid ""
 "<span class=\"meta-label\">Team</span><span class=\"meta-value\"> Erica "
 "Saffron, Alisha Daudi, Parinishta Thirumavalavan, Evangelos Tsionos, Paula "
 "Malinowska, and Maryna Azeez</span>"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div:198-9
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div:197-9
 msgid ""
 "<span class=\"meta-label\">Location</span><span class=\"meta-value\">"
 "Spitalfields City Farm, London</span>"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h2:206-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:205-7
 msgid "Overview"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.p:207-7
+#: participatory-design.html%2Bhtml.body.main.div.div.p:206-7
 msgid ""
 "Spitalfields City Farm is one of 12 city farms in London. Created in 1978 on "
 "land bombed during World War 2, it has been a community space for over four "
@@ -150,7 +150,7 @@ msgid ""
 "local population including a significant Bangladeshi community."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.p:208-7
+#: participatory-design.html%2Bhtml.body.main.div.div.p:207-7
 msgid ""
 "Our brief was to explore the community's relationship with the farm, not to "
 "solve problems, but to understand values, hopes, and lived experiences. This "
@@ -158,47 +158,47 @@ msgid ""
 "participatory way of doing research."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:210-27
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:209-27
 msgid "Participants"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:210-69
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:209-69
 msgid "10"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:210-101
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:209-101
 msgid "Across 4 workshop rounds"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:211-27
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:210-27
 msgid "Workshop rounds"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:211-72
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:210-72
 msgid "4"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:211-103
-msgid "Tourists, students, farm staff"
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:210-103
+msgid "All facilitated by me"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:212-27
-msgid "Community groups"
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:211-27
+msgid "Participant groups"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:212-73
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:211-75
 msgid "3"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:212-104
-msgid "Distinct participant types"
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:211-106
+msgid "Tourists, students, farm staff"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h2:217-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:216-7
 msgid "The challenge"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.p:218-7
+#: participatory-design.html%2Bhtml.body.main.div.div.p:217-7
 msgid ""
 "The farm faced real pressures: £35,000 per month to maintain, a 25-year "
 "lease with 9 years remaining, and difficulty converting casual visitors into "
@@ -206,11 +206,11 @@ msgid ""
 "solving these problems."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div:220-9
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div:219-9
 msgid "Methodological decision"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.p:221-9
+#: participatory-design.html%2Bhtml.body.main.div.div.div.p:220-9
 msgid ""
 "We chose to focus on aspiration rather than complaint, deliberately avoiding "
 "pain-point framing after seeing prior work where problem-focused prompts "
@@ -219,19 +219,19 @@ msgid ""
 "with the space."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h2:226-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:225-7
 msgid "Research process"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:229-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:228-11
 msgid "Phase 1"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:230-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:229-11
 msgid "Field visit &amp; stakeholder interviews"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:231-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:230-11
 msgid ""
 "We visited the farm and spoke with Philip, the chief staff member, and Emma, "
 "a tour guide, learning about the farm's history, finances, and community "
@@ -240,19 +240,19 @@ msgid ""
 "growing South Asian crops for the local community in Tower Hamlets."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:232-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:231-11
 msgid "Field visit and stakeholder interviews at Spitalfields City Farm"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:235-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:234-11
 msgid "Phase 2"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:236-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:235-11
 msgid "Team ideation &amp; method selection"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:237-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:236-11
 msgid ""
 "After experiencing Lego Serious Play in a lecture, where building objects "
 "helped articulate things we couldn't say in words, I proposed adapting it "
@@ -261,19 +261,19 @@ msgid ""
 "using Lego Serious Play and craft materials."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:238-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:237-11
 msgid "Team ideation and method selection"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:241-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:240-11
 msgid "Phase 3"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:242-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:241-11
 msgid "Workshop design &amp; facilitation script"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:243-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:242-11
 msgid ""
 "I led the design of the facilitation script, ground rules, and task "
 "structure. Tasks focused on future visions and personal values rather than "
@@ -282,19 +282,19 @@ msgid ""
 "posters to recruit participants on the day."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:244-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:243-11
 msgid "Workshop design and facilitation script"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:247-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:246-11
 msgid "Phase 4"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:248-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:247-11
 msgid "Pilot test"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:249-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:248-11
 msgid ""
 "We ran a pilot with our own team. I facilitated and we iterated on the warm-"
 "up task, changing it from \"make your favourite farm animal\" (too hard with "
@@ -302,40 +302,40 @@ msgid ""
 "rules based on feedback, ending with \"have fun\" to set a lighter tone."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:250-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:249-11
 msgid "Pilot test session"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:253-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:252-11
 msgid "Phase 5"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:254-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:253-11
 msgid "Community workshop"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:255-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:254-11
 msgid ""
 "We ran 4 rounds with 10 participants in total: two Belgian tourists who'd "
 "come to see the donkeys, HCID classmates, and, most valuably, three members "
 "of the farm staff. I facilitated all four rounds."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:256-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:255-11
 msgid "Community workshop session"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h2:262-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:261-7
 msgid "Workshop script"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.p:263-7
+#: participatory-design.html%2Bhtml.body.main.div.div.p:262-7
 msgid ""
 "The final script opened with five ground rules, refined after the pilot to "
 "set a comfortable, judgment-free tone before anyone picked up a brick."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div:264-7
+#: participatory-design.html%2Bhtml.body.main.div.div.div:263-7
 msgid ""
 "<span class=\"rule-pill\">Respect</span> <span class=\"rule-pill\">"
 "Confidentiality</span> <span class=\"rule-pill\">No judgment</span> <span "
@@ -343,55 +343,55 @@ msgid ""
 "span>"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h3:271-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:270-7
 msgid "Warm-up"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.p:272-7
+#: participatory-design.html%2Bhtml.body.main.div.div.p:271-7
 msgid ""
 "\"What does nature mean to you?\" — a low-stakes prompt to get everyone "
 "comfortable building with Lego before moving into farm-specific tasks."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h3:273-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:272-7
 msgid "Task 1"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.p:274-7
+#: participatory-design.html%2Bhtml.body.main.div.div.p:273-7
 msgid ""
 "Build something that represents your relationship with Spitalfields City "
 "Farm: a memory, a feeling, or a value the farm holds for you."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h3:275-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:274-7
 msgid "Task 2"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.p:276-7
+#: participatory-design.html%2Bhtml.body.main.div.div.p:275-7
 msgid ""
 "Build a vision for what you'd want the farm to become, or keep being, in the "
 "future."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h3:277-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:276-7
 msgid "Task 3"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.p:278-7
+#: participatory-design.html%2Bhtml.body.main.div.div.p:277-7
 msgid ""
 "Place your artefacts on a map of the farm, showing where your ideas would "
 "\"live\" and why, then talk through your choices with the group."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h2:282-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:281-7
 msgid "Key findings"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h3:283-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:282-7
 msgid "Emergent collaboration among farm staff"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.p:284-7
+#: participatory-design.html%2Bhtml.body.main.div.div.p:283-7
 msgid ""
 "The most significant finding came from the farm staff session. Unlike other "
 "groups who built independently, the three staff members began connecting "
@@ -401,11 +401,11 @@ msgid ""
 "the community that no interview question could have directly surfaced."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h3:285-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:284-7
 msgid "Outsiders as a data source"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.p:286-7
+#: participatory-design.html%2Bhtml.body.main.div.div.p:285-7
 msgid ""
 "The Belgian tourists, who had come to the farm specifically to see the "
 "donkeys after finding it on social media, provided an unexpected lens. Their "
@@ -413,11 +413,11 @@ msgid ""
 "other London farms, a question relevant to the farm's visibility and appeal."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h3:287-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:286-7
 msgid "Silence as a feature, not a bug"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.p:288-7
+#: participatory-design.html%2Bhtml.body.main.div.div.p:287-7
 msgid ""
 "The making-based nature of the workshop meant that silence was appropriate "
 "and comfortable for participants. This contrasts with interview-based "
@@ -426,11 +426,11 @@ msgid ""
 "influence on responses even when participants were working simultaneously."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h3:289-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h3:288-7
 msgid "FarmVoice: photographs as another way in"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.p:290-7
+#: participatory-design.html%2Bhtml.body.main.div.div.p:289-7
 msgid ""
 "The parallel Photo Voice (FarmVoice) workshop asked participants to submit "
 "photos answering prompts like \"what the farm means to you\" and \"something "
@@ -440,11 +440,11 @@ msgid ""
 "Lego Serious Play sessions."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h2:294-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:293-7
 msgid "From research to proposals"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.p:295-7
+#: participatory-design.html%2Bhtml.body.main.div.div.p:294-7
 msgid ""
 "Insights from both workshops fed into four speculative concepts presented at "
 "the final showcase, each exploring a different way technology could deepen "
@@ -452,75 +452,75 @@ msgid ""
 "on character."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:298-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:297-11
 msgid "Tycoon Rats Farm concept"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:299-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:298-11
 msgid "Tycoon Rats Farm"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:300-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:299-11
 msgid ""
 "A playful concept built around an AI speech interpreter that lets farmers "
 "and the farm's resident rats \"negotiate\" shared space, reframing a usual "
 "nuisance as a relationship worth designing for rather than against."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:303-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:302-11
 msgid "Spitalfields Farm Portal concept"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:304-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:303-11
 msgid "Spitalfields Farm Portal"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:305-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:304-11
 msgid ""
 "A sensory connected box that streams sound, smell, and live video from the "
 "farm into community spaces, so people who can't visit in person can still "
 "feel part of it."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:308-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:307-11
 msgid "Smart Seeds Capsule concept"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:309-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:308-11
 msgid "Smart Seeds Capsule"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:310-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:309-11
 msgid ""
 "A shoe-attached capsule and companion app that scatters wildflower seeds as "
 "people walk through the city, turning everyday movement into small acts of "
 "urban rewilding."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:313-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:312-11
 msgid "Spitalfields Social Pot concept"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:314-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:313-11
 msgid "Spitalfields Social Pot"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:315-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:314-11
 msgid ""
 "An IoT-enabled community garden and animal care system, illustrated through "
 "\"Mr. Holmes\" the pig, whose health and wellbeing could be monitored and "
 "shared with the volunteers who care for him."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h2:321-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:320-7
 msgid "What I learned"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:324-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:323-11
 msgid "On facilitation"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:325-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:324-11
 msgid ""
 "I chose to facilitate the workshop to overcome a fear of public speaking. "
 "Across four rounds I improved significantly, though I noticed tendencies to "
@@ -529,11 +529,11 @@ msgid ""
 "useful. Facilitation is a skill that only improves through practice."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:328-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:327-11
 msgid "On participatory design methodology"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:329-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:328-11
 msgid ""
 "The framing of research goals shapes the quality of data. By choosing not to "
 "focus on pain points, we got generative and aspirational insights. The "
@@ -541,11 +541,11 @@ msgid ""
 "spoken freely in an interview to participate meaningfully."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:332-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:331-11
 msgid "On research planning"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:333-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:332-11
 msgid ""
 "The parallel workshop group spent too long with tourists and couldn't "
 "include farm staff, a missed opportunity. This underscored the importance of "
@@ -553,11 +553,11 @@ msgid ""
 "of pilot testing for time management as well as task design."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:336-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:335-11
 msgid "On moving away from solutionism"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:337-11
+#: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:336-11
 msgid ""
 "Coming from a Computer Science and AI background, I was trained to identify "
 "problems and immediately propose solutions. This project actively pushed "
@@ -566,11 +566,11 @@ msgid ""
 "challenging and rewarding aspects of the work."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.h2:343-7
+#: participatory-design.html%2Bhtml.body.main.div.div.h2:342-7
 msgid "Skills demonstrated"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.main.div.div.div:344-7
+#: participatory-design.html%2Bhtml.body.main.div.div.div:343-7
 msgid ""
 "<span class=\"skill-tag\">Workshop facilitation</span> <span class=\"skill-"
 "tag\">Participatory design</span> <span class=\"skill-tag\">Lego Serious "
@@ -581,59 +581,59 @@ msgid ""
 "Community engagement</span>"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.div.div[aria-label]:361-3
+#: participatory-design.html%2Bhtml.body.div.div[aria-label]:360-3
 msgid "Expanded image preview"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.div.div.div:365-5
+#: participatory-design.html%2Bhtml.body.div.div.div:364-5
 msgid "Tap to zoom · Pinch to zoom · Drag to pan · Esc to close"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.div.div.div.button[aria-label]:367-7
+#: participatory-design.html%2Bhtml.body.div.div.div.button[aria-label]:366-7
 msgid "Close image preview"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.div.div.div.button:367-7
+#: participatory-design.html%2Bhtml.body.div.div.div.button:366-7
 msgid "Close"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.footer.div.div.h2:375-7
+#: participatory-design.html%2Bhtml.body.footer.div.div.h2:374-7
 msgid "Let's create your next big idea."
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.footer.div.div:375-43
+#: participatory-design.html%2Bhtml.body.footer.div.div:374-43
 msgid "Schedule a call →"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.footer.div.ul.li:379-7
+#: participatory-design.html%2Bhtml.body.footer.div.ul.li:378-7
 msgctxt "participatory-design.html+main.div.ul.li:204-6"
 msgid "Home"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.footer.div.ul.li:380-7
+#: participatory-design.html%2Bhtml.body.footer.div.ul.li:379-7
 msgctxt "participatory-design.html+main.div.ul.li:205-6"
 msgid "Case studies"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.footer.div.ul.li:381-7
+#: participatory-design.html%2Bhtml.body.footer.div.ul.li:380-7
 msgctxt "participatory-design.html+main.div.ul.li:206-6"
 msgid "Blog"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.footer.div.ul.li:382-7
+#: participatory-design.html%2Bhtml.body.footer.div.ul.li:381-7
 msgctxt "participatory-design.html+main.div.ul.li:207-6"
 msgid "About"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.footer.div.ul.li:383-7
+#: participatory-design.html%2Bhtml.body.footer.div.ul.li:382-7
 msgctxt "participatory-design.html+main.div.ul.li:208-6"
 msgid "Contact"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.footer.div.p:385-5
+#: participatory-design.html%2Bhtml.body.footer.div.p:384-5
 msgid "© 2026 Erica Saffron"
 msgstr ""
 
-#: participatory-design.html%2Bhtml.body.button[aria-label]:388-1
+#: participatory-design.html%2Bhtml.body.button[aria-label]:387-1
 msgid "Back to top"
 msgstr ""

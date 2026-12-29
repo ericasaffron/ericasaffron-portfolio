@@ -577,16 +577,16 @@ msgstr ""
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:307-11
 msgid "Accessibility beyond the core gesture set"
-msgstr "基本の<wbr>ジェスチャーに<wbr>とどまらない<wbr>アクセシビリティ"
+msgstr "もっと<wbr>幅広い<wbr>アクセシビリティへ"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.p:308-11
 msgid ""
 "Given more time, I would explore alternative input options for players with "
 "limited mobility, including one-handed play."
 msgstr ""
-"もっと<wbr>時間が<wbr>あれば、<wbr>片手での<wbr>プレイなど、<wbr>手や<wbr>腕"
-"を<wbr>動かしに<wbr>くいプレイヤーの<wbr>ための<wbr>別の<wbr>操作方法も<wbr>"
-"検討したいと<wbr>考えています。"
+"時間の<wbr>都合で、<wbr>片手での<wbr>プレイなど、<wbr>手や<wbr>腕を<wbr>動か"
+"しにくい<wbr>プレイヤーに<wbr>向けた<wbr>操作方法までは<wbr>検討できませんで"
+"した。<wbr>今後<wbr>取り組みたい<wbr>課題の<wbr>ひとつです。"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:312-9
 msgid "What I'm taking forward"
