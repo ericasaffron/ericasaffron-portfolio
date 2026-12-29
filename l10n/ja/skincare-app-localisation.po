@@ -170,7 +170,7 @@ msgid ""
 msgstr ""
 "Skincare Routineは、<wbr>朝晩の<wbr>スキンケアの<wbr>手順を<wbr>整理できる"
 "、<wbr>iOS・Android向けの<wbr>アプリです。<wbr>使っている<wbr>アイテムを<wbr>"
-"登録すると、<wbr>アプリが<wbr>正しい<wbr>重ね付けの<wbr>順番に<wbr>並べてくれ"
+"登録すると、<wbr>アプリが<wbr>正しい<wbr>重ねづけの<wbr>順番に<wbr>並べてくれ"
 "ます。<wbr>一緒に<wbr>使わない<wbr>ほうが<wbr>いい組み合わせが<wbr>あれ"
 "ば<wbr>知らせてくれる<wbr>ほか、<wbr>肌の<wbr>変化を<wbr>記録して<wbr>振り返"
 "る<wbr>こともできます。<wbr>DECIEMの<wbr>アイテム100種類以上が<wbr>あらかじめ"
@@ -640,7 +640,7 @@ msgstr "学んだ<wbr>こと"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.div:262-11
 msgid "On natural but professional terminology"
-msgstr "自然で、<wbr>かつ<wbr>専門的な<wbr>用語について"
+msgstr "自然さと<wbr>専門性を<wbr>両立した<wbr>用語について"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.div.div.p:263-11
 msgid ""
