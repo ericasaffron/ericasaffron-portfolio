@@ -208,8 +208,8 @@ msgstr "Warped Kart Racers（Apple Vision Pro版）"
 msgid ""
 "UI/UX design for one of the first kart racing games on Apple Vision Pro."
 msgstr ""
-"Apple Vision Proで<wbr>最初期に<wbr>登場した<wbr>カートレースゲームの<wbr>UI/"
-"UXデザイン。"
+"Apple Vision Proの<wbr>発売当初に<wbr>登場した<wbr>カートレースゲームの<wbr>"
+"UI/UXデザイン。"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.article.div.p:108-15
 msgid ""
