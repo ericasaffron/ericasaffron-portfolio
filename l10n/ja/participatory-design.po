@@ -596,9 +596,9 @@ msgstr ""
 "の<wbr>未来を<wbr>描いた<wbr>4つの<wbr>コンセプトを<wbr>つくり、<wbr>最終発表"
 "会で<wbr>紹介しました。<wbr>どれも、<wbr>テクノロジーで<wbr>地域の<wbr>人たち"
 "と<wbr>ファームの<wbr>つながりを<wbr>深める<wbr>アイデアです。<wbr>それぞ"
-"れ<wbr>違う<wbr>角度から<wbr>考えながらも、<wbr>ファームならではの<wbr>人"
-"の<wbr>ぬくもりや、<wbr>手で<wbr>触れて<wbr>関わる<wbr>良さは<wbr>失わないよ"
-"うにしました。"
+"れ<wbr>違う<wbr>角度から<wbr>考えながらも、<wbr>人と<wbr>直接<wbr>ふれあった"
+"り、<wbr>自分の<wbr>手で<wbr>動物や<wbr>植物の<wbr>世話を<wbr>したりする"
+"、<wbr>ファームならではの<wbr>体験は<wbr>残すようにしました。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:299-11
 msgid "Tycoon Rats Farm concept"
