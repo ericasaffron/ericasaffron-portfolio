@@ -572,7 +572,8 @@ msgstr ""
 "もっと<wbr>早い<wbr>段階で、<wbr>より<wbr>多様な<wbr>プレイヤーに<wbr>テスト"
 "して<wbr>もらえていれば、<wbr>知見は<wbr>さらに<wbr>確かな<wbr>ものになった"
 "と<wbr>思います。<wbr>特に、<wbr>この<wbr>ゲームにも<wbr>Vision Proにも<wbr>"
-"初めて<wbr>触れる<wbr>人の<wbr>期待を、より<wbr>深く<wbr>理解できたはずです。"
+"初めて<wbr>触れる<wbr>人が<wbr>何を<wbr>期待しているのかは、<wbr>もっと<wbr>"
+"掘り下げたかった<wbr>部分です。"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:307-11
 msgid "Accessibility beyond the core gesture set"
@@ -597,14 +598,14 @@ msgid ""
 "you complete. It runs through every decision."
 msgstr ""
 "前例の<wbr>ない<wbr>新しい<wbr>プラットフォームでは、<wbr>リサーチは<wbr>一"
-"度<wbr>やって<wbr>終わりの<wbr>工程ではありません。<wbr>それは<wbr>あらゆ"
-"る<wbr>意思決定に<wbr>深く<wbr>関わっています。"
+"度<wbr>やって<wbr>終わりの<wbr>工程ではなく、<wbr>すべての<wbr>判断を<wbr>支"
+"えるものです。"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.p:315-7
 msgid "A more detailed walkthrough of this project is available on request."
 msgstr ""
-"この<wbr>プロジェクトに<wbr>関するより<wbr>詳細な<wbr>解説は、<wbr>ご要望"
-"に<wbr>応じて<wbr>提供いたします。"
+"この<wbr>プロジェクトに<wbr>ついて、<wbr>さらに<wbr>詳しく<wbr>お話しす"
+"る<wbr>ことも<wbr>できます。<wbr>お気軽に<wbr>お問い合わせください。"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:319-7
 msgid "Skills demonstrated"
