@@ -1668,6 +1668,11 @@ html:lang(ja) .meta-label {
   margin-right: 16px;
 }
 
+/* No glow on phones: on a small screen it sits behind the text as patches. */
+@media (max-width: 640px) {
+  .page-home::before { display: none; }
+}
+
 /* ------------------------------------------
    PHONE FIXES
 ------------------------------------------ */
