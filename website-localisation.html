@@ -191,7 +191,7 @@
       <p>I connected OmegaT to Google's Cloud Translation API with my own API key, restricted so it could only be used for translation. For each segment I open, OmegaT fetches Google's suggestion and shows it next to the glossary terms for that sentence; I insert it with a shortcut and post-edit from there. The whole site fits well within the API's free monthly allowance.</p>
       <p>When an English page changes, extracting again keeps every existing translation and flags only the new or changed text, so the two languages never drift apart.</p>
       <p>The pipeline is built on Translate Toolkit, a free, open-source set of localisation tools. I chose it for three reasons. It converts HTML to and from PO files, the standard format that CAT tools such as OmegaT read directly. When the English pages change, it merges the new text into the existing files without touching finished translations. And it works on plain HTML, so the site didn't need a framework or a content management system just to support a second language.</p>
-      <p>I built the extract-and-build scripts with Claude, an AI coding assistant, using the open-source Translate Toolkit. I defined the workflow, the style guide and every translation decision, and I post-edited every segment myself.</p>
+      <p>I built the extract-and-build scripts with Claude, an AI coding assistant. I defined the workflow, the style guide and every translation decision, and I post-edited every segment myself.</p>
     </div>
 
     <div class="section">
