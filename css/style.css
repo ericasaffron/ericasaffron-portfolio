@@ -436,7 +436,7 @@ main {
 .marquee-track {
   display: flex;
   width: max-content;
-  animation: marquee 28s linear infinite;
+  animation: marquee 23s linear infinite;
 }
 
 .marquee-track span {
@@ -1006,8 +1006,14 @@ footer {
   font-weight: 700;
   letter-spacing: -1.5px;
   line-height: 1.04;
-  max-width: 760px;
+  /* wide enough for "Crafting intuitive experiences," (14em) but not "…, one" (15.9em),
+     so desktop breaks as: Crafting intuitive experiences, / one pixel at a time. */
+  max-width: 14.6em;
+  text-wrap: wrap;
   margin-bottom: 32px;
+}
+@media (max-width: 640px) {
+  .about-hero h1 { text-wrap: balance; }   /* phones: even lines */
 }
 
 .about-hero__image-wrap {
@@ -1311,7 +1317,12 @@ footer {
   font-size: 17px;
   color: var(--gray-600);
   line-height: 1.7;
-  max-width: 520px;
+  /* wide enough for the first sentence (39.3em) but not "… Here" (41.8em), so on
+     desktop each sentence of the Case Studies intro gets its own line */
+  max-width: 40em;
+}
+@media (min-width: 760px) {
+  .portfolio-hero p { text-wrap: wrap; }
 }
 
 .portfolio-filter {
@@ -1588,6 +1599,28 @@ footer {
   border-left: 0;
 }
 
+/* ------------------------------------------
+   READABILITY: line breaks and line length
+------------------------------------------ */
+/* Headings and titles: even line lengths instead of one word left on its own
+   ("…one pixel at a / time."). Browsers without support wrap as before. */
+:is(h1, h2, h3, .project-card__title, .footer-cta__heading, .about-hero__note-lead) {
+  text-wrap: balance;
+}
+/* The homepage headline sets its own lines (one word per line by design) */
+.home-hero h1 { text-wrap: wrap; }
+
+/* Paragraphs: no single word on the last line ("…most proud / of.") */
+:is(p, li) {
+  text-wrap: pretty;
+}
+
+/* Case study and bio text: about 75 characters per line on wide screens, so the
+   eye can find the start of the next line (lines ran to 105 characters). */
+:is(.section > p, .section > ul, .section > ol, .about-bio p) {
+  max-width: 60ch;
+}
+
 /* Japanese typography (/ja/ pages have <html lang="ja">).
    Inter stays first so Latin text matches the English site; Japanese characters
    fall through to the system's Japanese font. */
@@ -1596,7 +1629,46 @@ html:lang(ja) {
                'Yu Gothic UI', 'Yu Gothic', Meiryo, sans-serif;
   line-break: strict;         /* Japanese line-breaking rules (kinsoku) */
   overflow-wrap: anywhere;
+  word-break: auto-phrase;    /* break between phrases, not mid-word (Chromium; others ignore it) */
 }
+
+/* Japanese body text carries <wbr> between phrases (added in the translations), so
+   every browser, Safari included, breaks only there and never mid-word. */
+html:lang(ja) :is(main, footer) {
+  word-break: keep-all;
+  text-wrap: pretty;          /* avoid a lone word on the last line (where supported) */
+}
+
+/* Long paragraphs set like a book: break between any characters (kinsoku rules
+   still apply via line-break: strict) with both edges justified. Short text
+   (headings, intros, cards) keeps the phrase breaks above. */
+html:lang(ja) :is(.section > p, .section > ul > li, .insight p, .insight li,
+                  .reflection p, .opp-box p, .about-bio p) {
+  word-break: normal;
+}
+/* Justify only where lines are long enough: in a narrow phone column, English
+   names like 『FIFA Heroes』 would stretch the Japanese characters apart. */
+@media (min-width: 641px) {
+  html:lang(ja) :is(.section > p, .section > ul > li, .insight p, .insight li,
+                    .reflection p, .opp-box p, .about-bio p) {
+    text-align: justify;
+    text-justify: inter-character;
+  }
+}
+
+/* A clause that should move to the next line as a whole when it doesn't fit
+   (wider screens only: on a phone it would leave a short line before it) */
+@media (min-width: 641px) {
+  .jp-keep { display: inline-block; }
+}
+
+/* The Japanese Case Studies intro fits on one line on desktop (38 characters) */
+html:lang(ja) .portfolio-hero p { max-width: 40em; }
+
+/* Japanese Contact intro: the second clause fits on one line, and the closing
+   invitation sits apart from it */
+html:lang(ja) .contact-hero p { max-width: 40em; }
+html:lang(ja) .contact-hero p + p { margin-top: 1em; }
 
 html:lang(ja) body {
   line-height: 1.8;           /* Japanese text needs more leading than Latin */
@@ -1626,9 +1698,6 @@ html:lang(ja) .about-hero__note-lead {
   line-height: 1.45;
   letter-spacing: 0;
 }
-html:lang(ja) :is(.about-hero__note-lead, .about-hero__note-sub) {
-  word-break: auto-phrase;
-}
 
 /* Japanese sites lead with the catchphrase and show the name smaller, like a
    signature, rather than making the name the headline. */
@@ -1648,11 +1717,6 @@ html:lang(ja) .home-hero__tagline {
 html:lang(ja) em {
   font-style: normal;
   font-weight: 700;
-}
-
-/* Narrow card text: break between phrases, not mid-word (Chromium; others ignore it) */
-html:lang(ja) :is(.wf-card p, .deliverable-desc, .stat-desc, .meta-value) {
-  word-break: auto-phrase;
 }
 
 /* Journey card titles are narrow: break only at the <wbr> between phrases,
