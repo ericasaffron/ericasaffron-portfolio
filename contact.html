@@ -11,13 +11,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261229b">
+  <link rel="stylesheet" href="css/style.css?v=20261229d">
   <script>
-    /* Draw hCaptcha ourselves so small phones get the compact box (the standard one is wider than the card). */
+    /* Draw hCaptcha ourselves. It keeps the single-line box everywhere; on phones too narrow
+       for it (it is 302px wide) it is scaled down to fit the card instead. */
     window.renderCaptcha = function () {
       var draw = function () {
         var el = document.querySelector(".h-captcha");
-        hcaptcha.render(el, { sitekey: el.getAttribute("data-sitekey"), size: window.matchMedia("(max-width: 420px)").matches ? "compact" : "normal" });
+        hcaptcha.render(el, { sitekey: el.getAttribute("data-sitekey") });
+        var fit = function () {
+          var s = Math.min(1, el.parentElement.clientWidth / 304);
+          el.style.transformOrigin = "0 0";
+          el.style.transform = s < 1 ? "scale(" + s + ")" : "";
+          el.style.height = s < 1 ? Math.ceil(78 * s) + "px" : "";
+        };
+        fit();
+        window.addEventListener("resize", fit);
       };
       if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", draw); else draw();
     };
@@ -158,7 +167,7 @@
     </div>
   </footer>
 
-  <button class="to-top" type="button" aria-label="Back to top" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg></button><script src="js/nav.js?v=20261229b"></script><script src="js/effects.js?v=20261229b"></script><script src="js/to-top.js?v=20261229b"></script>
+  <button class="to-top" type="button" aria-label="Back to top" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg></button><script src="js/nav.js?v=20261229d"></script><script src="js/effects.js?v=20261229d"></script><script src="js/to-top.js?v=20261229d"></script>
   <script>
     const nameInput = document.getElementById('name');
     const emailInput = document.getElementById('email');
