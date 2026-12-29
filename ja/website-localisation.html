@@ -187,7 +187,7 @@
       <h3>Google APIによる機械翻訳</h3>
       <p>自分のAPIキーを使って、OmegaTをGoogleのCloud Translation APIに接続しました。キーは翻訳以外に使えないよう制限しています。セグメントを開くたびに、OmegaTがGoogleの翻訳候補を取得し、その文に該当する用語集の用語と並べて表示します。ショートカットで候補を挿入し、そこからポストエディットしていきます。サイト全体を翻訳しても、APIの毎月の無料枠に十分収まります。</p>
       <p>英語のページを更新したときは、もう一度抽出すれば既存の翻訳はそのまま残り、新しく追加・変更された部分だけに印が付きます。そのため、英語版と日本語版の内容がずれることはありません。</p>
-      <p>The pipeline is built on Translate Toolkit, a free, open-source set of localisation tools. I chose it for three reasons. It converts HTML to and from PO files, the standard format that CAT tools such as OmegaT read directly. When the English pages change, it merges the new text into the existing files without touching finished translations. And it works on plain HTML, so the site didn't need a framework or a content management system just to support a second language.</p>
+      <p>このワークフローは、無料のオープンソースのローカライズツール「Translate Toolkit」をもとに作りました。選んだ理由は3つあります。1つ目は、HTMLとPOファイルを相互に変換できることです。POは、OmegaTなどのCATツールがそのまま読み込める標準的な形式です。2つ目は、英語のページを更新しても、新しいテキストだけを既存のファイルに取り込み、翻訳済みの部分には手を加えないことです。3つ目は、HTMLのまま扱えるため、2つ目の言語に対応するためだけにフレームワークやCMSを導入する必要がなかったことです。</p>
       <p>抽出と生成のスクリプトは、オープンソースのTranslate Toolkitを使い、AIコーディングアシスタントのClaudeと一緒に作成しました。ワークフローやスタイルガイド、翻訳の判断はすべて自分で決め、各セグメントのポストエディットも自分で行いました。</p>
     </div>
 
@@ -262,7 +262,7 @@
     <div class="section">
       <h2>品質チェック</h2>
       <p>ポストエディットを終えるたびに、ページを生成する前に翻訳を自動でチェックしました。チェック項目は、HTMLタグの崩れ、<code>{n}</code>プレースホルダーの抜け、名前の表記ミス、「コンピューター」などの長音（ー）の抜け、不要な文字の混入です。そのうえで全ページをブラウザで確認し、二重に貼り付けられた段落や、トップページのスキルタグに入っていた読点など、自動チェックでは拾えない問題に気づくことができました。</p>
-      <p>The same review showed the comparison table on this page had its English column filled with Japanese: OmegaT recognised the phrases from other pages and reused my translations. I marked those cells "do not translate" in the HTML, and when Translate Toolkit ignored the marker inside a section, I added a step to the extract script that removes them from the translation files.</p>
+      <p>同じくブラウザで確認したところ、このページの比較表で、英語の列が日本語で埋まっていることに気づきました。OmegaTが他のページの同じ表現を認識し、その訳を再利用していたためです。そこで、HTMLでこれらのセルに「翻訳しない」という目印を付けました。さらに、Translate Toolkitがセクション内ではこの目印を無視することがわかったため、目印の付いたテキストを翻訳ファイルから取り除く処理を抽出スクリプトに追加しました。</p>
     </div>
 
     <div class="section">
