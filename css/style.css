@@ -66,17 +66,17 @@ body {
   content: "";
   position: absolute;
   top: -80px;
-  left: -10vw;
-  width: 120vw;
+  left: 0;
+  width: 100%;          /* not wider than the screen, or phones zoom the page out */
   height: 1150px;
   -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 40%, transparent 100%);
   mask-image: linear-gradient(to bottom, #000 0, #000 40%, transparent 100%);
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(40vw 40vw at 80% 22%, rgba(201, 208, 240, 0.75), rgba(201, 208, 240, 0) 70%),
-    radial-gradient(38vw 38vw at 62% 60%, rgba(189, 235, 221, 0.65), rgba(189, 235, 221, 0) 70%),
-    radial-gradient(34vw 34vw at 90% 66%, rgba(249, 207, 221, 0.65), rgba(249, 207, 221, 0) 70%);
+    radial-gradient(40vw 40vw at 86% 22%, rgba(201, 208, 240, 0.75), rgba(201, 208, 240, 0) 70%),
+    radial-gradient(38vw 38vw at 64.4% 60%, rgba(189, 235, 221, 0.65), rgba(189, 235, 221, 0) 70%),
+    radial-gradient(34vw 34vw at 98% 66%, rgba(249, 207, 221, 0.65), rgba(249, 207, 221, 0) 70%);
 }
 
 img {
@@ -1524,8 +1524,8 @@ footer {
 ------------------------------------------ */
 .to-top {
   position: fixed;
-  right: clamp(16px, 3vw, 32px);
-  bottom: clamp(16px, 3vw, 32px);
+  right: clamp(20px, 3vw, 32px);   /* lines up with the 20px page margin on phones */
+  bottom: clamp(20px, 3vw, 32px);
   z-index: 150;                 /* below the nav (200) and the open mobile menu */
   display: grid;
   place-items: center;
@@ -1668,12 +1668,21 @@ html:lang(ja) .meta-label {
   margin-right: 16px;
 }
 
+/* No glow on phones: on a small screen it sits behind the text as patches. */
+@media (max-width: 640px) {
+  .page-home::before { display: none; }
+}
+
 /* ------------------------------------------
    PHONE FIXES
 ------------------------------------------ */
 /* Case-study pages: the main column is a flex item, so a long unbroken line
    (like the code snippet) could stretch it wider than the screen. */
 main.page { width: 100%; min-width: 0; }
+
+/* Contact cards follow the screen width, not the width of what is inside them
+   (the hCaptcha box is scaled down to fit on narrow phones). */
+.contact-grid > * { min-width: 0; }
 
 /* Small phones: a little less padding so the contact cards fit. */
 @media (max-width: 420px) {
