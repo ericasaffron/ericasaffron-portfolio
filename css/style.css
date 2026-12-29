@@ -607,6 +607,18 @@ main {
   gap: 10px;
 }
 
+/* "My role" line on shipped-game cards */
+.project-card__role {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--gray-600);
+  margin-top: 10px;
+}
+.project-card__role-label {
+  font-weight: 600;
+  color: var(--black);
+}
+
 /* Card with two links: the case study link covers the whole card, and the
    external project link sits on top of it so it can still be clicked. */
 .project-card--split {
