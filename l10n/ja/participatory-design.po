@@ -18,13 +18,15 @@ msgstr "ja"
 
 #: participatory-design.html%2Bhtml.head.title:6-1
 msgid "The Magical Farm Workshop | Erica Saffron"
-msgstr "魔法の農場ワークショップ｜和久井えりか"
+msgstr "マジカルファーム・ワークショップ｜和久井えりか"
 
 #: participatory-design.html%2Bhtml.head.meta[content]:7-1
 msgid ""
 "A participatory design project exploring community values at Spitalfields "
 "City Farm using Lego Serious Play."
 msgstr ""
+"スピタルフィールズ・シティファームで、Lego Serious Playを使って地域の人たちが"
+"大切にしている価値観を探った、参加型デザインのプロジェクトです。"
 
 #: participatory-design.html%2Bhtml.body.div:154-3
 msgid "Skip to main content"
@@ -69,7 +71,7 @@ msgstr "お問い合わせ"
 
 #: participatory-design.html%2Bhtml.body.nav.div.ul:166-47
 msgid "日本語"
-msgstr ""
+msgstr "日本語"
 
 #: participatory-design.html%2Bhtml.body.nav.div.button[aria-label]:169-7
 msgid "Open navigation menu"
@@ -89,10 +91,13 @@ msgid ""
 "Research</span> <span class=\"tag\">Community Engagement</span> <span "
 "class=\"tag\">Lego Serious Play</span>"
 msgstr ""
+"<span class=\"tag\">参加型デザイン</span> <span class=\"tag\">"
+"ユーザーリサーチ</span> <span class=\"tag\">地域との<wbr>協働</span> <span "
+"class=\"tag\">Lego Serious Play</span>"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.h1:187-9
 msgid "The Magical Farm Workshop"
-msgstr ""
+msgstr "マジカルファーム・ワークショップ"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.p:188-9
 msgid ""
@@ -100,6 +105,11 @@ msgid ""
 "Spitalfields City Farm, using Lego Serious Play to surface insights that "
 "traditional research methods often miss."
 msgstr ""
+"スピタルフィールズ・シティファームに<wbr>関わる<wbr>人たちの<wbr>価値観や"
+"、<wbr>ファームの<wbr>これからに<wbr>ついての<wbr>考えを<wbr>探った<wbr>参加"
+"型デザインの<wbr>プロジェクトです。<wbr>Lego Serious Playを<wbr>使い、<wbr>従"
+"来の<wbr>リサーチ手法では<wbr>見落と<wbr>されがちな<wbr>インサイトを<wbr>引き"
+"出しました。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:190-11
 msgctxt "participatory-design.html+main.div.div.div.div.img:15-10[alt]"
@@ -111,18 +121,25 @@ msgid ""
 "<span class=\"meta-label\">Role</span><span class=\"meta-value\">Lead "
 "Facilitator &amp; Researcher</span>"
 msgstr ""
+"<span class=\"meta-label\">役割</span><span class=\"meta-value\">"
+"リードファシリテーター/リサーチャー</span>"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div:195-9
 msgid ""
 "<span class=\"meta-label\">Context</span><span class=\"meta-value\">INM391 "
 "Creativity in Design, MSc HCID</span>"
 msgstr ""
+"<span class=\"meta-label\">背景</span><span class=\"meta-value\">"
+"ヒューマンコンピューター<wbr>インタラクション<wbr>デザイン修士コース「"
+"デザインに<wbr>おける<wbr>創造性」<wbr>科目<wbr>（INM391）</span>"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div:196-9
 msgid ""
 "<span class=\"meta-label\">Methods</span><span class=\"meta-value\">Lego "
 "Serious Play, Workshops, Field Research</span>"
 msgstr ""
+"<span class=\"meta-label\">手法</span><span class=\"meta-value\">Lego Serious"
+" Play、<wbr>ワークショップ、<wbr>フィールドリサーチ</span>"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div:197-9
 msgid ""
@@ -130,12 +147,17 @@ msgid ""
 "Saffron, Alisha Daudi, Parinishta Thirumavalavan, Evangelos Tsionos, Paula "
 "Malinowska, and Maryna Azeez</span>"
 msgstr ""
+"<span class=\"meta-label\">チーム</span><span class=\"meta-value\">和久井えり"
+"か、<wbr>Alisha Daudi、<wbr>Parinishta Thirumavalavan、<wbr>Evangelos Tsionos"
+"、<wbr>Paula Malinowska、<wbr>Maryna Azeez</span>"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div:198-9
 msgid ""
 "<span class=\"meta-label\">Location</span><span class=\"meta-value\">"
 "Spitalfields City Farm, London</span>"
 msgstr ""
+"<span class=\"meta-label\">場所</span><span class=\"meta-value\">"
+"スピタルフィールズ・シティファーム<wbr>（ロンドン）</span>"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h2:206-7
 msgid "Overview"
@@ -149,6 +171,14 @@ msgid ""
 "charity, a community space before it is a farm, serving a richly diverse "
 "local population including a significant Bangladeshi community."
 msgstr ""
+"スピタルフィールズ・シティファームは、<wbr>ロンドンに<wbr>12か<wbr>所あ"
+"る<wbr>都市型農園の<wbr>ひとつです。<wbr>第二次世界大戦で<wbr>爆撃を<wbr>受け"
+"た<wbr>土地に、<wbr>1978年に<wbr>つくられました。<wbr>それから<wbr>40年以上"
+"に<wbr>わたって、<wbr>地域の<wbr>人たちの<wbr>憩いの<wbr>場に<wbr>なっていま"
+"す。<wbr>タワーハムレッツ区が<wbr>所有し、<wbr>チャリティ団体と<wbr>して<wbr>"
+"運営されています。<wbr>農場である<wbr>前に<wbr>地域の<wbr>人たちが<wbr>集ま"
+"る<wbr>場所であり、<wbr>バングラデシュ系の<wbr>大きな<wbr>コミュニティを<wbr>"
+"はじめ、<wbr>さまざまな<wbr>背景を<wbr>持つ<wbr>住民が<wbr>訪れます。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.p:208-7
 msgid ""
@@ -157,10 +187,16 @@ msgid ""
 "required resisting the pull toward solutions and embracing a more open, "
 "participatory way of doing research."
 msgstr ""
+"私たちに<wbr>与えられた<wbr>課題は、<wbr>問題を<wbr>解決する<wbr>ことではなく"
+"、<wbr>地域の<wbr>人たちと<wbr>ファームの<wbr>関係を<wbr>探り、<wbr>そこ"
+"に<wbr>ある<wbr>価値観や<wbr>願い、<wbr>日々の<wbr>経験を<wbr>理解する<wbr>こ"
+"とでした。<wbr>その<wbr>ためには、<wbr>すぐに<wbr>解決策を<wbr>考えたくな"
+"る<wbr>気持ちを<wbr>抑え、<wbr>より<wbr>オープンで<wbr>参加型の<wbr>リサーチ"
+"の<wbr>進め方を<wbr>取り入れる<wbr>必要が<wbr>ありました。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:210-27
 msgid "Participants"
-msgstr ""
+msgstr "参加者"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:210-69
 msgid "10"
@@ -168,11 +204,11 @@ msgstr ""
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:210-101
 msgid "Across 4 workshop rounds"
-msgstr ""
+msgstr "計4回の<wbr>ワークショップ"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:211-27
 msgid "Workshop rounds"
-msgstr ""
+msgstr "ワークショップの<wbr>回数"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:211-72
 msgid "4"
@@ -180,11 +216,11 @@ msgstr ""
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:211-103
 msgid "Tourists, students, farm staff"
-msgstr ""
+msgstr "観光客、<wbr>学生、<wbr>農場スタッフ"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:212-27
 msgid "Community groups"
-msgstr ""
+msgstr "地域団体"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:212-73
 msgid "3"
@@ -192,11 +228,11 @@ msgstr ""
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:212-104
 msgid "Distinct participant types"
-msgstr ""
+msgstr "参加者の<wbr>種類"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h2:217-7
 msgid "The challenge"
-msgstr ""
+msgstr "課題"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.p:218-7
 msgid ""
@@ -205,10 +241,16 @@ msgid ""
 "engaged community members. But our research goal was intentionally not about "
 "solving these problems."
 msgstr ""
+"ファームは<wbr>現実的な<wbr>課題を<wbr>抱えていました。<wbr>維持費は<wbr>月3"
+"万5,000ポンド、<wbr>25年の<wbr>賃貸契約は<wbr>残り<wbr>9年。<wbr>さらに"
+"、<wbr>気軽に<wbr>訪れる<wbr>人を、<wbr>地域の<wbr>活動に<wbr>積極的に<wbr>関"
+"わる<wbr>メンバーに<wbr>つなげることにも<wbr>苦労していました。<wbr>ただし"
+"、<wbr>私たちは<wbr>あえて、<wbr>これらの<wbr>問題の<wbr>解決を<wbr>リサーチ"
+"の<wbr>目的にはしませんでした。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div:220-9
 msgid "Methodological decision"
-msgstr ""
+msgstr "手法の<wbr>選択"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.p:221-9
 msgid ""
@@ -218,10 +260,17 @@ msgid ""
 "generate richer, more generative data about the community's relationship "
 "with the space."
 msgstr ""
+"私たちは、<wbr>不満ではなく<wbr>願いに<wbr>目を<wbr>向ける<wbr>ことを<wbr>選"
+"びました。<wbr>以前の<wbr>事例で、<wbr>問題に<wbr>焦点を<wbr>当てた<wbr>問い"
+"かけからは<wbr>参加者の<wbr>否定的で<wbr>悲観的な<wbr>意見しか<wbr>出て<wbr>"
+"こなかった<wbr>ため、<wbr>あえて<wbr>問題点から<wbr>問いかける<wbr>やり方"
+"は<wbr>避けました。<wbr>地域の<wbr>人たちと<wbr>この<wbr>場所との<wbr>関係"
+"に<wbr>ついて、<wbr>より<wbr>豊かで、<wbr>新しい<wbr>アイデアに<wbr>つなが"
+"る<wbr>データを<wbr>引き出したいと<wbr>考えました。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h2:226-7
 msgid "Research process"
-msgstr ""
+msgstr "リサーチの<wbr>プロセス"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:229-11
 msgid "Phase 1"
@@ -229,7 +278,7 @@ msgstr "フェーズ1"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:230-11
 msgid "Field visit &amp; stakeholder interviews"
-msgstr ""
+msgstr "現地訪問と<wbr>関係者インタビュー"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:231-11
 msgid ""
@@ -239,10 +288,18 @@ msgid ""
 "pigs, rescued battery hens, and Lutfun, a dedicated Bangladeshi gardener "
 "growing South Asian crops for the local community in Tower Hamlets."
 msgstr ""
+"ファームを<wbr>訪れ、<wbr>責任者の<wbr>フィリップさんと<wbr>ツアーガイド"
+"の<wbr>エマさんに<wbr>話を<wbr>聞き、<wbr>ファームの<wbr>歴史や<wbr>財政状況"
+"、<wbr>地域との<wbr>つながりに<wbr>ついて<wbr>学びました。<wbr>ガイド付き"
+"ツアーで、<wbr>ファームの<wbr>全体像が<wbr>わかりました。<wbr>ロバや<wbr>ヤギ"
+"、<wbr>豚、<wbr>狭い<wbr>ケージから<wbr>保護された<wbr>鶏、<wbr>そして<wbr>"
+"タワーハムレッツの<wbr>地域の<wbr>人たちの<wbr>ために<wbr>南アジアの<wbr>野菜"
+"を<wbr>熱心に<wbr>育てている、<wbr>バングラデシュ出身の<wbr>ルトファンさん"
+"が<wbr>いました。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:232-11
 msgid "Field visit and stakeholder interviews at Spitalfields City Farm"
-msgstr ""
+msgstr "スピタルフィールズ・シティファームでの現地訪問と関係者インタビュー"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:235-11
 msgid "Phase 2"
@@ -250,7 +307,7 @@ msgstr "フェーズ2"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:236-11
 msgid "Team ideation &amp; method selection"
-msgstr ""
+msgstr "チームでの<wbr>アイデア出しと<wbr>手法の<wbr>選択"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:237-11
 msgid ""
@@ -260,10 +317,18 @@ msgid ""
 "Voice (FarmVoice) activity, and ours creating the \"Magical Farm Workshop\" "
 "using Lego Serious Play and craft materials."
 msgstr ""
+"講義で<wbr>Lego Serious Playを<wbr>体験し、<wbr>ブロックで<wbr>形を<wbr>つく"
+"る<wbr>ことで、<wbr>言葉にしに<wbr>くいことも<wbr>表現できると<wbr>実感しまし"
+"た。<wbr>そこで、<wbr>この<wbr>手法を<wbr>地域の<wbr>人たちとの<wbr>"
+"ワークショップに<wbr>応用する<wbr>ことを<wbr>私が<wbr>提案しました。<wbr>私た"
+"ちは<wbr>2つの<wbr>グループに<wbr>分かれました。<wbr>一方の<wbr>グループ"
+"は<wbr>フォトボイス<wbr>（FarmVoice）の<wbr>アクティビティを<wbr>行い、<wbr>"
+"私たちの<wbr>グループは<wbr>Lego Serious Playと<wbr>工作用の<wbr>材料を<wbr>"
+"使って<wbr>「魔法の<wbr>農場ワークショップ」を<wbr>企画しました。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:238-11
 msgid "Team ideation and method selection"
-msgstr ""
+msgstr "チームでのアイデア出しと手法の選択"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:241-11
 msgid "Phase 3"
@@ -271,7 +336,7 @@ msgstr "フェーズ3"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:242-11
 msgid "Workshop design &amp; facilitation script"
-msgstr ""
+msgstr "ワークショップの<wbr>設計と<wbr>進行台本"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:243-11
 msgid ""
@@ -281,10 +346,18 @@ msgid ""
 "the farm to explore where their ideas would \"live.\" I also designed "
 "posters to recruit participants on the day."
 msgstr ""
+"私は、<wbr>進行台本、<wbr>グラウンドルール、<wbr>タスク構成の<wbr>設計を<wbr>"
+"主導しました。<wbr>タスクは、<wbr>問題点ではなく、<wbr>これからの<wbr>姿へ"
+"の<wbr>思いや<wbr>一人<wbr>ひとりの<wbr>価値観に<wbr>焦点を<wbr>当てた<wbr>も"
+"のでした。<wbr>参加者が<wbr>ブロックで<wbr>作品を<wbr>つくり、<wbr>それ"
+"を<wbr>ファームの<wbr>地図の<wbr>上に<wbr>置いて、<wbr>自分の<wbr>アイデア"
+"が<wbr>「どこに<wbr>あると<wbr>よいか」を<wbr>考える<wbr>流れに<wbr>しました"
+"。<wbr>また、<wbr>当日、<wbr>参加者を<wbr>募る<wbr>ための<wbr>ポスターも<wbr>"
+"デザインしました。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:244-11
 msgid "Workshop design and facilitation script"
-msgstr ""
+msgstr "ワークショップの設計と進行台本"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:247-11
 msgid "Phase 4"
@@ -292,7 +365,7 @@ msgstr "フェーズ4"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:248-11
 msgid "Pilot test"
-msgstr ""
+msgstr "パイロットテスト"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:249-11
 msgid ""
@@ -301,10 +374,17 @@ msgid ""
 "limited Lego) to \"what does nature mean to you?\" We updated the ground "
 "rules based on feedback, ending with \"have fun\" to set a lighter tone."
 msgstr ""
+"チームの<wbr>メンバーで<wbr>パイロットテストを<wbr>実施しました。<wbr>私"
+"が<wbr>進行役を<wbr>務め、<wbr>チームで<wbr>ウォーミングアップの<wbr>タスク"
+"を<wbr>改良しました。<wbr>「好きな<wbr>農場の<wbr>動物を<wbr>つくってみよう」"
+"は<wbr>ブロックの<wbr>数が<wbr>限られていて<wbr>難しすぎた<wbr>ため、<wbr>「"
+"あなたに<wbr>とって<wbr>自然とは？」に<wbr>変更しました。<wbr>フィードバック"
+"を<wbr>もとに<wbr>グラウンドルールも<wbr>見直し、<wbr>最後に<wbr>「楽しもう」"
+"を<wbr>加えて、<wbr>和やかな<wbr>雰囲気に<wbr>なるようにしました。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:250-11
 msgid "Pilot test session"
-msgstr ""
+msgstr "パイロットセッション"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:253-11
 msgid "Phase 5"
@@ -312,7 +392,7 @@ msgstr "フェーズ5"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:254-11
 msgid "Community workshop"
-msgstr ""
+msgstr "地域の<wbr>人たちとの<wbr>ワークショップ"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:255-11
 msgid ""
@@ -320,20 +400,30 @@ msgid ""
 "come to see the donkeys, HCID classmates, and, most valuably, three members "
 "of the farm staff. I facilitated all four rounds."
 msgstr ""
+"ワークショップは<wbr>計4回、<wbr>合計10名が<wbr>参加しました。<wbr>ロバ"
+"を<wbr>見に<wbr>来たベルギー人の<wbr>観光客2名、<wbr>大学院の<wbr>"
+"クラスメート、<wbr>そして<wbr>ファームの<wbr>スタッフ3名です。<wbr>中でも"
+"、<wbr>スタッフの<wbr>参加は<wbr>特に<wbr>貴重でした。<wbr>4回すべてで、<wbr>"
+"私が<wbr>進行役を<wbr>務めました。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:256-11
 msgid "Community workshop session"
-msgstr ""
+msgstr "コミュニティワークショップの様子"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h2:262-7
 msgid "Workshop script"
-msgstr ""
+msgstr "ワークショップの<wbr>進行台本"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.p:263-7
 msgid ""
 "The final script opened with five ground rules, refined after the pilot to "
 "set a comfortable, judgment-free tone before anyone picked up a brick."
 msgstr ""
+"最終版の<wbr>進行台本は、<wbr>5つの<wbr>グラウンドルールから<wbr>始まります"
+"。<wbr>パイロットを<wbr>経て<wbr>見直した<wbr>もので、<wbr>誰かが<wbr>"
+"ブロックを<wbr>手に<wbr>取る<wbr>前に、<wbr>どんな<wbr>意見も<wbr>否定されな"
+"い、<wbr>安心して<wbr>参加できる<wbr>雰囲気を<wbr>つくる<wbr>ことを<wbr>目指"
+"しました。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div:264-7
 msgid ""
@@ -342,54 +432,71 @@ msgid ""
 "class=\"rule-pill\">Wellbeing</span> <span class=\"rule-pill\">Have fun</"
 "span>"
 msgstr ""
+"<span class=\"rule-pill\">尊重し合う<wbr></span> <span class=\"rule-pill\">秘"
+"密を<wbr>守る<wbr></span> <span class=\"rule-pill\">否定しない<wbr></span> "
+"<span class=\"rule-pill\">無理を<wbr>しない<wbr></span> <span class=\"rule-"
+"pill\">楽しもう</span>"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h3:271-7
 msgid "Warm-up"
-msgstr ""
+msgstr "ウォーミングアップ"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.p:272-7
 msgid ""
 "\"What does nature mean to you?\" — a low-stakes prompt to get everyone "
 "comfortable building with Lego before moving into farm-specific tasks."
 msgstr ""
+"「あなたに<wbr>とって<wbr>自然とは？」――ファームに<wbr>ついての<wbr>タスク"
+"に<wbr>入る<wbr>前に、<wbr>全員が<wbr>ブロックで<wbr>形を<wbr>つくること"
+"に<wbr>慣れる<wbr>ための、<wbr>気軽な<wbr>問いかけです。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h3:273-7
 msgid "Task 1"
-msgstr ""
+msgstr "タスク1"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.p:274-7
 msgid ""
 "Build something that represents your relationship with Spitalfields City "
 "Farm: a memory, a feeling, or a value the farm holds for you."
 msgstr ""
+"スピタルフィールズ・シティファームと<wbr>あなたの<wbr>関係を<wbr>表す<wbr>も"
+"のを<wbr>つくってみましょう。<wbr>思い出や<wbr>気持ち、<wbr>あなたに<wbr>とっ"
+"て<wbr>この<wbr>ファームが<wbr>大切な<wbr>理由など、<wbr>何でもかまいません。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h3:275-7
 msgid "Task 2"
-msgstr ""
+msgstr "タスク2"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.p:276-7
 msgid ""
 "Build a vision for what you'd want the farm to become, or keep being, in the "
 "future."
 msgstr ""
+"この<wbr>ファームに、<wbr>これから<wbr>どんな<wbr>場所に<wbr>なってほしいか"
+"、<wbr>あるいは<wbr>どんな<wbr>場所であり続けて<wbr>ほしいか。<wbr>あなた"
+"の<wbr>思い描く<wbr>未来の<wbr>姿を<wbr>つくってみましょう。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h3:277-7
 msgid "Task 3"
-msgstr ""
+msgstr "タスク3"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.p:278-7
 msgid ""
 "Place your artefacts on a map of the farm, showing where your ideas would "
 "\"live\" and why, then talk through your choices with the group."
 msgstr ""
+"つくった<wbr>作品を<wbr>ファームの<wbr>地図の<wbr>上に<wbr>置き、<wbr>"
+"アイデアが<wbr>「どこに<wbr>あると<wbr>よいか」と<wbr>その<wbr>理由を<wbr>示"
+"しましょう。<wbr>その<wbr>あと、<wbr>なぜ<wbr>そこを<wbr>選んだのかを<wbr>"
+"グループで<wbr>話してみましょう。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h2:282-7
 msgid "Key findings"
-msgstr ""
+msgstr "主な<wbr>知見"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h3:283-7
 msgid "Emergent collaboration among farm staff"
-msgstr ""
+msgstr "ファームの<wbr>スタッフ同士に<wbr>自然と<wbr>生まれた<wbr>協力"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.p:284-7
 msgid ""
@@ -400,10 +507,19 @@ msgid ""
 "other and with the farm, and revealed something about the social fabric of "
 "the community that no interview question could have directly surfaced."
 msgstr ""
+"最も<wbr>重要な<wbr>発見は、<wbr>ファームの<wbr>スタッフとの<wbr>セッションか"
+"ら<wbr>得られました。<wbr>他の<wbr>グループが<wbr>それぞれ個別に<wbr>組み立て"
+"ていたのに<wbr>対し、<wbr>3人の<wbr>スタッフは<wbr>誰に<wbr>言われる<wbr>でも"
+"なく、<wbr>自分の<wbr>ブロックを<wbr>つなぎ合わせて、<wbr>ひとつの<wbr>作品"
+"を<wbr>つくり<wbr>始めました。<wbr>スタッフが<wbr>互いに、そして<wbr>ファーム"
+"と<wbr>どれほど<wbr>深い<wbr>つながりを<wbr>感じているかが<wbr>表れた<wbr>瞬"
+"間でした。<wbr>インタビューの<wbr>質問では<wbr>直接<wbr>引き出せない、<wbr>こ"
+"の<wbr>コミュニティの<wbr>人と<wbr>人との<wbr>つながり方が<wbr>見えてきました"
+"。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h3:285-7
 msgid "Outsiders as a data source"
-msgstr ""
+msgstr "外から<wbr>来た<wbr>人の<wbr>視点も<wbr>貴重な<wbr>データに"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.p:286-7
 msgid ""
@@ -412,10 +528,16 @@ msgid ""
 "participation offered insights into why people choose Spitalfields Farm over "
 "other London farms, a question relevant to the farm's visibility and appeal."
 msgstr ""
+"SNSで<wbr>この<wbr>ファームを<wbr>知り、<wbr>ロバを<wbr>見る<wbr>ために<wbr>"
+"わざわざ訪れた<wbr>ベルギー人の<wbr>観光客は、<wbr>思いがけない<wbr>視点"
+"を<wbr>与えてくれました。<wbr>ロンドンに<wbr>ある<wbr>他の<wbr>ファームではな"
+"く、<wbr>なぜスピタルフィールズ・シティファームを<wbr>選ぶのか。<wbr>そ"
+"の<wbr>理由に<wbr>ついての<wbr>ヒントが<wbr>得られました。<wbr>これは、<wbr>"
+"ファームの<wbr>知名度や<wbr>魅力にも<wbr>関わる<wbr>大切な<wbr>問いです。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h3:287-7
 msgid "Silence as a feature, not a bug"
-msgstr ""
+msgstr "沈黙は<wbr>バグではなく<wbr>仕様"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.p:288-7
 msgid ""
@@ -425,10 +547,18 @@ msgid ""
 "everyone built independently, each artefact was unique, preventing social "
 "influence on responses even when participants were working simultaneously."
 msgstr ""
+"ワークショップは<wbr>手を<wbr>動かして<wbr>つくることが<wbr>中心だった<wbr>た"
+"め、<wbr>参加者に<wbr>とって<wbr>沈黙は<wbr>自然で、<wbr>心地よい<wbr>もので"
+"した。<wbr>インタビュー形式の<wbr>リサーチでは、<wbr>沈黙は<wbr>気まずく<wbr>"
+"感じられたり、<wbr>関心が<wbr>ない<wbr>サインと<wbr>受け取られたりする<wbr>こ"
+"とがあります。<wbr>それとは<wbr>対照的です。<wbr>全員が<wbr>それぞれ自分"
+"の<wbr>作品を<wbr>つくった<wbr>ため、<wbr>一つひとつが<wbr>違う<wbr>もの"
+"に<wbr>なりました。<wbr>同じ<wbr>場で<wbr>同時に<wbr>作業していても、<wbr>周"
+"りの<wbr>人の<wbr>影響を<wbr>受けに<wbr>くかったのです。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h3:289-7
 msgid "FarmVoice: photographs as another way in"
-msgstr ""
+msgstr "FarmVoice：写真と<wbr>いう、<wbr>もう<wbr>ひとつの<wbr>入り口"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.p:290-7
 msgid ""
@@ -439,10 +569,18 @@ msgid ""
 "of city and farm,\" reinforcing what we were seeing independently in the "
 "Lego Serious Play sessions."
 msgstr ""
+"同時に<wbr>行った<wbr>FarmVoiceの<wbr>ワークショップでは、<wbr>「あなた"
+"に<wbr>とって<wbr>この<wbr>ファームとは？」<wbr>「心が<wbr>ときめく<wbr>もの"
+"」と<wbr>いった<wbr>問いかけに、<wbr>写真で<wbr>答えて<wbr>もらいました"
+"。<wbr>回答には、<wbr>家族や<wbr>コミュニティ、<wbr>居場所と<wbr>いった<wbr>"
+"テーマが<wbr>共通して<wbr>見られました。<wbr>ある<wbr>参加者は、<wbr>ファーム"
+"を<wbr>「都会と<wbr>農場が<wbr>なめらかに<wbr>溶け合った<wbr>場所」と<wbr>表"
+"現しています。<wbr>これは、<wbr>私たちが<wbr>Lego Serious Playの<wbr>"
+"セッションで<wbr>別に<wbr>見ていた<wbr>傾向とも<wbr>一致する<wbr>ものでした。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h2:294-7
 msgid "From research to proposals"
-msgstr ""
+msgstr "リサーチから<wbr>提案へ"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.p:295-7
 msgid ""
@@ -451,14 +589,20 @@ msgid ""
 "the community's relationship with the farm without losing its human, hands-"
 "on character."
 msgstr ""
+"2つの<wbr>ワークショップで<wbr>得られた<wbr>知見を<wbr>もとに、<wbr>未来"
+"の<wbr>可能性を<wbr>描いた<wbr>4つの<wbr>コンセプトを<wbr>つくり、<wbr>最終発"
+"表会で<wbr>紹介しました。<wbr>どれも、<wbr>ファームならではの<wbr>人の<wbr>ぬ"
+"くもりや、<wbr>手で<wbr>触れて<wbr>関わる<wbr>良さを<wbr>失わずに、<wbr>"
+"テクノロジーで<wbr>地域の<wbr>人たちと<wbr>ファームの<wbr>つながりを<wbr>深め"
+"る<wbr>方法を、<wbr>それぞれ違う<wbr>角度から<wbr>探った<wbr>ものです。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:298-11
 msgid "Tycoon Rats Farm concept"
-msgstr ""
+msgstr "タイクーン・ラッツ・ファームのコンセプト"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:299-11
 msgid "Tycoon Rats Farm"
-msgstr ""
+msgstr "タイクーン・ラッツ・ファーム"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:300-11
 msgid ""
@@ -466,14 +610,19 @@ msgid ""
 "and the farm's resident rats \"negotiate\" shared space, reframing a usual "
 "nuisance as a relationship worth designing for rather than against."
 msgstr ""
+"AIの<wbr>音声通訳を<wbr>使って、<wbr>ファームの<wbr>人たちと<wbr>そこに<wbr>"
+"住むネズミが、<wbr>場所の<wbr>使い方を<wbr>「交渉」<wbr>できるように<wbr>す"
+"る<wbr>遊び心の<wbr>ある<wbr>コンセプトです。<wbr>ふだんは<wbr>厄介者の<wbr>"
+"ネズミを、<wbr>追い<wbr>払う<wbr>対象ではなく、<wbr>共に<wbr>暮らす相手"
+"と<wbr>して<wbr>デザインし直しています。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:303-11
 msgid "Spitalfields Farm Portal concept"
-msgstr ""
+msgstr "スピタルフィールズ・ファーム・ポータルのコンセプト"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:304-11
 msgid "Spitalfields Farm Portal"
-msgstr ""
+msgstr "スピタルフィールズ・ファーム・ポータル"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:305-11
 msgid ""
@@ -481,14 +630,18 @@ msgid ""
 "farm into community spaces, so people who can't visit in person can still "
 "feel part of it."
 msgstr ""
+"ファームの<wbr>音や<wbr>匂い、<wbr>ライブ映像を<wbr>地域の<wbr>施設に<wbr>届"
+"ける、<wbr>五感で<wbr>感じられる<wbr>ボックスです。<wbr>直接ファームを<wbr>訪"
+"れる<wbr>ことができない<wbr>人も、<wbr>ファームの<wbr>一員のように<wbr>感じら"
+"れます。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:308-11
 msgid "Smart Seeds Capsule concept"
-msgstr ""
+msgstr "スマートシードカプセルのコンセプト"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:309-11
 msgid "Smart Seeds Capsule"
-msgstr ""
+msgstr "スマートシードカプセル"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:310-11
 msgid ""
@@ -496,14 +649,18 @@ msgid ""
 "people walk through the city, turning everyday movement into small acts of "
 "urban rewilding."
 msgstr ""
+"靴に<wbr>取り付ける<wbr>カプセルと<wbr>専用アプリで、<wbr>街を<wbr>歩く<wbr>"
+"たびに<wbr>野の<wbr>花の<wbr>種を<wbr>まく<wbr>コンセプトです。<wbr>毎日"
+"の<wbr>移動が、<wbr>街に<wbr>自然を<wbr>取り戻す<wbr>小さな<wbr>アクション"
+"に<wbr>変わります。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.img[alt]:313-11
 msgid "Spitalfields Social Pot concept"
-msgstr ""
+msgstr "スピタルフィールズ・ソーシャルポットのコンセプト"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.h3:314-11
 msgid "Spitalfields Social Pot"
-msgstr ""
+msgstr "スピタルフィールズ・ソーシャル・ポット"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:315-11
 msgid ""
@@ -511,6 +668,10 @@ msgid ""
 "\"Mr. Holmes\" the pig, whose health and wellbeing could be monitored and "
 "shared with the volunteers who care for him."
 msgstr ""
+"IoTを<wbr>使った<wbr>コミュニティガーデンと<wbr>動物の<wbr>お世話の<wbr>しく"
+"みを、<wbr>豚の<wbr>「ホームズさん」を<wbr>例に<wbr>描いた<wbr>コンセプトです"
+"。<wbr>ホームズさんの<wbr>体調や<wbr>様子を<wbr>見守り、<wbr>お世話を<wbr>す"
+"る<wbr>ボランティアと<wbr>共有できます。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h2:321-7
 msgid "What I learned"
@@ -518,7 +679,7 @@ msgstr "学んだ<wbr>こと"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:324-11
 msgid "On facilitation"
-msgstr ""
+msgstr "ファシリテーションに<wbr>ついて"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:325-11
 msgid ""
@@ -528,10 +689,18 @@ msgid ""
 "corrected by teammates in the moment, while uncomfortable, was genuinely "
 "useful. Facilitation is a skill that only improves through practice."
 msgstr ""
+"ワークショップの<wbr>ファシリテーターを<wbr>引き受けたのは、<wbr>人前で<wbr>"
+"話すことへの<wbr>苦手意識を<wbr>克服したかったからです。<wbr>4回を<wbr>通し"
+"て<wbr>かなり<wbr>上達しましたが、<wbr>落ち着いて<wbr>その<wbr>場に<wbr>向き"
+"合うよりも、<wbr>立ったまま<wbr>緊張してしまう<wbr>癖が<wbr>あることにも<wbr>"
+"気づきました。<wbr>その<wbr>場で<wbr>チームメイトに<wbr>指摘された<wbr>ことは"
+"、<wbr>居心地の<wbr>悪さは<wbr>あった<wbr>ものの、<wbr>本当に<wbr>役に<wbr>立"
+"ちました。<wbr>ファシリテーションは、<wbr>練習を<wbr>重ねる<wbr>ことでし"
+"か<wbr>向上しない<wbr>スキルです。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:328-11
 msgid "On participatory design methodology"
-msgstr ""
+msgstr "参加型デザイン手法に<wbr>ついて"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:329-11
 msgid ""
@@ -540,10 +709,17 @@ msgid ""
 "decision to use a making-based method allowed people who wouldn't have "
 "spoken freely in an interview to participate meaningfully."
 msgstr ""
+"リサーチの<wbr>目的を<wbr>どう<wbr>立てるかが、<wbr>データの<wbr>質を<wbr>左"
+"右します。<wbr>あえて<wbr>問題点に<wbr>焦点を<wbr>当てなかった<wbr>ことで"
+"、<wbr>人々の<wbr>願いが<wbr>見え、<wbr>新しい<wbr>アイデアに<wbr>つなが"
+"る<wbr>インサイトを<wbr>得る<wbr>ことができました。<wbr>手を<wbr>動かし"
+"て<wbr>つくる<wbr>手法を<wbr>選んだ<wbr>ことで、<wbr>インタビューだった"
+"ら<wbr>自由に<wbr>話しに<wbr>くかったかもしれない<wbr>人も、<wbr>しっかり"
+"と<wbr>参加できるようになりました。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:332-11
 msgid "On research planning"
-msgstr ""
+msgstr "リサーチ計画に<wbr>ついて"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:333-11
 msgid ""
@@ -552,10 +728,17 @@ msgid ""
 "aligning on participant criteria before going into the field, and the value "
 "of pilot testing for time management as well as task design."
 msgstr ""
+"もう<wbr>一方の<wbr>グループは<wbr>観光客との<wbr>時間が<wbr>長くなりすぎて"
+"、<wbr>ファームの<wbr>スタッフに<wbr>参加して<wbr>もらうことができず、<wbr>せ"
+"っかくの<wbr>機会を<wbr>逃してしまいました。<wbr>現場に<wbr>出る<wbr>前に"
+"、<wbr>どんな<wbr>人に<wbr>参加して<wbr>もらうかを<wbr>チームですり合わせ"
+"て<wbr>おく<wbr>ことの<wbr>大切さ、<wbr>そして<wbr>パイロットが<wbr>タスク設"
+"計だけでなく<wbr>時間配分にも<wbr>役立つことを、<wbr>改めて<wbr>実感しました"
+"。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:336-11
 msgid "On moving away from solutionism"
-msgstr ""
+msgstr "すぐに<wbr>解決策を<wbr>求めない<wbr>こと"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.p:337-11
 msgid ""
@@ -565,6 +748,14 @@ msgid ""
 "jumping to \"what should we build?\", was one of the most intellectually "
 "challenging and rewarding aspects of the work."
 msgstr ""
+"コンピューターサイエンスと<wbr>AIを<wbr>学んできた<wbr>私は、<wbr>問題を<wbr>"
+"見つけたら<wbr>すぐに<wbr>解決策を<wbr>考えるように<wbr>身に<wbr>つけてきまし"
+"た。<wbr>この<wbr>プロジェクトは、<wbr>そんな<wbr>私の<wbr>考え方の<wbr>クセ"
+"に<wbr>あえて<wbr>逆らう<wbr>ものでした。<wbr>「何を<wbr>つくろうか？」"
+"と<wbr>すぐに<wbr>飛びつかず、<wbr>答えの<wbr>決まっていない<wbr>探索に<wbr>"
+"じっくり<wbr>向き合う。<wbr>それを<wbr>身に<wbr>つける<wbr>ことは、<wbr>こ"
+"の<wbr>プロジェクトの<wbr>中でも<wbr>特に<wbr>頭を<wbr>使い、そして<wbr>最"
+"も<wbr>やりが<wbr>いを<wbr>感じた<wbr>部分でした。"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.h2:343-7
 msgid "Skills demonstrated"
@@ -580,6 +771,13 @@ msgid ""
 "class=\"skill-tag\">Research framing</span> <span class=\"skill-tag\">"
 "Community engagement</span>"
 msgstr ""
+"<span class=\"skill-tag\">ワークショップの<wbr>ファシリテーション</span> "
+"<span class=\"skill-tag\">参加型デザイン</span> <span class=\"skill-tag\">"
+"Lego Serious Play</span> <span class=\"skill-tag\">関係者インタビュー</span> "
+"<span class=\"skill-tag\">フィールドリサーチ</span> <span class=\"skill-"
+"tag\">パイロットテスト</span> <span class=\"skill-tag\">振り返りと<wbr>改善</"
+"span> <span class=\"skill-tag\">リサーチの<wbr>問いの<wbr>設計</span> <span "
+"class=\"skill-tag\">地域との<wbr>協働</span>"
 
 #: participatory-design.html%2Bhtml.body.div.div[aria-label]:361-3
 msgid "Expanded image preview"

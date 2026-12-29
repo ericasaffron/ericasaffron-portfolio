@@ -165,7 +165,7 @@ msgstr "プロフィールを<wbr>詳しく<wbr>見る<wbr> →"
 
 #: index.html%2Bhtml.body.main.section.div.div:93-9
 msgid "What I do"
-msgstr "提供サービス "
+msgstr "提供サービス"
 
 #: index.html%2Bhtml.body.main.section.div.div.div.div:100-13
 msgid "UX Design"
