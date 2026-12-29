@@ -434,7 +434,7 @@ msgid ""
 "span>"
 msgstr ""
 "<span class=\"rule-pill\">お互いを<wbr>尊重する</span> <span class=\"rule-"
-"pill\">ここだけの<wbr>話にする</span> <span class=\"rule-pill\">否定しない</"
+"pill\">プライバシーを<wbr>守る</span> <span class=\"rule-pill\">否定しない</"
 "span> <span class=\"rule-pill\">無理を<wbr>しない</span> <span class=\"rule-"
 "pill\">楽しむ</span>"
 
