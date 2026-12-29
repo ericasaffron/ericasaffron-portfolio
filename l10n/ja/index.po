@@ -189,8 +189,8 @@ msgid ""
 "High-fidelity interfaces and design systems for web, mobile, and mixed "
 "reality platforms."
 msgstr ""
-"ウェブ、<wbr>モバイル、<wbr>MR<wbr>（複合現実）<wbr>向けの<wbr>ハイファイ"
-"な<wbr>インターフェースや<wbr>デザインシステムを<wbr>デザインします。"
+"ウェブ、<wbr>モバイル、<wbr>MR<wbr>（複合現実）<wbr>向けに、<wbr>完成度"
+"の<wbr>高い<wbr>画面と<wbr>デザインシステムを<wbr>つくります。"
 
 #: index.html%2Bhtml.body.main.section.div.div.div.div:122-13
 msgid "User Research"
@@ -225,8 +225,8 @@ msgstr "ウェブアクセシビリティ診断"
 msgid ""
 "Comprehensive audits to ensure digital products are accessible to all users."
 msgstr ""
-"デジタルプロダクトを<wbr>誰もが<wbr>利用しやすい<wbr>ものに<wbr>する<wbr>ため"
-"、<wbr>包括的な<wbr>診断を<wbr>行います。"
+"誰もが<wbr>使いやすい<wbr>デジタルプロダクトを<wbr>目指して、<wbr>"
+"アクセシビリティを<wbr>総合的に<wbr>チェックします。"
 
 #: index.html%2Bhtml.body.main.section.div.div.div.div:151-13
 msgid "Web Design"
@@ -237,8 +237,8 @@ msgid ""
 "Responsive and visually appealing websites designed to provide an excellent "
 "user experience."
 msgstr ""
-"優れた<wbr>ユーザー体験を<wbr>届ける、<wbr>レスポンシブで<wbr>デザイン性"
-"の<wbr>高い<wbr>ウェブサイトを<wbr>制作します。"
+"スマートフォンから<wbr>パソコンまで、<wbr>どの<wbr>画面でも<wbr>見やすく"
+"、<wbr>使い心地の<wbr>よい<wbr>ウェブサイトを<wbr>制作します。"
 
 #: index.html%2Bhtml.body.main.section.div.div:161-9
 msgid "Selected Works"
