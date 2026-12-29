@@ -52,6 +52,21 @@
   .section { margin-bottom: 56px; }
   .section h2 { font-size: 22px; font-weight: 600; letter-spacing: -0.3px; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--gray-200); }
   .section h3 { font-size: 16px; font-weight: 600; margin: 24px 0 8px; }
+  .loop-fig { margin: 28px 0 8px; max-width: 420px; }
+  .loop-start { display: flex; flex-direction: column; align-items: flex-start; font-size: 13px; color: var(--gray-600); }
+  .loop-start::after { content: '↓'; content: '↓' / ''; color: var(--gray-400); font-size: 16px; line-height: 1; margin: 8px 0 8px calc(25% - 18px); }
+  .loop { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 36px 44px; }
+  .loop li { position: relative; display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--gray-200); background: var(--gray-100); border-radius: 100px; font-size: 14px; font-weight: 500; color: var(--black); text-align: center; line-height: 1.3; }
+  .loop li::after { position: absolute; color: var(--gray-400); font-size: 16px; line-height: 1; font-weight: 400; }
+  .loop li:nth-child(1) { grid-area: 1 / 1; }
+  .loop li:nth-child(1)::after { content: '→'; content: '→' / ''; left: 100%; top: 50%; transform: translate(14px, -50%); }
+  .loop li:nth-child(2) { grid-area: 1 / 2; }
+  .loop li:nth-child(2)::after { content: '↓'; content: '↓' / ''; top: 100%; left: 50%; transform: translate(-50%, 10px); }
+  .loop li:nth-child(3) { grid-area: 2 / 2; }
+  .loop li:nth-child(3)::after { content: '←'; content: '←' / ''; right: 100%; top: 50%; transform: translate(-14px, -50%); }
+  .loop li:nth-child(4) { grid-area: 2 / 1; }
+  .loop li:nth-child(4)::after { content: '↑'; content: '↑' / ''; bottom: 100%; left: 50%; transform: translate(-50%, -10px); }
+  .loop-fig figcaption { font-size: 13px; color: var(--gray-400); margin-top: 16px; line-height: 1.6; }
   .section p { font-size: 15px; line-height: 1.75; color: var(--gray-600); margin-bottom: 14px; }
   .section p:last-child { margin-bottom: 0; }
 
@@ -228,6 +243,16 @@
       <h2>How we approached it</h2>
       <p>We started by reviewing spatial games already on the platform to see how they handled menus and UI layout. With no kart racing equivalent, this gave us a starting point rather than a direct reference.</p>
       <p>From there we playtested early and often, watching where players hesitated, what they tried without being told, and where they got stuck. We kept the loop tight, test, share, prototype, test again, so problems surfaced before more engineering time went into them.</p>
+      <figure class="loop-fig">
+        <div class="loop-start">Reviewed existing spatial games</div>
+        <ol class="loop">
+          <li>Test</li>
+          <li>Share</li>
+          <li>Prototype</li>
+          <li>Test again</li>
+        </ol>
+        <figcaption>Our playtesting loop.</figcaption>
+      </figure>
     </div>
 
     <div class="section">
