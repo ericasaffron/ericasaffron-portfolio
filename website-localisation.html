@@ -69,6 +69,8 @@
   .insight { border-left: 3px solid var(--black); padding: 12px 0 12px 20px; margin: 20px 0; }
   .insight-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-400); margin-bottom: 6px; }
   .insight p { font-size: 14px; color: var(--gray-600); line-height: 1.65; margin: 0; }
+  .insight ul { font-size: 14px; color: var(--gray-600); line-height: 1.65; margin: 0; padding-left: 18px; list-style: disc; }
+  .insight li + li { margin-top: 6px; }
 
   /* English → Japanese pairs */
   .term-table { width: 100%; border-collapse: collapse; margin: 16px 0 8px; font-size: 14px; }
@@ -241,7 +243,12 @@
       </table>
       <div class="insight">
         <div class="insight-label">Why they changed</div>
-        <p>"Why choose me" became a statement of strengths, because asking the reader to choose you sounds pushy in Japanese. 繋がりましょう sounds like social networking, so the contact page uses the standard お気軽にご連絡ください. 電話 means a phone call, but the booking is a video call. And 主題 is the theme of a novel; on a form, the subject line is 件名.</p>
+        <ul>
+          <li>"Why choose me" became a statement of strengths: asking the reader to choose you sounds pushy in Japanese.</li>
+          <li><span lang="ja">繋がりましょう</span> sounds like social networking, so the contact page uses the standard <span lang="ja">お気軽にご連絡ください</span>.</li>
+          <li><span lang="ja">電話</span> means a phone call, but the booking is a video call, so it became <span lang="ja">オンライン面談</span>.</li>
+          <li><span lang="ja">主題</span> is the theme of a novel; on a form, the subject line is <span lang="ja">件名</span>.</li>
+        </ul>
       </div>
     </div>
 

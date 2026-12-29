@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 16:27+0100\n"
+"POT-Creation-Date: 2026-12-29 16:31+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -30,64 +30,64 @@ msgstr ""
 "スタイルガイドと用語集の作成、OmegaTでの機械翻訳のポストエディット、日本語読"
 "者に合わせたデザイン調整まで担当しました。"
 
-#: website-localisation.html%2Bhtml.body.div:119-3
+#: website-localisation.html%2Bhtml.body.div:121-3
 msgid "Skip to main content"
 msgstr "メインコンテンツへスキップ"
 
-#: website-localisation.html%2Bhtml.body.nav[aria-label]:121-3
+#: website-localisation.html%2Bhtml.body.nav[aria-label]:123-3
 msgid "Main"
 msgstr "メイン"
 
-#: website-localisation.html%2Bhtml.body.nav.div.a[aria-label]:123-7
+#: website-localisation.html%2Bhtml.body.nav.div.a[aria-label]:125-7
 msgid "Erica Saffron home"
 msgstr "和久井えりかのホーム"
 
-#: website-localisation.html%2Bhtml.body.nav.div.a.img[alt]:124-9
+#: website-localisation.html%2Bhtml.body.nav.div.a.img[alt]:126-9
 msgid "Erica Saffron"
 msgstr "和久井えりか"
 
-#: website-localisation.html%2Bhtml.body.nav.div.ul.li:127-9
+#: website-localisation.html%2Bhtml.body.nav.div.ul.li:129-9
 msgctxt "website-localisation.html+navLinks.li:1-2"
 msgid "Home"
 msgstr "ホーム"
 
-#: website-localisation.html%2Bhtml.body.nav.div.ul.li:128-9
+#: website-localisation.html%2Bhtml.body.nav.div.ul.li:130-9
 msgctxt "website-localisation.html+navLinks.li:2-2"
 msgid "Case studies"
 msgstr "ケーススタディ"
 
-#: website-localisation.html%2Bhtml.body.nav.div.ul.li:129-9
+#: website-localisation.html%2Bhtml.body.nav.div.ul.li:131-9
 msgctxt "website-localisation.html+navLinks.li:3-2"
 msgid "Blog"
 msgstr "ブログ"
 
-#: website-localisation.html%2Bhtml.body.nav.div.ul.li:130-9
+#: website-localisation.html%2Bhtml.body.nav.div.ul.li:132-9
 msgctxt "website-localisation.html+navLinks.li:4-2"
 msgid "About"
 msgstr "プロフィール"
 
-#: website-localisation.html%2Bhtml.body.nav.div.ul.li:131-9
+#: website-localisation.html%2Bhtml.body.nav.div.ul.li:133-9
 msgctxt "website-localisation.html+navLinks.li:5-2"
 msgid "Contact"
 msgstr "お問い合わせ"
 
-#: website-localisation.html%2Bhtml.body.nav.div.ul:131-47
+#: website-localisation.html%2Bhtml.body.nav.div.ul:133-47
 msgid "日本語"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.nav.div.button[aria-label]:134-7
+#: website-localisation.html%2Bhtml.body.nav.div.button[aria-label]:136-7
 msgid "Open navigation menu"
 msgstr "ナビゲーションメニューを開く"
 
-#: website-localisation.html%2Bhtml.body.nav.div.button[data-label-close]:134-7
+#: website-localisation.html%2Bhtml.body.nav.div.button[data-label-close]:136-7
 msgid "Close navigation menu"
 msgstr "ナビゲーションメニューを閉じる"
 
-#: website-localisation.html%2Bhtml.body.main.div:142-3
+#: website-localisation.html%2Bhtml.body.main.div:144-3
 msgid "All case studies"
 msgstr "すべてのケーススタディ"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div:146-9
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div:148-9
 msgid ""
 "<span class=\"tag\">Localisation</span> <span class=\"tag\">Japanese "
 "Translation</span> <span class=\"tag\">MTPE</span> <span class=\"tag\">"
@@ -96,11 +96,11 @@ msgstr ""
 "<span class=\"tag\">ローカライズ</span><span class=\"tag\">日本語翻訳</span>"
 "<span class=\"tag\">MTPE</span><span class=\"tag\">国際化</span>"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.h1:152-9
+#: website-localisation.html%2Bhtml.body.main.div.div.div.h1:154-9
 msgid "Japanese Localisation: This Website"
 msgstr "ポートフォリオサイトの日本語ローカライズ"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.p:153-9
+#: website-localisation.html%2Bhtml.body.main.div.div.div.p:155-9
 msgid ""
 "Making my portfolio work for Japanese recruiters and design teams: preparing "
 "the site for translation, setting a style guide and glossary, post-editing "
@@ -112,7 +112,7 @@ msgstr ""
 "ポストエディットに加え、日本語の表記や読みやすさに合わせてデザインも調整して"
 "います。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.img[alt]:155-11
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.img[alt]:157-11
 msgid ""
 "The homepage hero in English and Japanese side by side. The English version "
 "leads with the name Erica Saffron; the Japanese version shows 和久井えりか "
@@ -122,7 +122,7 @@ msgstr ""
 "Erica Saffron」を大きく見せ、日本語版は「和久井えりか」を小さめにして、"
 "キャッチコピー「迷わず使える体験をつくる。」を前面に出しています。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div:159-9
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div:161-9
 msgid ""
 "<span class=\"meta-label\">Role</span><span class=\"meta-value\">Translator, "
 "Localiser &amp; Designer</span>"
@@ -130,7 +130,7 @@ msgstr ""
 "<span class=\"meta-label\">役割</span><span class=\"meta-value\">翻訳者/"
 "ローカライザー/デザイナー</span>"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div:160-9
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div:162-9
 msgid ""
 "<span class=\"meta-label\">Timeline</span><span class=\"meta-value\">Dec "
 "2026</span>"
@@ -138,7 +138,7 @@ msgstr ""
 "<span class=\"meta-label\">期間</span><span class=\"meta-value\">2026年12月</"
 "span>"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div:161-9
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div:163-9
 msgid ""
 "<span class=\"meta-label\">Tools</span><span class=\"meta-value\">OmegaT, "
 "Google Cloud Translation API, Translate Toolkit, Claude</span>"
@@ -146,7 +146,7 @@ msgstr ""
 "<span class=\"meta-label\">ツール</span><span class=\"meta-value\">OmegaT、"
 "Google Cloud Translation API、Translate Toolkit、Claude</span>"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div:162-9
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div:164-9
 msgid ""
 "<span class=\"meta-label\">Languages</span><span class=\"meta-value\">"
 "English → Japanese</span>"
@@ -154,11 +154,11 @@ msgstr ""
 "<span class=\"meta-label\">言語</span><span class=\"meta-value\">英語 → 日本"
 "語</span>"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h2:170-7
+#: website-localisation.html%2Bhtml.body.main.div.div.h2:172-7
 msgid "Overview"
 msgstr "概要"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:171-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:173-7
 msgid ""
 "My portfolio was written in English. As I'm also eligible to work in Japan, "
 "I wanted a Japanese version so that Japanese-speaking teams could read about "
@@ -175,7 +175,7 @@ msgstr ""
 "テキストを抽出して翻訳したうえで、日本語のページは原文と翻訳から自動で生成す"
 "る仕組みです。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:172-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:174-7
 msgid ""
 "The goal was a Japanese site that reads as if it had been written in "
 "Japanese, not as a translation, for recruiters, hiring managers and design "
@@ -184,59 +184,59 @@ msgstr ""
 "目指したのは、採用担当者やマネージャー、デザイナーが違和感なく読める、最初か"
 "ら日本語で書かれたようなサイトです。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:174-27
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:176-27
 msgid "Pages"
 msgstr "ページ"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:174-62
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:176-62
 msgid "8"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:174-93
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:176-93
 msgid "Localised from one English source"
 msgstr "英語の原文からローカライズ"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:175-27
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:177-27
 msgid "Source words"
 msgstr "原文ワード数"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:175-69
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:177-69
 msgid "5.7k"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:175-103
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:177-103
 msgid "Across the site"
 msgstr "サイト全体で"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:176-27
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:178-27
 msgid "Glossary"
 msgstr "用語集"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:176-65
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:178-65
 msgid "38"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:176-97
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:178-97
 msgid "Terms fixed before translating"
 msgstr "翻訳前に確定した用語"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:177-27
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:179-27
 msgid "Style rules"
 msgstr "表記ルール"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:177-68
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:179-68
 msgid "13"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:177-100
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:179-100
 msgid "Decided up front"
 msgstr "翻訳前に決めたルール"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h2:182-7
+#: website-localisation.html%2Bhtml.body.main.div.div.h2:184-7
 msgid "Workflow"
 msgstr "ワークフロー"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:183-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:185-7
 msgid ""
 "The workflow follows standard localisation practice, so it would scale to "
 "more languages or a larger site."
@@ -244,47 +244,47 @@ msgstr ""
 "このワークフローは標準的なローカライズの手順に沿っているため、対応言語が増え"
 "たり、サイトの規模が大きくなったりしても応用できます。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:185-34
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:187-34
 msgid "1. Extract"
 msgstr "1. 抽出"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:185-81
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:187-81
 msgid ""
 "Every translatable string is pulled from the English HTML into translation "
 "files"
 msgstr "英語のHTMLから、翻訳が必要な文字列をすべて翻訳ファイルに取り出します。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:186-34
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:188-34
 msgid "2. Translate"
 msgstr "2. 翻訳"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:186-83
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:188-83
 msgid ""
 "Google's machine translation inside OmegaT, a CAT tool, with the glossary "
 "loaded"
 msgstr "CATツールのOmegaTで、用語集を読み込んだ状態でGoogleの機械翻訳を使用。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:187-34
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:189-34
 msgid "3. Post-edit"
 msgstr "3. ポストエディット"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:187-83
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:189-83
 msgid "Every segment reviewed and rewritten against the style guide"
 msgstr "スタイルガイドに沿って、すべてのセグメントを見直し・修正。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:188-34
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:190-34
 msgid "4. Build"
 msgstr "4. 生成"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:188-79
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:190-79
 msgid "Japanese pages generated, then checked in the browser"
 msgstr "日本語ページを生成し、ブラウザで表示を確認。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h3:190-7
+#: website-localisation.html%2Bhtml.body.main.div.div.h3:192-7
 msgid "Machine translation through the Google API"
 msgstr "Google APIによる機械翻訳"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:191-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:193-7
 msgid ""
 "I connected OmegaT to Google's Cloud Translation API with my own API key, "
 "restricted so it could only be used for translation. For each segment I "
@@ -298,7 +298,7 @@ msgstr ""
 "ショートカットで候補を挿入し、そこからポストエディットしていきます。サイト全"
 "体を翻訳しても、APIの毎月の無料枠に十分収まります。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:192-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:194-7
 msgid ""
 "When an English page changes, extracting again keeps every existing "
 "translation and flags only the new or changed text, so the two languages "
@@ -308,7 +308,7 @@ msgstr ""
 "しく追加・変更された部分だけに印が付きます。そのため、英語版と日本語版の内容"
 "がずれることはありません。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:193-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:195-7
 msgid ""
 "The pipeline is built on Translate Toolkit, a free, open-source set of "
 "localisation tools. I chose it for three reasons. It converts HTML to and "
@@ -326,7 +326,7 @@ msgstr ""
 "HTMLのまま扱えるため、2つ目の言語に対応するためだけにフレームワークやCMSを導"
 "入する必要がなかったことです。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:194-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:196-7
 msgid ""
 "I built the extract-and-build scripts with Claude, an AI coding assistant. I "
 "defined the workflow, the style guide and every translation decision, and I "
@@ -336,11 +336,11 @@ msgstr ""
 "した。ワークフローやスタイルガイド、翻訳の判断はすべて自分で決め、各"
 "セグメントのポストエディットも自分で行いました。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h2:198-7
+#: website-localisation.html%2Bhtml.body.main.div.div.h2:200-7
 msgid "Preparing the site"
 msgstr "翻訳に向けたサイトの準備"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:199-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:201-7
 msgid ""
 "Before any translation, the site itself had to be ready for another "
 "language. This step, internationalisation, uncovered text that a translator "
@@ -350,11 +350,11 @@ msgstr ""
 "ました。この段階（国際化）で、普通の翻訳作業では見落とされてしまうテキストが"
 "見つかりました。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:201-34
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:203-34
 msgid "Hidden text"
 msgstr "非表示テキスト"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:201-82
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:203-82
 msgid ""
 "Form messages and menu labels moved out of JavaScript so they could be "
 "translated"
@@ -362,37 +362,37 @@ msgstr ""
 "フォームのメッセージやメニューのラベルをJavaScriptから分離し、翻訳できるよう"
 "にしました。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:202-34
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:204-34
 msgid "Accessibility"
 msgstr "アクセシビリティ"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:202-84
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:204-84
 msgid "Screen-reader labels and placeholders included in the translation"
 msgstr "スクリーンリーダー用のラベルやプレースホルダーも翻訳の対象にしました。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:203-34
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:205-34
 msgid "Dates"
 msgstr "日付"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:203-76
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:205-76
 msgid "Blog dates follow the page language: 2026年12月21日"
 msgstr ""
 "ブログの日付がページの言語に合わせて表示されるようにしました（例：2026年12月"
 "21日）。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:204-34
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:206-34
 msgid "Typography"
 msgstr "タイポグラフィ"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:204-81
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:206-81
 msgid "Japanese fonts, line-breaking rules and line height"
 msgstr "日本語フォント、改行ルール、行間を日本語向けに調整しました。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div:207-9
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div:209-9
 msgid "Finding what's missed"
 msgstr "見落としを見つける"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.p:208-9
+#: website-localisation.html%2Bhtml.body.main.div.div.div.p:210-9
 msgid ""
 "A pseudo-localised copy of the site replaced every translatable string with "
 "marked placeholder text. Anything still in plain English was hard-coded and "
@@ -404,11 +404,11 @@ msgstr ""
 "テキストです。そのままにしていたら、日本語版でも英語のまま残っていたところで"
 "した。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h2:213-7
+#: website-localisation.html%2Bhtml.body.main.div.div.h2:215-7
 msgid "Style guide and glossary"
 msgstr "スタイルガイドと用語集"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:214-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:216-7
 msgid ""
 "I made the key decisions before translating, so the machine translation "
 "could be post-edited against fixed rules instead of decided segment by "
@@ -417,71 +417,72 @@ msgstr ""
 "重要なことは翻訳前に決めておいたので、セグメントごとにその都度判断するのでは"
 "なく、決めたルールに沿って機械翻訳をポストエディットできました。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:216-20
+#: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:218-20
 msgid "Decision"
 msgstr "項目"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:216-37
+#: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:218-37
 msgid "Choice"
 msgstr "方針"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:218-15
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:220-15
 msgid "Register"
 msgstr "文体"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:218-32
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:220-32
 msgid "Polite です/ます throughout"
 msgstr "全体を通してです・ます調"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:219-15
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:221-15
 msgid "First person"
 msgstr "一人称"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:219-36
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:221-36
 msgid "Left out where possible, as is natural in Japanese"
 msgstr "日本語として自然になるよう、できるだけ省略"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:220-15
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:222-15
 msgid "Job title"
 msgstr "肩書き"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:220-33
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:222-33
 msgid "UXデザイナー/リサーチャー"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:221-15
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:223-15
 msgid "Game and project titles"
 msgstr "ゲーム名・プロジェクト名"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:221-47
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:223-47
 msgid "Kept in English, so recruiters can search for them"
 msgstr "採用担当者が検索できるよう、英語のまま表記"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:222-15
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:224-15
 msgid "Katakana compounds"
 msgstr "カタカナ複合語"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:222-42
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:224-42
 msgid "No separator: <span lang=\"ja\">ユーザーリサーチ</span>"
 msgstr "区切りなし：<span lang=\"ja\">ユーザーリサーチ</span>"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:225-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:227-7
 msgid ""
 "The glossary fixed 38 terms, from discipline names such as <span lang=\"ja\">"
 "情報アーキテクチャ</span> and <span lang=\"ja\">参加型デザイン</span> to "
 "small distinctions: <span lang=\"ja\">カードソーティング</span> for the "
 "method and <span lang=\"ja\">カードソート</span> for a single session."
 msgstr ""
-"用語集では、<span lang=\"ja\">情報アーキテクチャ</span>や<span lang=\"ja\">参"
-"加型デザイン</span>などの分野名から、手法を指す<span lang=\"ja\">"
-"カードソーティング</span>と1回のセッションを指す<span lang=\"ja\">"
-"カードソート</span>の使い分けといった細かな区別まで、38の用語を確定しました。"
+"用語集には38の用語をまとめました。「<span lang=\"ja\">情報アーキテクチャ</"
+"span>」や「<span lang=\"ja\">参加型デザイン</span>」といった分野名のほか、手"
+"法を指す「<span lang=\"ja\">カードソーティング</span>」と1回のセッションを指"
+"す「<span lang=\"ja\">カードソート</span>」の使い分けのような、細かな違いも決"
+"めています。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h2:229-7
+#: website-localisation.html%2Bhtml.body.main.div.div.h2:231-7
 msgid "Post-editing"
 msgstr "ポストエディット"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:230-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:232-7
 msgid ""
 "Machine translation got the meaning across, but often in a form no Japanese "
 "website would use. Post-editing was less about fixing errors and more about "
@@ -495,98 +496,116 @@ msgstr ""
 "（v2 API）がそのまま出力した訳文、右の列はポストエディットしてサイトに掲載し"
 "た訳文です。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:232-20
+#: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:234-20
 msgid "English"
 msgstr "英語"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:232-36
+#: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:234-36
 msgid "Google Translate (v2 API)"
 msgstr "Google翻訳（v2 API）"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:232-70
+#: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:234-70
 msgid "After post-editing"
 msgstr "ポストエディット後"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:234-69
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:236-69
 msgid "私を選ぶ理由"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:234-94
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:236-94
 msgid "私の強み"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:235-84
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:237-84
 msgid "何かアイデアはありますか？繋がりましょう。"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:235-124
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:237-124
 msgid "アイデアをお持ちですか？お気軽にご連絡ください。"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:236-71
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:238-71
 msgid "電話予約をする"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:236-97
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:238-97
 msgid "オンライン面談を予約する"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:237-70
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:239-70
 msgid "オンラインで私を見つけてください"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:237-105
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:239-105
 msgid "SNS・各種リンク"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:238-63
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:240-63
 msgid "主題"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:238-84
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:240-84
 msgid "件名"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:239-67
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:241-67
 msgid "独立した"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:239-90
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:241-90
 msgid "個人事業"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div:243-9
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div:245-9
 msgid "Why they changed"
 msgstr "修正した理由"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.p:244-9
+#: website-localisation.html%2Bhtml.body.main.div.div.div.ul.li:247-11
 msgid ""
-"\"Why choose me\" became a statement of strengths, because asking the reader "
-"to choose you sounds pushy in Japanese. 繋がりましょう sounds like social "
-"networking, so the contact page uses the standard お気軽にご連絡ください. 電"
-"話 means a phone call, but the booking is a video call. And 主題 is the "
-"theme of a novel; on a form, the subject line is 件名."
+"\"Why choose me\" became a statement of strengths: asking the reader to "
+"choose you sounds pushy in Japanese."
 msgstr ""
-"英語の「Why choose me」は、日本語で読み手に「選んでください」と求めると押しつ"
-"けがましく聞こえるため、自分の強みを伝える見出しに変えました。「繋がりましょ"
-"う」はSNSのような印象になるため、お問い合わせページでは定番の「お気軽にご連絡"
-"ください」にしました。「電話」だと音声通話を思い浮かべますが、実際に予約でき"
-"るのはビデオ通話なので、「オンライン面談」にしました。また、「主題」は小説の"
-"テーマのような意味になるため、フォームの件名欄は「件名」にしました。"
+"「Why choose me」：日本語で「選んでください」と求めると押しつけがましく聞こえ"
+"るため、自分の強みを伝える見出しに変更"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h2:249-7
+#: website-localisation.html%2Bhtml.body.main.div.div.div.ul.li:248-11
+msgid ""
+"<span lang=\"ja\">繋がりましょう</span> sounds like social networking, so "
+"the contact page uses the standard <span lang=\"ja\">お気軽にご連絡ください</"
+"span>."
+msgstr ""
+"「<span lang=\"ja\">繋がりましょう</span>」：SNSのような印象になるため、定番"
+"の「<span lang=\"ja\">お気軽にご連絡ください</span>」に変更"
+
+#: website-localisation.html%2Bhtml.body.main.div.div.div.ul.li:249-11
+msgid ""
+"<span lang=\"ja\">電話</span> means a phone call, but the booking is a video "
+"call, so it became <span lang=\"ja\">オンライン面談</span>."
+msgstr ""
+"「<span lang=\"ja\">電話</span>」：音声通話を思い浮かべるが、実際の予約は"
+"ビデオ通話のため「<span lang=\"ja\">オンライン面談</span>」に変更"
+
+#: website-localisation.html%2Bhtml.body.main.div.div.div.ul.li:250-11
+msgid ""
+"<span lang=\"ja\">主題</span> is the theme of a novel; on a form, the "
+"subject line is <span lang=\"ja\">件名</span>."
+msgstr ""
+"「<span lang=\"ja\">主題</span>」：小説のテーマのような意味になるため、"
+"フォームの件名欄は「<span lang=\"ja\">件名</span>」に変更"
+
+#: website-localisation.html%2Bhtml.body.main.div.div.h2:256-7
 msgid "Beyond translation"
 msgstr "翻訳以外の工夫"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:250-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:257-7
 msgid "Some changes were about the design, not the words."
 msgstr "言葉ではなく、デザインを変えた部分もあります。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h3:251-7
+#: website-localisation.html%2Bhtml.body.main.div.div.h3:258-7
 msgid "Leading with the message, not the name"
 msgstr "名前ではなく、メッセージを前面に出す"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:252-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:259-7
 msgid ""
 "The English homepage opens with my name in very large type. Japanese "
 "portfolio sites usually lead with a catchphrase and show the name smaller, "
@@ -598,11 +617,11 @@ msgstr ""
 "く添えることが多くあります。そのため日本語版では名前を3分の1の大きさにし、"
 "「<span lang=\"ja\">迷わず使える体験をつくる。</span>」を見出しにしました。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h3:253-7
+#: website-localisation.html%2Bhtml.body.main.div.div.h3:260-7
 msgid "Rewriting, not translating"
 msgstr "翻訳ではなく、書き直す"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:254-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:261-7
 msgid ""
 "The hero subtitle translated accurately but read like a CV. I rewrote it "
 "around what makes my background different, the playfulness of games and a "
@@ -614,32 +633,32 @@ msgstr ""
 "んだ遊び心やユーザー視点といった、自分の経歴ならではの強みを軸に書き直しまし"
 "た。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:256-20
+#: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:263-20
 msgid "Post-edited translation"
 msgstr "ポストエディット後の翻訳"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:256-52
+#: website-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:263-52
 msgid "Rewritten"
 msgstr "書き直し後"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:258-15
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:265-15
 msgid ""
 "ゲーム業界での豊富な経験と、ヒューマンコンピューターインタラクションデザイン"
 "の修士号を活かし、あらゆるプロジェクトで創造性と技術力を発揮します。"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:258-106
+#: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:265-106
 msgid ""
 "ゲーム業界で育んだ遊び心と、ヒューマンコンピューターインタラクションデザイン"
 "で培ったユーザー視点。その両方を活かして、ひとつひとつのプロジェクトにじっく"
 "り向き合い、使う人の心に残る体験をつくります。"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h3:261-7
+#: website-localisation.html%2Bhtml.body.main.div.div.h3:268-7
 msgid "Layout and forms"
 msgstr "レイアウトとフォーム"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:262-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:269-7
 msgid ""
 "Full-width Japanese characters take more space than Latin letters, so a "
 "heading that fitted in English left a single character on its own line; "
@@ -655,11 +674,11 @@ msgstr ""
 "や件名の入力例（<span lang=\"ja\">プロジェクトのご相談</span>）を入れました。"
 "また、CAPTCHAは訪問者のブラウザの言語に関係なく、常に日本語で表示されます。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h2:266-7
+#: website-localisation.html%2Bhtml.body.main.div.div.h2:273-7
 msgid "Quality checks"
 msgstr "品質チェック"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:267-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:274-7
 msgid ""
 "After each round of post-editing, the translations were checked "
 "automatically before building: for broken HTML tags, missing <code>{n}</"
@@ -675,7 +694,7 @@ msgstr ""
 "トップページのスキルタグに入っていた読点など、自動チェックでは拾えない問題に"
 "気づくことができました。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.p:268-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:275-7
 msgid ""
 "The same review showed the comparison table on this page had its English "
 "column filled with Japanese: OmegaT recognised the phrases from other pages "
@@ -691,15 +710,15 @@ msgstr ""
 "ため、目印の付いたテキストを翻訳ファイルから取り除く処理を抽出スクリプトに追"
 "加しました。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h2:272-7
+#: website-localisation.html%2Bhtml.body.main.div.div.h2:279-7
 msgid "What I learned"
 msgstr "学んだこと"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:275-11
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:282-11
 msgid "On machine translation's real weakness"
 msgstr "機械翻訳の本当の弱点"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.p:276-11
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.p:283-11
 msgid ""
 "Machine translation rarely got the meaning wrong. What it got wrong was what "
 "a Japanese website would actually say: 主題 instead of 件名 for a form's "
@@ -714,11 +733,11 @@ msgstr ""
 "ても不自然な文章に気づき、日本の読み手にとって自然な表現に置き換える作業でし"
 "た。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h2:282-7
+#: website-localisation.html%2Bhtml.body.main.div.div.h2:289-7
 msgid "Skills demonstrated"
 msgstr "活かしたスキル"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div:283-7
+#: website-localisation.html%2Bhtml.body.main.div.div.div:290-7
 msgid ""
 "<span class=\"skill-tag\">English → Japanese translation</span> <span "
 "class=\"skill-tag\">Machine translation post-editing</span> <span "
@@ -734,83 +753,43 @@ msgstr ""
 "<span class=\"skill-tag\">トランスクリエーション</span> <span class=\"skill-"
 "tag\">ローカライズQA</span>"
 
-#: website-localisation.html%2Bhtml.body.footer.div.div.h2:301-7
+#: website-localisation.html%2Bhtml.body.footer.div.div.h2:308-7
 msgid "Let's create your next big idea."
 msgstr "次の大きなアイデアを、一緒にかたちにしましょう。"
 
-#: website-localisation.html%2Bhtml.body.footer.div.div:301-43
+#: website-localisation.html%2Bhtml.body.footer.div.div:308-43
 msgid "Schedule a call →"
 msgstr "オンライン面談を予約する →"
 
-#: website-localisation.html%2Bhtml.body.footer.div.ul.li:305-7
-msgctxt "website-localisation.html+main.div.ul.li:165-6"
+#: website-localisation.html%2Bhtml.body.footer.div.ul.li:312-7
+msgctxt "website-localisation.html+main.div.ul.li:170-6"
 msgid "Home"
 msgstr "ホーム"
 
-#: website-localisation.html%2Bhtml.body.footer.div.ul.li:306-7
-msgctxt "website-localisation.html+main.div.ul.li:166-6"
+#: website-localisation.html%2Bhtml.body.footer.div.ul.li:313-7
+msgctxt "website-localisation.html+main.div.ul.li:171-6"
 msgid "Case studies"
 msgstr "ケーススタディ"
 
-#: website-localisation.html%2Bhtml.body.footer.div.ul.li:307-7
-msgctxt "website-localisation.html+main.div.ul.li:167-6"
+#: website-localisation.html%2Bhtml.body.footer.div.ul.li:314-7
+msgctxt "website-localisation.html+main.div.ul.li:172-6"
 msgid "Blog"
 msgstr "ブログ"
 
-#: website-localisation.html%2Bhtml.body.footer.div.ul.li:308-7
-msgctxt "website-localisation.html+main.div.ul.li:168-6"
+#: website-localisation.html%2Bhtml.body.footer.div.ul.li:315-7
+msgctxt "website-localisation.html+main.div.ul.li:173-6"
 msgid "About"
 msgstr "プロフィール"
 
-#: website-localisation.html%2Bhtml.body.footer.div.ul.li:309-7
-msgctxt "website-localisation.html+main.div.ul.li:169-6"
+#: website-localisation.html%2Bhtml.body.footer.div.ul.li:316-7
+msgctxt "website-localisation.html+main.div.ul.li:174-6"
 msgid "Contact"
 msgstr "お問い合わせ"
 
-#: website-localisation.html%2Bhtml.body.footer.div.p:311-5
+#: website-localisation.html%2Bhtml.body.footer.div.p:318-5
 msgid "© 2026 Erica Saffron"
 msgstr "© 2026 和久井えりか"
 
-#: website-localisation.html%2Bhtml.body.button[aria-label]:315-1
+#: website-localisation.html%2Bhtml.body.button[aria-label]:322-1
 msgid "Back to top"
 msgstr "ページの先頭へ戻る"
-
-#~ msgctxt "website-localisation.html+main.div.ul.li:164-6"
-#~ msgid "Home"
-#~ msgstr "ホーム"
-
-#~ msgctxt "website-localisation.html+main.div.ul.li:165-6"
-#~ msgid "Case studies"
-#~ msgstr "ケーススタディ"
-
-#~ msgctxt "website-localisation.html+main.div.ul.li:166-6"
-#~ msgid "Blog"
-#~ msgstr "ブログ"
-
-#~ msgctxt "website-localisation.html+main.div.ul.li:167-6"
-#~ msgid "About"
-#~ msgstr "プロフィール"
-
-#~ msgctxt "website-localisation.html+main.div.ul.li:168-6"
-#~ msgid "Contact"
-#~ msgstr "お問い合わせ"
-
-#~ msgctxt "website-localisation.html+main.div.ul.li:163-6"
-#~ msgid "Home"
-#~ msgstr "ホーム"
-
-#~ msgctxt "website-localisation.html+main.div.ul.li:164-6"
-#~ msgid "Case studies"
-#~ msgstr "ケーススタディ"
-
-#~ msgctxt "website-localisation.html+main.div.ul.li:165-6"
-#~ msgid "Blog"
-#~ msgstr "ブログ"
-
-#~ msgctxt "website-localisation.html+main.div.ul.li:166-6"
-#~ msgid "About"
-#~ msgstr "プロフィール"
-
-#~ msgctxt "website-localisation.html+main.div.ul.li:167-6"
-#~ msgid "Contact"
-#~ msgstr "お問い合わせ"
