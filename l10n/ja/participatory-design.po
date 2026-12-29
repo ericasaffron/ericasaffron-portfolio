@@ -18,7 +18,7 @@ msgstr "ja"
 
 #: participatory-design.html%2Bhtml.head.title:6-1
 msgid "The Magical Farm Workshop | Erica Saffron"
-msgstr ""
+msgstr "魔法の農場ワークショップ｜和久井えりか"
 
 #: participatory-design.html%2Bhtml.head.meta[content]:7-1
 msgid ""

@@ -14,7 +14,7 @@ msgstr ""
 
 #: warped-kart-racers.html%2Bhtml[lang]:2-1
 msgid "en"
-msgstr ""
+msgstr "ja"
 
 #: warped-kart-racers.html%2Bhtml.head.title:6-1
 msgid "Warped Kart Racers on Apple Vision Pro | Erica Saffron"

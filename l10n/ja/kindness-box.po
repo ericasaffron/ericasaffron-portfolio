@@ -14,7 +14,7 @@ msgstr ""
 
 #: kindness-box.html%2Bhtml[lang]:2-1
 msgid "en"
-msgstr "en"
+msgstr "ja"
 
 #: kindness-box.html%2Bhtml.head.title:6-1
 msgid "The Kindness Box | Erica Saffron"

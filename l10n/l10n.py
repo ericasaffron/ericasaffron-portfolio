@@ -40,6 +40,34 @@ def run(module, *args):
             sys.exit(f"{module.__name__} failed on {args}")
 
 
+def drop_ignored(page, pot):
+    """Remove strings that come from elements marked data-translate-ignore.
+
+    Translate Toolkit skips these on its own, but not when the element is
+    inside a <div> or <section> (as in the post-editing comparison table),
+    so the extracted file is filtered here as well.
+    """
+    html = (ROOT / page).read_text(encoding="utf-8")
+    ignored = set()
+    for m in re.finditer(r"<(\w+)\b[^>]*\bdata-translate-ignore\b[^>]*>(.*?)</\1>", html, re.S):
+        line = html.count("\n", 0, m.start()) + 1
+        ignored.add((line, " ".join(m.group(2).split())))
+    if not ignored:
+        return
+    store = postore.pofile.parsefile(str(pot))
+    keep = []
+    for unit in store.units:
+        lines = {int(loc.rsplit(":", 1)[1].split("-")[0]) for loc in unit.getlocations() if ":" in loc}
+        text = " ".join(unit.source.split())
+        # The converter records the position where the previous element ended,
+        # which can be a line or two before, so allow for that.
+        if any((line + d, text) in ignored for line in lines for d in (0, 1, 2)):
+            continue
+        keep.append(unit)
+    store.units = keep
+    store.savefile(str(pot))
+
+
 def extract():
     tpl_dir = L10N / "templates"
     po_dir = L10N / LOCALE
@@ -55,6 +83,7 @@ def extract():
         run(html2po, "--pot", "--keepcomments", "--progress=none", page, pot)
         if not pot.exists():
             sys.exit(f"Could not parse {page}: fix the HTML error reported above, then run extract again.")
+        drop_ignored(page, pot)
         args = ["--progress=none", pot, po]
         if po.exists():
             # Merge: keeps existing translations, marks changed source as fuzzy, adds new strings.

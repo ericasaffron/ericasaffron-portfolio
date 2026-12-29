@@ -138,6 +138,8 @@ msgid ""
 "<span class=\"meta-label\">Languages</span><span class=\"meta-value\">"
 "English → Japanese</span>"
 msgstr ""
+"<span class=\"meta-label\">言語</span><span class=\"meta-value\">英語 → 日本"
+"語</span>"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:166-7
 msgid "Overview"
@@ -236,7 +238,7 @@ msgstr ""
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.h2:183-7
 msgid "Workflow"
-msgstr ""
+msgstr "ワークフロー"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.p:184-7
 msgid ""
@@ -316,7 +318,7 @@ msgstr ""
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:205-20
 msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:70-19"
 msgid "English"
-msgstr ""
+msgstr "英語"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:205-36
 msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:70-35"
@@ -377,7 +379,7 @@ msgstr ""
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:217-20
 msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:82-19"
 msgid "English"
-msgstr ""
+msgstr "英語"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:217-36
 msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:82-35"
@@ -466,7 +468,7 @@ msgstr ""
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:238-20
 msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:103-19"
 msgid "English"
-msgstr ""
+msgstr "英語"
 
 #: skincare-app-localisation.html%2Bhtml.body.main.div.div.table.thead.tr.th:238-36
 msgctxt "skincare-app-localisation.html+main.div.div.table.thead.tr.th:103-35"
