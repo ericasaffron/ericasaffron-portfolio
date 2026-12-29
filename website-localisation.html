@@ -170,7 +170,7 @@
 
     <div class="section">
       <h2>Overview</h2>
-      <p>My portfolio was written in English. As I'm also eligible to work in Japan, I wanted a Japanese version so that Japanese-speaking teams could read about my work in their own language. Rather than translating pages by hand and keeping two copies in sync, I treated the site like a product being localised: the English pages stay the single source, the text is extracted for translation, and the Japanese pages are generated from the source and the translations.</p>
+      <p>My portfolio was only in English. As I'm also eligible to work in Japan, I wanted a Japanese version so that Japanese-speaking teams could read about my work in their own language. Rather than translating each page by hand and keeping two separate copies up to date, I localised the site the way real apps and websites are localised: the text is taken out of the English pages for translation, and the Japanese pages are then created automatically from the translations.</p>
       <p>The goal was a Japanese site that reads as if it had been written in Japanese, not as a translation, for recruiters, hiring managers and design teams.</p>
       <div class="stat-grid">
         <div class="stat"><div class="stat-label">Pages</div><div class="stat-value">8</div><div class="stat-desc">Localised from one English source</div></div>
@@ -182,18 +182,18 @@
 
     <div class="section">
       <h2>Workflow</h2>
-      <p>The workflow follows standard localisation practice, so it would scale to more languages or a larger site.</p>
+      <p>The workflow follows the usual localisation process, so the same approach would work for more languages or more pages.</p>
       <div class="deliverable-grid">
-        <div class="deliverable"><div class="deliverable-title">1. Extract</div><div class="deliverable-desc">Every translatable string is pulled from the English HTML into translation files</div></div>
-        <div class="deliverable"><div class="deliverable-title">2. Translate</div><div class="deliverable-desc">Google's machine translation inside OmegaT, a CAT tool, with the glossary loaded</div></div>
-        <div class="deliverable"><div class="deliverable-title">3. Post-edit</div><div class="deliverable-desc">Every segment reviewed and rewritten against the style guide</div></div>
-        <div class="deliverable"><div class="deliverable-title">4. Build</div><div class="deliverable-desc">Japanese pages generated, then checked in the browser</div></div>
+        <div class="deliverable"><div class="deliverable-title">1. Extract</div><div class="deliverable-desc">All the text that needs translating is taken out of the English pages</div></div>
+        <div class="deliverable"><div class="deliverable-title">2. Translate</div><div class="deliverable-desc">In OmegaT, a translation tool, Google's machine translation gives a first draft, checked against the glossary</div></div>
+        <div class="deliverable"><div class="deliverable-title">3. Post-edit</div><div class="deliverable-desc">Each machine-translated sentence reviewed and rewritten to follow the style guide</div></div>
+        <div class="deliverable"><div class="deliverable-title">4. Build</div><div class="deliverable-desc">Japanese pages created automatically, then checked in the browser</div></div>
       </div>
-      <h3>Machine translation through the Google API</h3>
-      <p>I connected OmegaT to Google's Cloud Translation API with my own API key, restricted so it could only be used for translation. For each segment I open, OmegaT fetches Google's suggestion and shows it next to the glossary terms for that sentence; I insert it with a shortcut and post-edit from there. The whole site fits well within the API's free monthly allowance.</p>
-      <p>When an English page changes, extracting again keeps every existing translation and flags only the new or changed text, so the two languages never drift apart.</p>
-      <p>The pipeline is built on Translate Toolkit, a free, open-source set of localisation tools. I chose it for three reasons. It converts HTML to and from PO files, the standard format that CAT tools such as OmegaT read directly. When the English pages change, it merges the new text into the existing files without touching finished translations. And it works on plain HTML, so the site didn't need a framework or a content management system just to support a second language.</p>
-      <p>I built the extract-and-build scripts with Claude, an AI coding assistant. I defined the workflow, the style guide and every translation decision, and I post-edited every segment myself.</p>
+      <h3>Using Google's machine translation</h3>
+      <p>I connected OmegaT to Google's translation service. Each time I open a sentence, it shows Google's suggestion alongside the glossary terms that sentence uses. I insert the suggestion with a shortcut and edit it from there. For security, the connection is limited to translation only, and translating the whole site stayed within the free monthly allowance.</p>
+      <p>When an English page changes, I take the text out again. Finished translations stay as they are, and only new or changed text is flagged, so the two languages never drift apart.</p>
+      <p>The system is built on Translate Toolkit, a free, open-source set of localisation tools. I chose it for three reasons. It turns web pages into a format translation tools can read, and back again once translated. When the English pages change, it adds only the new text, without touching finished translations. And it works with the site as it is, so I didn't need to bring in a larger system just to support a second language.</p>
+      <p>I built the scripts that take out the text and create the Japanese pages with Claude, an AI assistant. I decided the workflow, the style guide and every translation choice myself, and I reviewed and edited every sentence myself.</p>
     </div>
 
     <div class="section">

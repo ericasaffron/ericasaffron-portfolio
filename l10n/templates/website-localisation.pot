@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 16:31+0100\n"
+"POT-Creation-Date: 2026-12-29 22:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -140,12 +140,12 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:173-7
 msgid ""
-"My portfolio was written in English. As I'm also eligible to work in Japan, "
-"I wanted a Japanese version so that Japanese-speaking teams could read about "
-"my work in their own language. Rather than translating pages by hand and "
-"keeping two copies in sync, I treated the site like a product being "
-"localised: the English pages stay the single source, the text is extracted "
-"for translation, and the Japanese pages are generated from the source and "
+"My portfolio was only in English. As I'm also eligible to work in Japan, I "
+"wanted a Japanese version so that Japanese-speaking teams could read about "
+"my work in their own language. Rather than translating each page by hand and "
+"keeping two separate copies up to date, I localised the site the way real "
+"apps and websites are localised: the text is taken out of the English pages "
+"for translation, and the Japanese pages are then created automatically from "
 "the translations."
 msgstr ""
 
@@ -210,8 +210,8 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:185-7
 msgid ""
-"The workflow follows standard localisation practice, so it would scale to "
-"more languages or a larger site."
+"The workflow follows the usual localisation process, so the same approach "
+"would work for more languages or more pages."
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:187-34
@@ -219,9 +219,7 @@ msgid "1. Extract"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:187-81
-msgid ""
-"Every translatable string is pulled from the English HTML into translation "
-"files"
+msgid "All the text that needs translating is taken out of the English pages"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:188-34
@@ -230,8 +228,8 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:188-83
 msgid ""
-"Google's machine translation inside OmegaT, a CAT tool, with the glossary "
-"loaded"
+"In OmegaT, a translation tool, Google's machine translation gives a first "
+"draft, checked against the glossary"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:189-34
@@ -239,7 +237,9 @@ msgid "3. Post-edit"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:189-83
-msgid "Every segment reviewed and rewritten against the style guide"
+msgid ""
+"Each machine-translated sentence reviewed and rewritten to follow the style "
+"guide"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:190-34
@@ -247,45 +247,45 @@ msgid "4. Build"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:190-79
-msgid "Japanese pages generated, then checked in the browser"
+msgid "Japanese pages created automatically, then checked in the browser"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h3:192-7
-msgid "Machine translation through the Google API"
+msgid "Using Google's machine translation"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:193-7
 msgid ""
-"I connected OmegaT to Google's Cloud Translation API with my own API key, "
-"restricted so it could only be used for translation. For each segment I "
-"open, OmegaT fetches Google's suggestion and shows it next to the glossary "
-"terms for that sentence; I insert it with a shortcut and post-edit from "
-"there. The whole site fits well within the API's free monthly allowance."
+"I connected OmegaT to Google's translation service. Each time I open a "
+"sentence, it shows Google's suggestion alongside the glossary terms that "
+"sentence uses. I insert the suggestion with a shortcut and edit it from "
+"there. For security, the connection is limited to translation only, and "
+"translating the whole site stayed within the free monthly allowance."
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:194-7
 msgid ""
-"When an English page changes, extracting again keeps every existing "
-"translation and flags only the new or changed text, so the two languages "
-"never drift apart."
+"When an English page changes, I take the text out again. Finished "
+"translations stay as they are, and only new or changed text is flagged, so "
+"the two languages never drift apart."
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:195-7
 msgid ""
-"The pipeline is built on Translate Toolkit, a free, open-source set of "
-"localisation tools. I chose it for three reasons. It converts HTML to and "
-"from PO files, the standard format that CAT tools such as OmegaT read "
-"directly. When the English pages change, it merges the new text into the "
-"existing files without touching finished translations. And it works on plain "
-"HTML, so the site didn't need a framework or a content management system "
-"just to support a second language."
+"The system is built on Translate Toolkit, a free, open-source set of "
+"localisation tools. I chose it for three reasons. It turns web pages into a "
+"format translation tools can read, and back again once translated. When the "
+"English pages change, it adds only the new text, without touching finished "
+"translations. And it works with the site as it is, so I didn't need to bring "
+"in a larger system just to support a second language."
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:196-7
 msgid ""
-"I built the extract-and-build scripts with Claude, an AI coding assistant. I "
-"defined the workflow, the style guide and every translation decision, and I "
-"post-edited every segment myself."
+"I built the scripts that take out the text and create the Japanese pages "
+"with Claude, an AI assistant. I decided the workflow, the style guide and "
+"every translation choice myself, and I reviewed and edited every sentence "
+"myself."
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h2:200-7
