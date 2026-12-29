@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 16:15+0100\n"
+"POT-Creation-Date: 2026-12-29 16:22+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -657,15 +657,25 @@ msgstr ""
 "トップページのスキルタグに入っていた読点など、自動チェックでは拾えない問題に"
 "気づくことができました。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h2:270-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:267-7
+msgid ""
+"The same review showed the comparison table on this page had its English "
+"column filled with Japanese: OmegaT recognised the phrases from other pages "
+"and reused my translations. I marked those cells \"do not translate\" in the "
+"HTML, and when Translate Toolkit ignored the marker inside a section, I "
+"added a step to the extract script that removes them from the translation "
+"files."
+msgstr ""
+
+#: website-localisation.html%2Bhtml.body.main.div.div.h2:271-7
 msgid "What I learned"
 msgstr "学んだこと"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:273-11
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:274-11
 msgid "On machine translation's real weakness"
 msgstr "機械翻訳の本当の弱点"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.p:274-11
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.p:275-11
 msgid ""
 "Machine translation rarely got the meaning wrong. What it got wrong was what "
 "a Japanese website would actually say: 主題 instead of 件名 for a form's "
@@ -680,11 +690,11 @@ msgstr ""
 "は、正しくても不自然な文章に気づき、日本の読み手にとって自然な表現に置き換え"
 "る作業でした。"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h2:280-7
+#: website-localisation.html%2Bhtml.body.main.div.div.h2:281-7
 msgid "Skills demonstrated"
 msgstr "活かしたスキル"
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div:281-7
+#: website-localisation.html%2Bhtml.body.main.div.div.div:282-7
 msgid ""
 "<span class=\"skill-tag\">English → Japanese translation</span> <span "
 "class=\"skill-tag\">Machine translation post-editing</span> <span "
@@ -700,43 +710,63 @@ msgstr ""
 "<span class=\"skill-tag\">トランスクリエーション</span> <span class=\"skill-"
 "tag\">ローカライズQA</span>"
 
-#: website-localisation.html%2Bhtml.body.footer.div.div.h2:299-7
+#: website-localisation.html%2Bhtml.body.footer.div.div.h2:300-7
 msgid "Let's create your next big idea."
 msgstr "次の大きなアイデアを、一緒にかたちにしましょう。"
 
-#: website-localisation.html%2Bhtml.body.footer.div.div:299-43
+#: website-localisation.html%2Bhtml.body.footer.div.div:300-43
 msgid "Schedule a call →"
 msgstr "オンライン面談を予約する →"
 
-#: website-localisation.html%2Bhtml.body.footer.div.ul.li:303-7
-msgctxt "website-localisation.html+main.div.ul.li:163-6"
+#: website-localisation.html%2Bhtml.body.footer.div.ul.li:304-7
+msgctxt "website-localisation.html+main.div.ul.li:164-6"
 msgid "Home"
 msgstr "ホーム"
 
-#: website-localisation.html%2Bhtml.body.footer.div.ul.li:304-7
-msgctxt "website-localisation.html+main.div.ul.li:164-6"
+#: website-localisation.html%2Bhtml.body.footer.div.ul.li:305-7
+msgctxt "website-localisation.html+main.div.ul.li:165-6"
 msgid "Case studies"
 msgstr "ケーススタディ"
 
-#: website-localisation.html%2Bhtml.body.footer.div.ul.li:305-7
-msgctxt "website-localisation.html+main.div.ul.li:165-6"
+#: website-localisation.html%2Bhtml.body.footer.div.ul.li:306-7
+msgctxt "website-localisation.html+main.div.ul.li:166-6"
 msgid "Blog"
 msgstr "ブログ"
 
-#: website-localisation.html%2Bhtml.body.footer.div.ul.li:306-7
-msgctxt "website-localisation.html+main.div.ul.li:166-6"
+#: website-localisation.html%2Bhtml.body.footer.div.ul.li:307-7
+msgctxt "website-localisation.html+main.div.ul.li:167-6"
 msgid "About"
 msgstr "プロフィール"
 
-#: website-localisation.html%2Bhtml.body.footer.div.ul.li:307-7
-msgctxt "website-localisation.html+main.div.ul.li:167-6"
+#: website-localisation.html%2Bhtml.body.footer.div.ul.li:308-7
+msgctxt "website-localisation.html+main.div.ul.li:168-6"
 msgid "Contact"
 msgstr "お問い合わせ"
 
-#: website-localisation.html%2Bhtml.body.footer.div.p:309-5
+#: website-localisation.html%2Bhtml.body.footer.div.p:310-5
 msgid "© 2026 Erica Saffron"
 msgstr "© 2026 和久井えりか"
 
-#: website-localisation.html%2Bhtml.body.button[aria-label]:313-1
+#: website-localisation.html%2Bhtml.body.button[aria-label]:314-1
 msgid "Back to top"
 msgstr "ページの先頭へ戻る"
+
+#~ msgctxt "website-localisation.html+main.div.ul.li:163-6"
+#~ msgid "Home"
+#~ msgstr "ホーム"
+
+#~ msgctxt "website-localisation.html+main.div.ul.li:164-6"
+#~ msgid "Case studies"
+#~ msgstr "ケーススタディ"
+
+#~ msgctxt "website-localisation.html+main.div.ul.li:165-6"
+#~ msgid "Blog"
+#~ msgstr "ブログ"
+
+#~ msgctxt "website-localisation.html+main.div.ul.li:166-6"
+#~ msgid "About"
+#~ msgstr "プロフィール"
+
+#~ msgctxt "website-localisation.html+main.div.ul.li:167-6"
+#~ msgid "Contact"
+#~ msgstr "お問い合わせ"

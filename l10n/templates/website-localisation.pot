@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 16:15+0100\n"
+"POT-Creation-Date: 2026-12-29 16:22+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -567,15 +567,25 @@ msgid ""
 "been pasted twice and commas inside the skill tags on the homepage."
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h2:270-7
+#: website-localisation.html%2Bhtml.body.main.div.div.p:267-7
+msgid ""
+"The same review showed the comparison table on this page had its English "
+"column filled with Japanese: OmegaT recognised the phrases from other pages "
+"and reused my translations. I marked those cells \"do not translate\" in the "
+"HTML, and when Translate Toolkit ignored the marker inside a section, I "
+"added a step to the extract script that removes them from the translation "
+"files."
+msgstr ""
+
+#: website-localisation.html%2Bhtml.body.main.div.div.h2:271-7
 msgid "What I learned"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:273-11
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:274-11
 msgid "On machine translation's real weakness"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div.div.p:274-11
+#: website-localisation.html%2Bhtml.body.main.div.div.div.div.p:275-11
 msgid ""
 "Machine translation rarely got the meaning wrong. What it got wrong was what "
 "a Japanese website would actually say: 主題 instead of 件名 for a form's "
@@ -584,11 +594,11 @@ msgid ""
 "correct but unnatural, and replacing it with what a Japanese reader expects."
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.h2:280-7
+#: website-localisation.html%2Bhtml.body.main.div.div.h2:281-7
 msgid "Skills demonstrated"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.main.div.div.div:281-7
+#: website-localisation.html%2Bhtml.body.main.div.div.div:282-7
 msgid ""
 "<span class=\"skill-tag\">English → Japanese translation</span> <span "
 "class=\"skill-tag\">Machine translation post-editing</span> <span "
@@ -598,43 +608,43 @@ msgid ""
 "tag\">Transcreation</span> <span class=\"skill-tag\">Localisation QA</span>"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.footer.div.div.h2:299-7
+#: website-localisation.html%2Bhtml.body.footer.div.div.h2:300-7
 msgid "Let's create your next big idea."
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.footer.div.div:299-43
+#: website-localisation.html%2Bhtml.body.footer.div.div:300-43
 msgid "Schedule a call →"
-msgstr ""
-
-#: website-localisation.html%2Bhtml.body.footer.div.ul.li:303-7
-msgctxt "website-localisation.html+main.div.ul.li:163-6"
-msgid "Home"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.footer.div.ul.li:304-7
 msgctxt "website-localisation.html+main.div.ul.li:164-6"
-msgid "Case studies"
+msgid "Home"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.footer.div.ul.li:305-7
 msgctxt "website-localisation.html+main.div.ul.li:165-6"
-msgid "Blog"
+msgid "Case studies"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.footer.div.ul.li:306-7
 msgctxt "website-localisation.html+main.div.ul.li:166-6"
-msgid "About"
+msgid "Blog"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.footer.div.ul.li:307-7
 msgctxt "website-localisation.html+main.div.ul.li:167-6"
+msgid "About"
+msgstr ""
+
+#: website-localisation.html%2Bhtml.body.footer.div.ul.li:308-7
+msgctxt "website-localisation.html+main.div.ul.li:168-6"
 msgid "Contact"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.footer.div.p:309-5
+#: website-localisation.html%2Bhtml.body.footer.div.p:310-5
 msgid "© 2026 Erica Saffron"
 msgstr ""
 
-#: website-localisation.html%2Bhtml.body.button[aria-label]:313-1
+#: website-localisation.html%2Bhtml.body.button[aria-label]:314-1
 msgid "Back to top"
 msgstr ""
