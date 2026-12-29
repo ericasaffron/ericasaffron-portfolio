@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 12:51+0100\n"
+"POT-Creation-Date: 2026-12-29 16:43+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -84,9 +84,7 @@ msgstr "ケーススタディ"
 msgid ""
 "I've had the opportunity to collaborate with a range of amazing teams and "
 "projects. Here are some of the works I'm most proud of."
-msgstr ""
-"これまで、素晴らしいチームとともに、さまざまなプロジェクトに携わる機会に恵ま"
-"れました。その中から、特に思い入れのある作品をご紹介します。"
+msgstr "これまでに携わったプロジェクトの中から、特に思い入れのある作品を紹介します。"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.button:56-11
 msgid "All"
@@ -396,20 +394,50 @@ msgid "View case study →"
 msgstr "ケーススタディを見る →"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:193-15
+msgid "This site's homepage in English and Japanese side by side"
+msgstr "このサイトのトップページ。英語版と日本語版を並べたもの"
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:196-15
+msgid ""
+"<span class=\"tag\">Localisation</span> <span class=\"tag\">Japanese "
+"Translation</span> <span class=\"tag\">MTPE</span>"
+msgstr ""
+"<span class=\"tag\">ローカライズ</span> <span class=\"tag\">日本語翻訳</"
+"span> <span class=\"tag\">MTPE</span>"
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:201-15
+msgid "Japanese Localisation: This Website"
+msgstr "ポートフォリオサイトの日本語ローカライズ"
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:202-15
+msgid ""
+"Localising this portfolio into Japanese, from a translation pipeline and "
+"glossary to post-edited machine translation and design changes for Japanese "
+"readers."
+msgstr ""
+"このポートフォリオサイトを日本語にローカライズ。翻訳の仕組みと用語集づくりか"
+"ら、機械翻訳のポストエディット、日本語向けのデザイン調整まで。"
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:203-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:139-6"
+msgid "View case study →"
+msgstr "ケーススタディを見る →"
+
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:209-15
 msgid "Skincare Routine app screenshots with Japanese captions"
 msgstr "「Skincare Routine」アプリのスクリーンショット（日本語キャプション付き）"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:196-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:212-15
 msgid ""
 "<span class=\"tag\">Localisation</span> <span class=\"tag\">Japanese "
 "Translation</span>"
 msgstr "<span class=\"tag\">ローカライズ</span> <span class=\"tag\">日本語翻訳</span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:200-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:216-15
 msgid "Japanese Localisation: Skincare Routine App"
 msgstr "日本語ローカライズ：Skincare Routineアプリ"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:201-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:217-15
 msgid ""
 "Translating and localising a skincare app, its website and App Store "
 "screenshots from English to Japanese."
@@ -417,17 +445,17 @@ msgstr ""
 "スキンケアアプリとウェブサイト、App Storeのスクリーンショットの日本語への翻訳"
 "とローカライズを担当。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:202-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:138-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:218-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:154-6"
 msgid "View case study →"
 msgstr "ケーススタディを見る →"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:208-15
-msgctxt "portfolio.html+projectsGrid.a.div.img:144-6[alt]"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:224-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:160-6[alt]"
 msgid "Dr. Barker's"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:211-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:227-15
 msgid ""
 "<span class=\"tag\">Graphic Design</span> <span class=\"tag\">Packaging</"
 "span>"
@@ -435,12 +463,12 @@ msgstr ""
 "<span class=\"tag\">グラフィックデザイン</span> <span class=\"tag\">"
 "パッケージデザイン</span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:215-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:151-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:231-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:167-6"
 msgid "Dr. Barker's"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:216-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:232-15
 msgid ""
 "Packaging design for a premium pet care brand, covering identity, colour, "
 "and print-ready artwork."
@@ -448,16 +476,16 @@ msgstr ""
 "プレミアムペットケアブランドのパッケージデザイン。ブランドアイデンティティや"
 "配色から、入稿データの作成までを担当。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:217-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:153-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:233-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:169-6"
 msgid "View on ArtStation ↗"
 msgstr "ArtStationで作品を見る ↗"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:223-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:239-15
 msgid "World Cities poster"
 msgstr "「World Cities」ポスター"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:226-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:242-15
 msgid ""
 "<span class=\"tag\">Graphic Design</span> <span class=\"tag\">Poster Design</"
 "span>"
@@ -465,11 +493,11 @@ msgstr ""
 "<span class=\"tag\">グラフィックデザイン</span> <span class=\"tag\">"
 "ポスターデザイン</span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:230-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:246-15
 msgid "World Cities"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:231-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:247-15
 msgid ""
 "Illustrated poster series exploring iconic world cities through typographic "
 "and visual identity."
@@ -477,17 +505,17 @@ msgstr ""
 "世界の代表的な都市を、タイポグラフィとビジュアルで表現した"
 "イラストポスターシリーズ。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:232-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:168-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:248-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:184-6"
 msgid "View on ArtStation ↗"
 msgstr "ArtStationで作品を見る ↗"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:238-15
-msgctxt "portfolio.html+projectsGrid.a.div.img:174-6[alt]"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:254-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:190-6[alt]"
 msgid "Totoro Poster"
 msgstr "トトロのポスター"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:241-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:257-15
 msgid ""
 "<span class=\"tag\">Graphic Design</span> <span class=\"tag\">Illustration</"
 "span>"
@@ -495,12 +523,12 @@ msgstr ""
 "<span class=\"tag\">グラフィックデザイン</span> <span class=\"tag\">"
 "イラスト</span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:245-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:181-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:261-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:197-6"
 msgid "Totoro Poster"
 msgstr "トトロのポスター"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:246-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:262-15
 msgid ""
 "Fan art poster for Studio Ghibli's My Neighbour Totoro, made with digital "
 "illustration and print design."
@@ -508,24 +536,24 @@ msgstr ""
 "スタジオジブリ作品『となりのトトロ』のファンアートポスター。デジタルで描いた"
 "イラストを、印刷用にデザイン。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:247-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:183-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:263-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:199-6"
 msgid "View on ArtStation ↗"
 msgstr "ArtStationで作品を見る ↗"
 
-#: portfolio.html%2Bhtml.body.main.div.div.h2:258-9
+#: portfolio.html%2Bhtml.body.main.div.div.h2:274-9
 msgid "Let's create your<br>next big idea."
 msgstr "次の大きなアイデアを、<br>一緒にかたちにしましょう。"
 
-#: portfolio.html%2Bhtml.body.main.div.div:258-76
+#: portfolio.html%2Bhtml.body.main.div.div:274-76
 msgid "Schedule a call →"
 msgstr "オンライン面談を予約する →"
 
-#: portfolio.html%2Bhtml.body.footer.div.nav[aria-label]:267-7
+#: portfolio.html%2Bhtml.body.footer.div.nav[aria-label]:283-7
 msgid "Footer"
 msgstr "フッター"
 
-#: portfolio.html%2Bhtml.body.footer.div.nav:267-7
+#: portfolio.html%2Bhtml.body.footer.div.nav:283-7
 msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
@@ -535,13 +563,29 @@ msgstr ""
 "a><a href=\"blog.html\">ブログ</a><a href=\"about.html\">プロフィール</a><a "
 "href=\"contact.html\">お問い合わせ</a>"
 
-#: portfolio.html%2Bhtml.body.footer.div.p:274-7
+#: portfolio.html%2Bhtml.body.footer.div.p:290-7
 msgid "© 2026 Erica Saffron"
 msgstr "© 2026 和久井えりか"
 
-#: portfolio.html%2Bhtml.body.button[aria-label]:278-3
+#: portfolio.html%2Bhtml.body.button[aria-label]:294-3
 msgid "Back to top"
 msgstr "ページの先頭へ戻る"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:138-6"
+#~ msgid "View case study →"
+#~ msgstr "ケーススタディを見る →"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:168-6"
+#~ msgid "View on ArtStation ↗"
+#~ msgstr "ArtStationで作品を見る ↗"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:181-6"
+#~ msgid "Totoro Poster"
+#~ msgstr "トトロのポスター"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:183-6"
+#~ msgid "View on ArtStation ↗"
+#~ msgstr "ArtStationで作品を見る ↗"
 
 #~ msgid ""
 #~ "<span class=\"project-card__role-label\">My role:</span> In-game icons "
