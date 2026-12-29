@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 12:45+0100\n"
+"POT-Creation-Date: 2026-12-29 12:48+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -412,12 +412,11 @@ msgstr "EAの看板レーシングゲームシリーズのUI/UXデザインと�
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.p:244-15
 msgid ""
-"<span class=\"project-card__role-label\">My role:</span> Designed horn and "
-"underglow customisation icons, and helped refine screens in the Frostbite "
-"engine."
+"<span class=\"project-card__role-label\">My role:</span> Designed in-game "
+"customisation icons, and helped refine screens in-engine."
 msgstr ""
-"<span class=\"project-card__role-label\">担当：</span>ホーンとアンダーグロウ"
-"のカスタマイズ用アイコンのデザインと、Frostbiteエンジンでの画面調整。"
+"<span class=\"project-card__role-label\">担当：</span>ゲーム内のカスタマイズ"
+"用アイコンのデザインと、エンジン上での画面調整。"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.div:245-15
 msgctxt "index.html+main.section.div.div.a.div.div:206-12"
