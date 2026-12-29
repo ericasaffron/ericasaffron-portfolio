@@ -236,11 +236,11 @@ msgid ""
 "existing patterns and design some new ones from scratch."
 msgstr ""
 "Vision Proでの<wbr>カートレースの<wbr>操作方法は、<wbr>まだ<wbr>確立されてい"
-"ませんでした。<wbr>ほかの<wbr>空間型ゲームから、<wbr>3D空間での<wbr>メニュー"
-"や<wbr>UIの<wbr>あり方は<wbr>参考に<wbr>できました。<wbr>ただ、<wbr>どれ"
-"も<wbr>レースゲームほどの<wbr>スピードに<wbr>対応する<wbr>必要は<wbr>ありませ"
-"んでした。<wbr>既存の<wbr>パターンを<wbr>応用したり、<wbr>新しい<wbr>パターン"
-"を<wbr>ゼロから<wbr>考えたりする<wbr>必要が<wbr>ありました。"
+"ませんでした。<wbr>ほかの<wbr>空間型ゲームは、<wbr>3D空間での<wbr>メニュー"
+"や<wbr>UIの<wbr>あり方の<wbr>参考には<wbr>なりましたが、<wbr>レースゲームほど"
+"の<wbr>スピードに<wbr>対応した<wbr>ものは<wbr>ありませんでした。<wbr>そのため"
+"、<wbr>既存の<wbr>パターンを<wbr>応用しながら、<wbr>新しい<wbr>パターン"
+"も<wbr>ゼロから<wbr>考える<wbr>必要が<wbr>ありました。"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.p:224-7
 msgid ""
@@ -387,12 +387,12 @@ msgstr "プレイヤーの<wbr>行動から、<wbr>デザインへ"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:261-7
 msgid "Players reached for the UI"
-msgstr "プレイヤーは<wbr>UIに<wbr>手を<wbr>伸ばした"
+msgstr "プレイヤーは、<wbr>UIに<wbr>直接<wbr>触ろうとした"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:263-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:83-32"
 msgid "What we saw"
-msgstr "観察した<wbr>こと"
+msgstr "プレイヤーの<wbr>行動"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:263-75
 msgid ""
@@ -400,53 +400,56 @@ msgid ""
 "instinctively reached out to touch menus and buttons in the space around "
 "them."
 msgstr ""
-"Appleの<wbr>ガイドラインでは<wbr>Vision Proの<wbr>操作に<wbr>「視線＋ピンチ」"
-"が<wbr>推奨されていますが、<wbr>プレイヤーは<wbr>思わず、<wbr>周りに<wbr>浮か"
-"ぶメニューや<wbr>ボタンに<wbr>手を<wbr>伸ばして<wbr>触れようと<wbr>していまし"
-"た。"
+"Appleは、<wbr>Vision Proの<wbr>操作に<wbr>「視線＋ピンチ」を<wbr>すすめていま"
+"す。<wbr>ところが<wbr>プレイヤーは、<wbr>目の<wbr>前に<wbr>浮かぶ<wbr>"
+"メニューや<wbr>ボタンに、<wbr>思わず<wbr>手を<wbr>伸ばして<wbr>触ろうと<wbr>"
+"していました。"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:264-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:84-32"
 msgid "What we designed"
-msgstr "デザインした<wbr>こと"
+msgstr "デザインへの<wbr>反映"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:264-80
 msgid ""
 "Direct touch alongside gaze-and-pinch, so players can use whichever feels "
 "natural."
 msgstr ""
-"「視線＋ピンチ」に<wbr>加えて<wbr>直接タッチにも<wbr>対応し、<wbr>プレイヤー"
-"が<wbr>自然だと<wbr>感じる<wbr>方法で<wbr>操作できるようにしました。"
+"そこで、<wbr>「視線＋ピンチ」だけでなく、<wbr>手で<wbr>直接<wbr>触れる<wbr>操"
+"作にも<wbr>対応しました。<wbr>プレイヤーは、<wbr>どちらの<wbr>方法でも<wbr>操"
+"作できます。"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:267-7
 msgid "Gestures had to be learned"
-msgstr "ジェスチャーは<wbr>覚える<wbr>必要が<wbr>あった"
+msgstr "ジェスチャーには<wbr>慣れが<wbr>必要だった"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:269-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:89-32"
 msgid "What we saw"
-msgstr "観察した<wbr>こと"
+msgstr "プレイヤーの<wbr>行動"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:269-75
 msgid ""
 "Hesitation came from the gap between the gesture players expected and the "
 "one they had to perform."
 msgstr ""
-"ためらいの<wbr>原因は、<wbr>プレイヤーが<wbr>思っていた<wbr>ジェスチャーと"
-"、<wbr>実際に<wbr>必要な<wbr>ジェスチャーとの<wbr>ズレに<wbr>ありました。"
+"プレイヤーが<wbr>迷っていたのは、<wbr>思っていた<wbr>ジェスチャーと、<wbr>実"
+"際に<wbr>必要な<wbr>ジェスチャーが<wbr>違っていたからでした。"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:270-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:90-32"
 msgid "What we designed"
-msgstr "デザインした<wbr>こと"
+msgstr "デザインへの<wbr>反映"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:270-80
 msgid ""
 "Tooltips tied to first-time actions, a progressive tutorial, and a controls "
 "screen players can check at any time."
 msgstr ""
-"初めての<wbr>操作時に<wbr>表示される<wbr>ツールチップ、<wbr>段階的に<wbr>進む"
-"チュートリアル、<wbr>そしていつでも<wbr>確認できる<wbr>操作説明画面。"
+"そこで、<wbr>初めての<wbr>操作時に<wbr>表示される<wbr>ツールチップ、<wbr>段階"
+"的に<wbr>進むチュートリアル、<wbr>いつでも<wbr>確認できる<wbr>操作説明画面"
+"を<wbr>用意し、<wbr>ジェスチャーを<wbr>少しずつ<wbr>覚えられるようにしました"
+"。"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:273-7
 msgid "Actions needed to feel physical"
@@ -455,60 +458,62 @@ msgstr "操作には<wbr>手ごたえが<wbr>必要だった"
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:275-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:95-32"
 msgid "What we saw"
-msgstr "観察した<wbr>こと"
+msgstr "プレイヤーの<wbr>行動"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:275-75
 msgid ""
 "Items are thrown with an animation in the game, so the gesture needed to "
 "feel connected to what was happening in the game."
 msgstr ""
-"ゲームでは<wbr>アイテムを<wbr>投げる<wbr>アニメーションが<wbr>ある<wbr>ため"
-"、<wbr>ジェスチャーも<wbr>画面の<wbr>中の<wbr>動きと<wbr>つながっているよう"
-"に<wbr>感じられる<wbr>必要が<wbr>ありました。"
+"ゲームの<wbr>中では、<wbr>アイテムを<wbr>投げる<wbr>アニメーションが<wbr>流れ"
+"ます。<wbr>そのため、<wbr>手の<wbr>動きと<wbr>画面の<wbr>動きが<wbr>つながっ"
+"ていると<wbr>感じられることが<wbr>大切でした。"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:276-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:96-32"
 msgid "What we designed"
-msgstr "デザインした<wbr>こと"
+msgstr "デザインへの<wbr>反映"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:276-80
 msgid ""
 "A forward punch to use an item, mapping the action to a natural physical "
 "movement."
 msgstr ""
-"アイテムは<wbr>前方への<wbr>パンチで<wbr>使えるようにし、<wbr>投げる<wbr>動き"
-"と<wbr>自然に<wbr>結びつく<wbr>ジェスチャーに<wbr>しました。"
+"そこで、<wbr>アイテムを<wbr>使う<wbr>操作を<wbr>前への<wbr>パンチにし、<wbr>"
+"画面の<wbr>中で<wbr>アイテムを<wbr>投げる<wbr>動きと、<wbr>手の<wbr>動き"
+"が<wbr>重なるようにしました。"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:279-7
 msgid "Controls had to fit every player"
-msgstr "操作は<wbr>どの<wbr>プレイヤーにも<wbr>合う<wbr>必要が<wbr>あった"
+msgstr "誰でも<wbr>同じように<wbr>操作できるように"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:281-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:101-32"
 msgid "What we saw"
-msgstr "観察した<wbr>こと"
+msgstr "プレイヤーの<wbr>行動"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:281-75
 msgid ""
 "Hand-tracked gestures depend on each player's hands and reach, and people "
 "vary a lot."
 msgstr ""
-"ハンドトラッキングに<wbr>よる<wbr>ジェスチャーは、<wbr>プレイヤーの<wbr>手"
-"の<wbr>大きさや<wbr>腕の<wbr>届く<wbr>範囲に<wbr>よって<wbr>変わり、<wbr>人"
-"に<wbr>よって<wbr>大きく<wbr>異なります。"
+"ハンドトラッキングで<wbr>読み取る<wbr>ジェスチャーは、<wbr>手の<wbr>大きさ"
+"や<wbr>腕の<wbr>長さに<wbr>左右されます。<wbr>そして、<wbr>その<wbr>差は<wbr>"
+"人に<wbr>よって<wbr>かなり<wbr>大きいものでした。"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:282-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:102-32"
 msgid "What we designed"
-msgstr "デザインした<wbr>こと"
+msgstr "デザインへの<wbr>反映"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:282-80
 msgid ""
 "Gesture recognition tested across a range of hand sizes, so the controls "
 "feel consistent whoever is playing."
 msgstr ""
-"ジェスチャー認識を<wbr>さまざまな<wbr>手の<wbr>大きさで<wbr>テストし、<wbr>誰"
-"が<wbr>プレイしても<wbr>同じ<wbr>操作感に<wbr>なるようにしました。"
+"そこで、<wbr>さまざまな<wbr>手の<wbr>大きさの<wbr>人で<wbr>ジェスチャー認識"
+"を<wbr>テストし、<wbr>誰が<wbr>プレイしても<wbr>同じ<wbr>操作感に<wbr>なるよ"
+"うに<wbr>調整しました。"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:287-7
 msgid "Working with engineering"
