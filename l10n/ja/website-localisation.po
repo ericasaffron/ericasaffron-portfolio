@@ -29,7 +29,7 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.div:120-3
 msgid "Skip to main content"
-msgstr ""
+msgstr "メインコンテンツへスキップ"
 
 #: website-localisation.html%2Bhtml.body.nav[aria-label]:122-3
 msgid "Main"
@@ -37,36 +37,36 @@ msgstr "メイン"
 
 #: website-localisation.html%2Bhtml.body.nav.div.a[aria-label]:124-7
 msgid "Erica Saffron home"
-msgstr ""
+msgstr "和久井えりかのホーム"
 
 #: website-localisation.html%2Bhtml.body.nav.div.a.img[alt]:125-9
 msgid "Erica Saffron"
-msgstr ""
+msgstr "和久井えりか"
 
 #: website-localisation.html%2Bhtml.body.nav.div.ul.li:128-9
 msgctxt "website-localisation.html+navLinks.li:1-2"
 msgid "Home"
-msgstr ""
+msgstr "ホーム"
 
 #: website-localisation.html%2Bhtml.body.nav.div.ul.li:129-9
 msgctxt "website-localisation.html+navLinks.li:2-2"
 msgid "Case studies"
-msgstr ""
+msgstr "ケーススタディ"
 
 #: website-localisation.html%2Bhtml.body.nav.div.ul.li:130-9
 msgctxt "website-localisation.html+navLinks.li:3-2"
 msgid "Blog"
-msgstr ""
+msgstr "ブログ"
 
 #: website-localisation.html%2Bhtml.body.nav.div.ul.li:131-9
 msgctxt "website-localisation.html+navLinks.li:4-2"
 msgid "About"
-msgstr ""
+msgstr "プロフィール"
 
 #: website-localisation.html%2Bhtml.body.nav.div.ul.li:132-9
 msgctxt "website-localisation.html+navLinks.li:5-2"
 msgid "Contact"
-msgstr ""
+msgstr "お問い合わせ"
 
 #: website-localisation.html%2Bhtml.body.nav.div.ul:132-47
 msgid "日本語"
@@ -74,15 +74,15 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.nav.div.button[aria-label]:135-7
 msgid "Open navigation menu"
-msgstr ""
+msgstr "ナビゲーションメニューを開く"
 
 #: website-localisation.html%2Bhtml.body.nav.div.button[data-label-close]:135-7
 msgid "Close navigation menu"
-msgstr ""
+msgstr "ナビゲーションメニューを閉じる"
 
 #: website-localisation.html%2Bhtml.body.main.div:143-3
 msgid "All case studies"
-msgstr ""
+msgstr "すべてのケーススタディ"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div:147-9
 msgid ""
@@ -136,7 +136,7 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h2:171-7
 msgid "Overview"
-msgstr ""
+msgstr "概要"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.p:172-7
 msgid ""
@@ -427,7 +427,7 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:234-15
 msgid "Why choose me"
-msgstr ""
+msgstr "私の強み"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:234-37
 msgid "私を選ぶ理由"
@@ -451,7 +451,7 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:236-15
 msgid "Schedule a call"
-msgstr ""
+msgstr "オンライン面談を予約する"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:236-39
 msgid "電話予約をする"
@@ -463,7 +463,7 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:237-15
 msgid "Find me online"
-msgstr ""
+msgstr "SNS・各種リンク"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:237-38
 msgid "オンラインで私を見つけてください"
@@ -475,7 +475,7 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:238-15
 msgid "Subject"
-msgstr ""
+msgstr "件名"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:238-31
 msgid "主題"
@@ -487,7 +487,7 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:239-15
 msgid "Independent"
-msgstr ""
+msgstr "個人事業"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.table.tbody.tr.td:239-35
 msgid "独立した"
@@ -593,7 +593,7 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h2:271-7
 msgid "What I learned"
-msgstr ""
+msgstr "学んだこと"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.div.div:274-11
 msgid "On machine translation's real weakness"
@@ -610,7 +610,7 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.h2:281-7
 msgid "Skills demonstrated"
-msgstr ""
+msgstr "活かしたスキル"
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div:282-7
 msgid ""
@@ -624,40 +624,40 @@ msgstr ""
 
 #: website-localisation.html%2Bhtml.body.footer.div.div.h2:300-7
 msgid "Let's create your next big idea."
-msgstr ""
+msgstr "次の大きなアイデアを、一緒にかたちにしましょう。"
 
 #: website-localisation.html%2Bhtml.body.footer.div.div:300-43
 msgid "Schedule a call →"
-msgstr ""
+msgstr "オンライン面談を予約する →"
 
 #: website-localisation.html%2Bhtml.body.footer.div.ul.li:304-7
 msgctxt "website-localisation.html+main.div.ul.li:163-6"
 msgid "Home"
-msgstr ""
+msgstr "ホーム"
 
 #: website-localisation.html%2Bhtml.body.footer.div.ul.li:305-7
 msgctxt "website-localisation.html+main.div.ul.li:164-6"
 msgid "Case studies"
-msgstr ""
+msgstr "ケーススタディ"
 
 #: website-localisation.html%2Bhtml.body.footer.div.ul.li:306-7
 msgctxt "website-localisation.html+main.div.ul.li:165-6"
 msgid "Blog"
-msgstr ""
+msgstr "ブログ"
 
 #: website-localisation.html%2Bhtml.body.footer.div.ul.li:307-7
 msgctxt "website-localisation.html+main.div.ul.li:166-6"
 msgid "About"
-msgstr ""
+msgstr "プロフィール"
 
 #: website-localisation.html%2Bhtml.body.footer.div.ul.li:308-7
 msgctxt "website-localisation.html+main.div.ul.li:167-6"
 msgid "Contact"
-msgstr ""
+msgstr "お問い合わせ"
 
 #: website-localisation.html%2Bhtml.body.footer.div.p:310-5
 msgid "© 2026 Erica Saffron"
-msgstr ""
+msgstr "© 2026 和久井えりか"
 
 #: website-localisation.html%2Bhtml.body.button[aria-label]:314-1
 msgid "Back to top"

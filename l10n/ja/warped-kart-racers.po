@@ -28,56 +28,56 @@ msgstr ""
 
 #: warped-kart-racers.html%2Bhtml.body.div:142-3
 msgid "Skip to main content"
-msgstr ""
+msgstr "メインコンテンツへスキップ"
 
 #: warped-kart-racers.html%2Bhtml.body.nav[aria-label]:144-3
 msgid "Main"
-msgstr ""
+msgstr "メイン"
 
 #: warped-kart-racers.html%2Bhtml.body.nav.div.a[aria-label]:146-7
 msgid "Erica Saffron home"
-msgstr ""
+msgstr "和久井えりかのホーム"
 
 #: warped-kart-racers.html%2Bhtml.body.nav.div.a.img[alt]:147-9
 msgid "Erica Saffron"
-msgstr ""
+msgstr "和久井えりか"
 
 #: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:150-9
 msgctxt "warped-kart-racers.html+navLinks.li:1-2"
 msgid "Home"
-msgstr ""
+msgstr "ホーム"
 
 #: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:151-9
 msgctxt "warped-kart-racers.html+navLinks.li:2-2"
 msgid "Case studies"
-msgstr ""
+msgstr "ケーススタディ"
 
 #: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:152-9
 msgctxt "warped-kart-racers.html+navLinks.li:3-2"
 msgid "Blog"
-msgstr ""
+msgstr "ブログ"
 
 #: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:153-9
 msgctxt "warped-kart-racers.html+navLinks.li:4-2"
 msgid "About"
-msgstr ""
+msgstr "プロフィール"
 
 #: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:154-9
 msgctxt "warped-kart-racers.html+navLinks.li:5-2"
 msgid "Contact"
-msgstr ""
+msgstr "お問い合わせ"
 
 #: warped-kart-racers.html%2Bhtml.body.nav.div.button[aria-label]:156-7
 msgid "Open navigation menu"
-msgstr ""
+msgstr "ナビゲーションメニューを開く"
 
 #: warped-kart-racers.html%2Bhtml.body.nav.div.button[data-label-close]:156-7
 msgid "Close navigation menu"
-msgstr ""
+msgstr "ナビゲーションメニューを閉じる"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div:164-3
 msgid "All case studies"
-msgstr ""
+msgstr "すべてのケーススタディ"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:168-9
 msgid ""
@@ -136,7 +136,7 @@ msgstr ""
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:193-7
 msgid "Overview"
-msgstr ""
+msgstr "概要"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.p:194-7
 msgid ""
@@ -460,7 +460,7 @@ msgstr ""
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:291-7
 msgid "Skills demonstrated"
-msgstr ""
+msgstr "活かしたスキル"
 
 #: warped-kart-racers.html%2Bhtml.body.main.div.div.div:292-7
 msgid ""
@@ -474,57 +474,57 @@ msgstr ""
 
 #: warped-kart-racers.html%2Bhtml.body.div.div[aria-label]:308-3
 msgid "Expanded image preview"
-msgstr ""
+msgstr "拡大画像のプレビュー"
 
 #: warped-kart-racers.html%2Bhtml.body.div.div.div:312-5
 msgid "Tap to zoom · Pinch to zoom · Drag to pan · Esc to close"
-msgstr ""
+msgstr "タップで拡大 · ピンチで拡大縮小 · ドラッグで移動 · Escで閉じる"
 
 #: warped-kart-racers.html%2Bhtml.body.div.div.div.button[aria-label]:314-7
 msgid "Close image preview"
-msgstr ""
+msgstr "拡大表示を閉じる"
 
 #: warped-kart-racers.html%2Bhtml.body.div.div.div.button:314-7
 msgid "Close"
-msgstr ""
+msgstr "閉じる"
 
 #: warped-kart-racers.html%2Bhtml.body.footer.div.div.h2:322-7
 msgid "Let's create your next big idea."
-msgstr ""
+msgstr "次の大きなアイデアを、一緒にかたちにしましょう。"
 
 #: warped-kart-racers.html%2Bhtml.body.footer.div.div:322-43
 msgid "Schedule a call →"
-msgstr ""
+msgstr "オンライン面談を予約する →"
 
 #: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:326-7
 msgctxt "warped-kart-racers.html+main.div.ul.li:164-6"
 msgid "Home"
-msgstr ""
+msgstr "ホーム"
 
 #: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:327-7
 msgctxt "warped-kart-racers.html+main.div.ul.li:165-6"
 msgid "Case studies"
-msgstr ""
+msgstr "ケーススタディ"
 
 #: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:328-7
 msgctxt "warped-kart-racers.html+main.div.ul.li:166-6"
 msgid "Blog"
-msgstr ""
+msgstr "ブログ"
 
 #: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:329-7
 msgctxt "warped-kart-racers.html+main.div.ul.li:167-6"
 msgid "About"
-msgstr ""
+msgstr "プロフィール"
 
 #: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:330-7
 msgctxt "warped-kart-racers.html+main.div.ul.li:168-6"
 msgid "Contact"
-msgstr ""
+msgstr "お問い合わせ"
 
 #: warped-kart-racers.html%2Bhtml.body.footer.div.p:332-5
 msgid "© 2026 Erica Saffron"
-msgstr ""
+msgstr "© 2026 和久井えりか"
 
 #: warped-kart-racers.html%2Bhtml.body.button[aria-label]:335-1
 msgid "Back to top"
-msgstr ""
+msgstr "ページの先頭へ戻る"

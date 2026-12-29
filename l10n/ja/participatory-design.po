@@ -225,7 +225,7 @@ msgstr ""
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:229-11
 msgid "Phase 1"
-msgstr ""
+msgstr "フェーズ1"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:230-11
 msgid "Field visit &amp; stakeholder interviews"
@@ -246,7 +246,7 @@ msgstr ""
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:235-11
 msgid "Phase 2"
-msgstr ""
+msgstr "フェーズ2"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:236-11
 msgid "Team ideation &amp; method selection"
@@ -267,7 +267,7 @@ msgstr ""
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:241-11
 msgid "Phase 3"
-msgstr ""
+msgstr "フェーズ3"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:242-11
 msgid "Workshop design &amp; facilitation script"
@@ -288,7 +288,7 @@ msgstr ""
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:247-11
 msgid "Phase 4"
-msgstr ""
+msgstr "フェーズ4"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:248-11
 msgid "Pilot test"
@@ -308,7 +308,7 @@ msgstr ""
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:253-11
 msgid "Phase 5"
-msgstr ""
+msgstr "フェーズ5"
 
 #: participatory-design.html%2Bhtml.body.main.div.div.div.div.div:254-11
 msgid "Community workshop"
@@ -583,7 +583,7 @@ msgstr ""
 
 #: participatory-design.html%2Bhtml.body.div.div[aria-label]:361-3
 msgid "Expanded image preview"
-msgstr ""
+msgstr "拡大画像のプレビュー"
 
 #: participatory-design.html%2Bhtml.body.div.div.div:365-5
 msgid "Tap to zoom · Pinch to zoom · Drag to pan · Esc to close"
@@ -632,7 +632,7 @@ msgstr "お問い合わせ"
 
 #: participatory-design.html%2Bhtml.body.footer.div.p:385-5
 msgid "© 2026 Erica Saffron"
-msgstr ""
+msgstr "© 2026 和久井えりか"
 
 #: participatory-design.html%2Bhtml.body.button[aria-label]:388-1
 msgid "Back to top"
