@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 16:43+0100\n"
+"POT-Creation-Date: 2026-12-29 22:41+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -413,7 +413,7 @@ msgstr ""
 "span> <span class=\"tag\">MTPE</span>"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:201-15
-msgid "Japanese Localisation: This Website"
+msgid "Portfolio Website Localisation"
 msgstr "ポートフォリオサイトの<wbr>日本語ローカライズ"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:202-15
@@ -442,7 +442,7 @@ msgid ""
 msgstr "<span class=\"tag\">ローカライズ</span> <span class=\"tag\">日本語翻訳</span>"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:216-15
-msgid "Japanese Localisation: Skincare Routine App"
+msgid "Skincare Routine App Localisation"
 msgstr "Skincare Routineアプリの<wbr>日本語ローカライズ"
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:217-15

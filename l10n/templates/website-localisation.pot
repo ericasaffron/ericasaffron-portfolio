@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 22:37+0100\n"
+"POT-Creation-Date: 2026-12-29 22:41+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,7 +17,7 @@ msgid "en"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.head.title:6-1
-msgid "Japanese Localisation: This Website | Erica Saffron"
+msgid "Portfolio Website Localisation | Erica Saffron"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.head.meta[content]:7-1
@@ -92,7 +92,7 @@ msgid ""
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.h1:154-9
-msgid "Japanese Localisation: This Website"
+msgid "Portfolio Website Localisation"
 msgstr ""
 
 #: website-localisation.html%2Bhtml.body.main.div.div.div.p:155-9

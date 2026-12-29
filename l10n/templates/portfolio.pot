@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 16:43+0100\n"
+"POT-Creation-Date: 2026-12-29 22:41+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -360,7 +360,7 @@ msgid ""
 msgstr ""
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:201-15
-msgid "Japanese Localisation: This Website"
+msgid "Portfolio Website Localisation"
 msgstr ""
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:202-15
@@ -386,7 +386,7 @@ msgid ""
 msgstr ""
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:216-15
-msgid "Japanese Localisation: Skincare Routine App"
+msgid "Skincare Routine App Localisation"
 msgstr ""
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:217-15
