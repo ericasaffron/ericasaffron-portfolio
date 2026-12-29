@@ -1006,8 +1006,14 @@ footer {
   font-weight: 700;
   letter-spacing: -1.5px;
   line-height: 1.04;
-  max-width: 760px;
+  /* wide enough for "Crafting intuitive experiences," (14em) but not "…, one" (15.9em),
+     so desktop breaks as: Crafting intuitive experiences, / one pixel at a time. */
+  max-width: 14.6em;
+  text-wrap: wrap;
   margin-bottom: 32px;
+}
+@media (max-width: 640px) {
+  .about-hero h1 { text-wrap: balance; }   /* phones: even lines */
 }
 
 .about-hero__image-wrap {
@@ -1311,7 +1317,12 @@ footer {
   font-size: 17px;
   color: var(--gray-600);
   line-height: 1.7;
-  max-width: 520px;
+  /* wide enough for the first sentence (39.3em) but not "… Here" (41.8em), so on
+     desktop each sentence of the Case Studies intro gets its own line */
+  max-width: 40em;
+}
+@media (min-width: 760px) {
+  .portfolio-hero p { text-wrap: wrap; }
 }
 
 .portfolio-filter {
@@ -1586,6 +1597,28 @@ footer {
 .nav--compact .nav__links.open .nav__lang {
   padding-left: 0;
   border-left: 0;
+}
+
+/* ------------------------------------------
+   READABILITY: line breaks and line length
+------------------------------------------ */
+/* Headings and titles: even line lengths instead of one word left on its own
+   ("…one pixel at a / time."). Browsers without support wrap as before. */
+:is(h1, h2, h3, .project-card__title, .footer-cta__heading, .about-hero__note-lead) {
+  text-wrap: balance;
+}
+/* The homepage headline sets its own lines (one word per line by design) */
+.home-hero h1 { text-wrap: wrap; }
+
+/* Paragraphs: no single word on the last line ("…most proud / of.") */
+:is(p, li) {
+  text-wrap: pretty;
+}
+
+/* Case study and bio text: about 75 characters per line on wide screens, so the
+   eye can find the start of the next line (lines ran to 105 characters). */
+:is(.section > p, .section > ul, .section > ol, .about-bio p) {
+  max-width: 60ch;
 }
 
 /* Japanese typography (/ja/ pages have <html lang="ja">).
