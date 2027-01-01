@@ -11,20 +11,24 @@ ericasaffron/
 ├── blog.html                      # Blog, pulls articles live from Medium
 ├── about.html                     # About
 ├── contact.html                   # Contact, Web3Forms + hCaptcha
+├── warped-kart-racers.html        # Case study: Warped Kart Racers for Apple Vision Pro
 ├── kindness-box.html              # Case study: The Kindness Box
-├── information-architecture.html  # Case study: Information Architecture, Skincare Website
+├── information-architecture.html  # Case study: Skincare Website Architecture
 ├── participatory-design.html      # Case study: The Magical Farm Workshop
-├── skincare-app-localisation.html # Case study: Japanese Localisation, Skincare Routine App
-├── website-localisation.html      # Case study: Japanese Localisation, This Website (draft, not linked yet)
+├── skincare-app-localisation.html # Case study: Skincare Routine App Localisation
+├── website-localisation.html      # Case study: Portfolio Website Localisation
 ├── favicon.ico, favicon.png       # Tab icon, made from the "es" logo
 ├── apple-touch-icon.png           # Home screen icon for iPhone and iPad
+├── sitemap.xml, robots.txt        # For search engines (English and Japanese pages)
 ├── css/
 │   └── style.css                  # All styles (shared across every page)
 ├── js/
-│   └── nav.js                     # Mobile nav toggle
-├── images/                        # All images used across the site
+│   ├── nav.js                     # Navigation menu
+│   ├── effects.js                 # Homepage animations (off when reduced motion is on)
+│   └── to-top.js                  # Back-to-top button
+├── images/                        # All images used across the site (og/ holds link-preview images)
 ├── l10n/                          # Japanese localisation: script, translations, glossary, style guide
-├── ja/                            # Generated Japanese pages (don't edit by hand)
+├── ja/                            # The Japanese site, generated from l10n/ (don't edit by hand)
 └── README.md
 ```
 
@@ -42,7 +46,7 @@ The contact form on `contact.html` submits to Web3Forms and is protected with hC
 
 ## Localisation
 
-The site is being translated into Japanese on the `japanese-localisation` branch; the live site (`main`) is English only for now. Translations live in `l10n/ja/*.po`, are translated in OmegaT (machine translation plus post-editing, with `l10n/glossary.tsv` and `l10n/style-guide.md`), and the Japanese pages are generated into `ja/`. See [l10n/README.md](l10n/README.md) for the workflow.
+The site is available in English and Japanese. The English pages are the source; their text is extracted into `l10n/ja/*.po`, translated in OmegaT (machine translation plus post-editing, with `l10n/glossary.tsv` and `l10n/style-guide.md`), and the Japanese pages are generated into `ja/` and served at `/ja/`. See [l10n/README.md](l10n/README.md) for the workflow.
 
 ## Customisation
 
