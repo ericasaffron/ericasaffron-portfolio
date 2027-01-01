@@ -1138,6 +1138,7 @@ footer {
 }
 
 .exp-company a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.exp-note { font-size: 14px; color: var(--gray-600); margin-top: 24px; }
 
 /* Why choose me grid */
 .why-grid {
