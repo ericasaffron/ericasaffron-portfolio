@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 22:41+0100\n"
+"POT-Creation-Date: 2027-01-01 18:04+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -120,15 +120,18 @@ msgstr ""
 
 #: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:71-15
 msgid ""
-"<span class=\"tag\">UX Design</span> <span class=\"tag\">Playtesting</span>"
-msgstr "<span class=\"tag\">UXデザイン</span> <span class=\"tag\">プレイテスト</span>"
+"<span class=\"tag\">UX Design</span> <span class=\"tag\">UX Research</span> "
+"<span class=\"tag\">Playtesting</span>"
+msgstr ""
+"<span class=\"tag\">UXデザイン</span> <span class=\"tag\">UXリサーチ</span> "
+"<span class=\"tag\">プレイテスト</span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:75-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:11-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:76-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:12-6"
 msgid "Pusheen's Place"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:76-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:77-15
 msgid ""
 "A cosy Apple Arcade game where players collect over 100 Pusheens, decorate "
 "rooms and play puzzle minigames. I worked on its UX design."
@@ -137,7 +140,7 @@ msgstr ""
 "パズルミニゲームを<wbr>楽しむ<wbr>Apple Arcadeの<wbr>癒し系ゲーム。<wbr>UX"
 "デザインを<wbr>担当。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:77-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:78-15
 msgid ""
 "<span class=\"project-card__role-label\">My role:</span> Sole UX designer in "
 "early development: wireframes, flowcharts and internal playtests."
@@ -146,27 +149,27 @@ msgstr ""
 "唯一の<wbr>UXデザイナーとして、<wbr>ワイヤーフレーム、<wbr>フローチャート"
 "、<wbr>社内プレイテストを<wbr>担当。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:78-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:14-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:79-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:15-6"
 msgid "View project ↗"
 msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:84-15
-msgctxt "portfolio.html+projectsGrid.a.div.img:20-6[alt]"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:85-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:21-6[alt]"
 msgid "FIFA Heroes"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:87-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:23-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:88-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:24-6"
 msgid "UI/UX"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:90-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:26-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:91-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:27-6"
 msgid "FIFA Heroes"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:91-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:92-15
 msgid ""
 "UI/UX design for FIFA Heroes, the officially licensed FIFA 5v5 mobile "
 "football game."
@@ -174,7 +177,7 @@ msgstr ""
 "FIFA公式ライセンスを<wbr>取得した<wbr>5対5の<wbr>モバイルサッカーゲーム『FIFA"
 " Heroes』の<wbr>UI/UXデザイン。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:92-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:93-15
 msgid ""
 "<span class=\"project-card__role-label\">My role:</span> Screen layouts, "
 "player profiles and usability improvements."
@@ -182,36 +185,36 @@ msgstr ""
 "<span class=\"project-card__role-label\">担当：</span>画面レイアウト、<wbr>"
 "プレイヤープロフィール、<wbr>ユーザビリティの<wbr>改善。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:93-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:29-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:94-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:30-6"
 msgid "View project ↗"
 msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.img[alt]:99-15
-msgctxt "portfolio.html+projectsGrid.article.div.img:35-6[alt]"
+#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.img[alt]:100-15
+msgctxt "portfolio.html+projectsGrid.article.div.img:36-6[alt]"
 msgid "Warped Kart Racers for Apple Vision Pro"
 msgstr "Warped Kart Racers（Apple Vision Pro版）"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.div:102-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.div:103-15
 msgid ""
 "<span class=\"tag\">UI/UX</span> <span class=\"tag\">Mixed Reality</span>"
 msgstr ""
 "<span class=\"tag\">UI/UX</span> <span class=\"tag\">ミックスドリアリティ</"
 "span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.div:106-15
-msgctxt "portfolio.html+projectsGrid.article.div.div:42-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.div:107-15
+msgctxt "portfolio.html+projectsGrid.article.div.div:43-6"
 msgid "Warped Kart Racers for Apple Vision Pro"
 msgstr "Warped Kart Racers（Apple Vision Pro版）"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.p:107-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.p:108-15
 msgid ""
 "UI/UX design for one of the first kart racing games on Apple Vision Pro."
 msgstr ""
 "Apple Vision Proの<wbr>発売当初に<wbr>登場した<wbr>カートレースゲームの<wbr>"
 "UI/UXデザイン。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.p:108-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.p:109-15
 msgid ""
 "<span class=\"project-card__role-label\">My role:</span> Custom spatial "
 "controls, front-end screens, HUD and FTUE tooltips."
@@ -220,7 +223,7 @@ msgstr ""
 "た<wbr>独自の<wbr>操作方法、<wbr>フロントエンド画面、<wbr>HUD、<wbr>FTUE"
 "ツールチップ。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.div:109-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.article.div.div:110-15
 msgid ""
 "<a href=\"warped-kart-racers.html\" class=\"project-card__arrow project-"
 "card__main\">View case study<span class=\"visually-hidden\">: Warped Kart "
@@ -239,23 +242,23 @@ msgstr ""
 "hidden\">：Livelyの<wbr>ウェブサイトの<wbr>記事<wbr>（新しい<wbr>タブで<wbr>"
 "開きます）<wbr></span> ↗</a>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:115-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:116-15
 msgid "Warped Kart Racers for iOS"
 msgstr "Warped Kart Racers（iOS版）"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:118-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:119-15
 msgid "<span class=\"tag\">UI/UX</span> <span class=\"tag\">iOS</span>"
 msgstr "<span class=\"tag\">UI/UX</span> <span class=\"tag\">iOS</span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:122-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:123-15
 msgid "Warped Kart Racers"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:123-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:124-15
 msgid "UI/UX design for the iOS kart racing game from Electric Square."
 msgstr "Electric Square社開発の<wbr>iOS向けカートレースゲームの<wbr>UI/UXデザイン。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:124-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:125-15
 msgid ""
 "<span class=\"project-card__role-label\">My role:</span> Live-ops UX flows "
 "and screen layouts for Arcade and League, plus onboarding improvements and "
@@ -265,29 +268,29 @@ msgstr ""
 "ど<wbr>ライブ運営機能の<wbr>UXフローと<wbr>画面レイアウト、<wbr>"
 "オンボーディングの<wbr>改善と<wbr>FTUEツールチップ。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:125-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:61-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:126-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:62-6"
 msgid "View project ↗"
 msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:131-15
-msgctxt "portfolio.html+projectsGrid.a.div.img:67-6[alt]"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:132-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:68-6[alt]"
 msgid "Need for Speed Unbound"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:134-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:135-15
 msgid ""
 "<span class=\"tag\">UI/UX</span> <span class=\"tag\">Vector Graphics</span>"
 msgstr ""
 "<span class=\"tag\">UI/UX</span> <span class=\"tag\">ベクターグラフィック</"
 "span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:138-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:74-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:139-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:75-6"
 msgid "Need for Speed Unbound"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:139-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:140-15
 msgid ""
 "UI/UX and vector graphics for EA's flagship racing franchise at Electric "
 "Square."
@@ -295,7 +298,7 @@ msgstr ""
 "Electric Square社にて、<wbr>EAの<wbr>看板レースゲームシリーズの<wbr>UI/UX"
 "デザインと<wbr>ベクターグラフィック<wbr>制作を<wbr>担当。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:140-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:141-15
 msgid ""
 "<span class=\"project-card__role-label\">My role:</span> Designed in-game "
 "customisation icons, and helped refine screens in-engine."
@@ -303,17 +306,17 @@ msgstr ""
 "<span class=\"project-card__role-label\">担当：</span>ゲーム内の<wbr>"
 "カスタマイズ用アイコンの<wbr>デザインと、<wbr>エンジン上での<wbr>画面調整。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:141-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:77-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:142-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:78-6"
 msgid "View project ↗"
 msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:147-15
-msgctxt "portfolio.html+projectsGrid.a.div.img:83-6[alt]"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:148-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:84-6[alt]"
 msgid "The Kindness Box"
 msgstr "親切ボックス"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:150-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:151-15
 msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Interaction "
 "Design</span> <span class=\"tag\">Prototyping</span>"
@@ -321,12 +324,12 @@ msgstr ""
 "<span class=\"tag\">UXリサーチ</span> <span class=\"tag\">"
 "インタラクションデザイン</span> <span class=\"tag\">プロトタイピング</span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:155-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:91-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:156-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:92-6"
 msgid "The Kindness Box"
 msgstr "親切ボックス"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:156-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:157-15
 msgid ""
 "Designing an interactive vending machine to promote acts of kindness at "
 "King's Cross Station."
@@ -334,16 +337,16 @@ msgstr ""
 "キングス・クロス駅で<wbr>親切な<wbr>行動を<wbr>促す、<wbr>インタラクティブ"
 "な<wbr>自動販売機の<wbr>デザイン。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:157-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:93-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:158-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:94-6"
 msgid "View case study →"
 msgstr "ケーススタディを<wbr>見る<wbr> →"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:163-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:164-15
 msgid "Information Architecture"
 msgstr "情報アーキテクチャ"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:166-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:167-15
 msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Information "
 "Architecture</span>"
@@ -351,11 +354,11 @@ msgstr ""
 "<span class=\"tag\">UXリサーチ</span> <span class=\"tag\">情報"
 "アーキテクチャ</span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:170-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:171-15
 msgid "Information Architecture: Skincare Website"
 msgstr "スキンケアサイトの<wbr>情報アーキテクチャ"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:171-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:172-15
 msgid ""
 "Full IA project covering domain model, card sorting, sitemap, and wireframes "
 "for a skincare platform."
@@ -364,17 +367,17 @@ msgstr ""
 "設計。<wbr>ドメインモデルや<wbr>カードソーティングから、<wbr>サイトマップ"
 "、<wbr>ワイヤーフレームまでを<wbr>担当。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:172-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:108-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:173-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:109-6"
 msgid "View case study →"
 msgstr "ケーススタディを<wbr>見る<wbr> →"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:178-15
-msgctxt "portfolio.html+projectsGrid.a.div.img:114-6[alt]"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:179-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:115-6[alt]"
 msgid "Magical Farm Workshop"
 msgstr "マジカルファーム・ワークショップ"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:181-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:182-15
 msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Participatory "
 "Design</span>"
@@ -382,12 +385,12 @@ msgstr ""
 "<span class=\"tag\">UXリサーチ</span> <span class=\"tag\">参加型デザイン</"
 "span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:185-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:121-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:186-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:122-6"
 msgid "Magical Farm Workshop"
 msgstr "マジカルファーム・ワークショップ"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:186-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:187-15
 msgid ""
 "Community co-design at Spitalfields City Farm using Lego Serious Play to "
 "surface insights."
@@ -395,16 +398,16 @@ msgstr ""
 "スピタルフィールズ・シティファームで、<wbr>Lego Serious Playを<wbr>活用し"
 "て<wbr>インサイトを<wbr>引き出す、<wbr>コミュニティとの<wbr>コ・デザイン。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:187-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:123-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:188-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:124-6"
 msgid "View case study →"
 msgstr "ケーススタディを<wbr>見る<wbr> →"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:193-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:194-15
 msgid "This site's homepage in English and Japanese side by side"
 msgstr "このサイトのトップページ。英語版と日本語版を並べたもの"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:196-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:197-15
 msgid ""
 "<span class=\"tag\">Localisation</span> <span class=\"tag\">Japanese "
 "Translation</span> <span class=\"tag\">MTPE</span>"
@@ -412,11 +415,11 @@ msgstr ""
 "<span class=\"tag\">ローカライズ</span> <span class=\"tag\">日本語翻訳</"
 "span> <span class=\"tag\">MTPE</span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:201-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:202-15
 msgid "Portfolio Website Localisation"
 msgstr "ポートフォリオサイトの<wbr>日本語ローカライズ"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:202-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:203-15
 msgid ""
 "Localising this portfolio into Japanese, from a translation pipeline and "
 "glossary to post-edited machine translation and design changes for Japanese "
@@ -426,26 +429,26 @@ msgstr ""
 "ポストエディット、<wbr>日本語向けの<wbr>デザイン調整までを<wbr>カバーした"
 "、<wbr>この<wbr>ポートフォリオサイトの<wbr>日本語ローカライズ。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:203-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:139-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:204-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:140-6"
 msgid "View case study →"
 msgstr "ケーススタディを<wbr>見る<wbr> →"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:209-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:210-15
 msgid "Skincare Routine app screenshots with Japanese captions"
 msgstr "「Skincare Routine」アプリのスクリーンショット（日本語キャプション付き）"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:212-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:213-15
 msgid ""
 "<span class=\"tag\">Localisation</span> <span class=\"tag\">Japanese "
 "Translation</span>"
 msgstr "<span class=\"tag\">ローカライズ</span> <span class=\"tag\">日本語翻訳</span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:216-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:217-15
 msgid "Skincare Routine App Localisation"
 msgstr "Skincare Routineアプリの<wbr>日本語ローカライズ"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:217-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:218-15
 msgid ""
 "Translating and localising a skincare app, its website and App Store "
 "screenshots from English to Japanese."
@@ -453,17 +456,17 @@ msgstr ""
 "スキンケアアプリと<wbr>ウェブサイト、<wbr>App Storeの<wbr>スクリーンショット"
 "の<wbr>日本語への<wbr>翻訳と<wbr>ローカライズを<wbr>担当。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:218-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:154-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:219-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:155-6"
 msgid "View case study →"
 msgstr "ケーススタディを<wbr>見る<wbr> →"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:224-15
-msgctxt "portfolio.html+projectsGrid.a.div.img:160-6[alt]"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:225-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:161-6[alt]"
 msgid "Dr. Barker's"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:227-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:228-15
 msgid ""
 "<span class=\"tag\">Graphic Design</span> <span class=\"tag\">Packaging</"
 "span>"
@@ -471,12 +474,12 @@ msgstr ""
 "<span class=\"tag\">グラフィックデザイン</span> <span class=\"tag\">"
 "パッケージデザイン</span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:231-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:167-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:232-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:168-6"
 msgid "Dr. Barker's"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:232-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:233-15
 msgid ""
 "Packaging design for a premium pet care brand, covering identity, colour, "
 "and print-ready artwork."
@@ -485,16 +488,16 @@ msgstr ""
 "まで、<wbr>一貫して<wbr>手がけた<wbr>プレミアムペットケアブランドの<wbr>"
 "パッケージデザイン。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:233-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:169-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:234-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:170-6"
 msgid "View on ArtStation ↗"
 msgstr "ArtStationで<wbr>作品を<wbr>見る<wbr> ↗"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:239-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:240-15
 msgid "World Cities poster"
 msgstr "「World Cities」ポスター"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:242-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:243-15
 msgid ""
 "<span class=\"tag\">Graphic Design</span> <span class=\"tag\">Poster Design</"
 "span>"
@@ -502,11 +505,11 @@ msgstr ""
 "<span class=\"tag\">グラフィックデザイン</span> <span class=\"tag\">"
 "ポスターデザイン</span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:246-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:247-15
 msgid "World Cities"
 msgstr ""
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:247-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:248-15
 msgid ""
 "Illustrated poster series exploring iconic world cities through typographic "
 "and visual identity."
@@ -514,17 +517,17 @@ msgstr ""
 "世界の<wbr>代表的な<wbr>都市を、<wbr>タイポグラフィと<wbr>ビジュアルで<wbr>表"
 "現した<wbr>イラストポスターシリーズ。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:248-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:184-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:249-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:185-6"
 msgid "View on ArtStation ↗"
 msgstr "ArtStationで<wbr>作品を<wbr>見る<wbr> ↗"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:254-15
-msgctxt "portfolio.html+projectsGrid.a.div.img:190-6[alt]"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:255-15
+msgctxt "portfolio.html+projectsGrid.a.div.img:191-6[alt]"
 msgid "Totoro Poster"
 msgstr "トトロのポスター"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:257-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:258-15
 msgid ""
 "<span class=\"tag\">Graphic Design</span> <span class=\"tag\">Illustration</"
 "span>"
@@ -532,12 +535,12 @@ msgstr ""
 "<span class=\"tag\">グラフィックデザイン</span> <span class=\"tag\">"
 "イラスト</span>"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:261-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:197-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:262-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:198-6"
 msgid "Totoro Poster"
 msgstr "トトロのポスター"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:262-15
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.p:263-15
 msgid ""
 "Fan art poster for Studio Ghibli's My Neighbour Totoro, made with digital "
 "illustration and print design."
@@ -545,24 +548,24 @@ msgstr ""
 "スタジオジブリ作品『となりのトトロ』の<wbr>ファンアートポスター。<wbr>"
 "デジタルで<wbr>描いた<wbr>イラストを、<wbr>印刷用に<wbr>デザイン。"
 
-#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:263-15
-msgctxt "portfolio.html+projectsGrid.a.div.div:199-6"
+#: portfolio.html%2Bhtml.body.main.section.div.div.a.div.div:264-15
+msgctxt "portfolio.html+projectsGrid.a.div.div:200-6"
 msgid "View on ArtStation ↗"
 msgstr "ArtStationで<wbr>作品を<wbr>見る<wbr> ↗"
 
-#: portfolio.html%2Bhtml.body.main.div.div.h2:274-9
+#: portfolio.html%2Bhtml.body.main.div.div.h2:275-9
 msgid "Let's create your<br>next big idea."
 msgstr "次の<wbr>大きな<wbr>アイデアを、<wbr><br>一緒にかたちに<wbr>しましょう。"
 
-#: portfolio.html%2Bhtml.body.main.div.div:274-76
+#: portfolio.html%2Bhtml.body.main.div.div:275-76
 msgid "Schedule a call →"
 msgstr "オンライン面談を<wbr>予約する<wbr> →"
 
-#: portfolio.html%2Bhtml.body.footer.div.nav[aria-label]:283-7
+#: portfolio.html%2Bhtml.body.footer.div.nav[aria-label]:284-7
 msgid "Footer"
 msgstr "フッター"
 
-#: portfolio.html%2Bhtml.body.footer.div.nav:283-7
+#: portfolio.html%2Bhtml.body.footer.div.nav:284-7
 msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
@@ -572,13 +575,65 @@ msgstr ""
 "a><a href=\"blog.html\">ブログ</a><a href=\"about.html\">プロフィール</a><a "
 "href=\"contact.html\">お問い合わせ</a>"
 
-#: portfolio.html%2Bhtml.body.footer.div.p:290-7
+#: portfolio.html%2Bhtml.body.footer.div.p:291-7
 msgid "© 2026 Erica Saffron"
 msgstr "© 2026 和久井えりか"
 
-#: portfolio.html%2Bhtml.body.button[aria-label]:294-3
+#: portfolio.html%2Bhtml.body.button[aria-label]:295-3
 msgid "Back to top"
 msgstr "ページの先頭へ戻る"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:29-6"
+#~ msgid "View project ↗"
+#~ msgstr "プロジェクトを<wbr>見る<wbr> ↗"
+
+#~ msgctxt "portfolio.html+projectsGrid.article.div.div:42-6"
+#~ msgid "Warped Kart Racers for Apple Vision Pro"
+#~ msgstr "Warped Kart Racers（Apple Vision Pro版）"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:61-6"
+#~ msgid "View project ↗"
+#~ msgstr "プロジェクトを<wbr>見る<wbr> ↗"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:77-6"
+#~ msgid "View project ↗"
+#~ msgstr "プロジェクトを<wbr>見る<wbr> ↗"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:91-6"
+#~ msgid "The Kindness Box"
+#~ msgstr "親切ボックス"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:108-6"
+#~ msgid "View case study →"
+#~ msgstr "ケーススタディを<wbr>見る<wbr> →"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:121-6"
+#~ msgid "Magical Farm Workshop"
+#~ msgstr "マジカルファーム・ワークショップ"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:123-6"
+#~ msgid "View case study →"
+#~ msgstr "ケーススタディを<wbr>見る<wbr> →"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:139-6"
+#~ msgid "View case study →"
+#~ msgstr "ケーススタディを<wbr>見る<wbr> →"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:154-6"
+#~ msgid "View case study →"
+#~ msgstr "ケーススタディを<wbr>見る<wbr> →"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:184-6"
+#~ msgid "View on ArtStation ↗"
+#~ msgstr "ArtStationで<wbr>作品を<wbr>見る<wbr> ↗"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:197-6"
+#~ msgid "Totoro Poster"
+#~ msgstr "トトロのポスター"
+
+#~ msgctxt "portfolio.html+projectsGrid.a.div.div:199-6"
+#~ msgid "View on ArtStation ↗"
+#~ msgstr "ArtStationで<wbr>作品を<wbr>見る<wbr> ↗"
 
 #~ msgctxt "portfolio.html+projectsGrid.a.div.div:138-6"
 #~ msgid "View case study →"

@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /l10n/
+
+Sitemap: https://ericasaffron.com/sitemap.xml
