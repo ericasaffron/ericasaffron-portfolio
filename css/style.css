@@ -1137,8 +1137,18 @@ footer {
   color: var(--gray-600);
 }
 
-.exp-company a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-.exp-note { font-size: 14px; color: var(--gray-600); margin-top: 24px; }
+.exp-company a, .exp-role a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+/* Keywords Studios affiliation: secondary to the company name */
+.exp-group { font-weight: 400; color: var(--gray-600); }
+.exp-role .exp-group { font-size: 14px; }
+/* Roles held at the same company: small dots joined by a thin line */
+.exp-timeline { list-style: none; margin: 10px 0 0; padding: 0; }
+.exp-timeline li { position: relative; padding: 0 0 12px 20px; }
+.exp-timeline li:last-child { padding-bottom: 0; }
+.exp-timeline li::before { content: ""; position: absolute; left: 2px; top: 8px; width: 7px; height: 7px; border-radius: 50%; background: var(--gray-400); }
+.exp-timeline li:not(:last-child)::after { content: ""; position: absolute; left: 5px; top: 17px; bottom: 2px; width: 1px; background: var(--gray-200); }
+.exp-timeline__role { display: block; font-size: 15px; font-weight: 600; color: var(--black); }
+.exp-timeline__dates { display: block; font-size: 13px; color: var(--gray-400); }
 
 /* Why choose me grid */
 .why-grid {
