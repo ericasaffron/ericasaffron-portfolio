@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 19:22+0100\n"
+"POT-Creation-Date: 2027-01-01 19:35+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -106,9 +106,9 @@ msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.p:61-9
 msgid ""
-"I combine my games industry experience in creating enjoyable products with a "
-"user-centred approach from Human-Computer Interaction Design, giving each "
-"project the care it needs to create experiences people remember."
+"I combine my games industry experience with a background in Human-Computer "
+"Interaction Design to create intuitive, engaging experiences grounded in "
+"user research."
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div:62-9
@@ -136,7 +136,7 @@ msgid ""
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div:90-9
-msgid "Selected Works"
+msgid "Selected Work"
 msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:97-15

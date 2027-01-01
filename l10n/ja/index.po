@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 19:22+0100\n"
+"POT-Creation-Date: 2027-01-01 19:35+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -117,15 +117,14 @@ msgstr ""
 
 #: index.html%2Bhtml.body.main.section.div.p:61-9
 msgid ""
-"I combine my games industry experience in creating enjoyable products with a "
-"user-centred approach from Human-Computer Interaction Design, giving each "
-"project the care it needs to create experiences people remember."
+"I combine my games industry experience with a background in Human-Computer "
+"Interaction Design to create intuitive, engaging experiences grounded in "
+"user research."
 msgstr ""
-"ゲーム業界で<wbr>育んだ<wbr>遊び心と、<wbr>ヒューマンコンピューター<wbr>"
-"インタラクション<wbr>デザインで<wbr>培った<wbr>ユーザー視点。<wbr><span "
-"class=\"jp-keep\">その<wbr>両方を<wbr>活かして、<wbr>ひとつひとつの<wbr>"
-"プロジェクトに</span><wbr><span class=\"jp-keep\">じっくり<wbr>向き合い"
-"、<wbr>使う<wbr>人の<wbr>心に<wbr>残る<wbr>体験を<wbr>つくります。</span>"
+"ゲーム開発で<wbr>培った<wbr>デザイン経験と、<wbr>"
+"ヒューマンコンピューター<wbr>インタラクションの<wbr>専門知識を<wbr>活かし"
+"、<wbr>ユーザーリサーチに<wbr>基づいた、<wbr>使いやすく<wbr>心に残る<wbr>体験"
+"を<wbr>つくります。"
 
 #: index.html%2Bhtml.body.main.section.div.div:62-9
 msgid "View my work →"
@@ -166,8 +165,8 @@ msgstr ""
 "プレイテスト</span>"
 
 #: index.html%2Bhtml.body.main.section.div.div:90-9
-msgid "Selected Works"
-msgstr "主な<wbr>作品"
+msgid "Selected Work"
+msgstr "主な<wbr>実績"
 
 #: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:97-15
 msgctxt "index.html+main.section.div.div.a.div.img:46-12[alt]"
