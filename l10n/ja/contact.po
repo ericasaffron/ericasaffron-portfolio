@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 18:14+0100\n"
+"POT-Creation-Date: 2027-01-01 18:23+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -261,18 +261,22 @@ msgstr ""
 "ericasaffron@outlook.comまで<wbr>直接メールで<wbr>ご連絡ください。"
 
 #: contact.html%2Bhtml.body.main.div.div.h2:160-9
-msgid "Let's create your<br>next big idea."
-msgstr "次の<wbr>大きな<wbr>アイデアを、<wbr><br>一緒にかたちに<wbr>しましょう。"
+msgid "Looking for a<br>UX designer?"
+msgstr "UXデザイナーを<br>お探しですか？"
 
-#: contact.html%2Bhtml.body.main.div.div:160-76
+#: contact.html%2Bhtml.body.main.div.div.p:161-9
+msgid "I'm open to freelance projects and full-time roles."
+msgstr "プロジェクトや<wbr>採用の<wbr>ご相談、<wbr>お待ちしています。"
+
+#: contact.html%2Bhtml.body.main.div.div:161-88
 msgid "Schedule a call →"
 msgstr "オンライン面談を<wbr>予約する<wbr> →"
 
-#: contact.html%2Bhtml.body.footer.div.nav[aria-label]:169-7
+#: contact.html%2Bhtml.body.footer.div.nav[aria-label]:170-7
 msgid "Footer"
 msgstr "フッター"
 
-#: contact.html%2Bhtml.body.footer.div.nav:169-7
+#: contact.html%2Bhtml.body.footer.div.nav:170-7
 msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
@@ -282,10 +286,10 @@ msgstr ""
 "a><a href=\"blog.html\">ブログ</a><a href=\"about.html\">プロフィール</a><a "
 "href=\"contact.html\">お問い合わせ</a>"
 
-#: contact.html%2Bhtml.body.footer.div.p:176-7
+#: contact.html%2Bhtml.body.footer.div.p:177-7
 msgid "© 2026 Erica Saffron"
 msgstr "© 2026 和久井えりか"
 
-#: contact.html%2Bhtml.body.button[aria-label]:180-3
+#: contact.html%2Bhtml.body.button[aria-label]:181-3
 msgid "Back to top"
 msgstr "ページの先頭へ戻る"

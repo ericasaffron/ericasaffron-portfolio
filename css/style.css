@@ -1758,3 +1758,9 @@ main.page { width: 100%; min-width: 0; }
 html:lang(ja) .ja-only[hidden] { display: inline-flex !important; }
 .btn--wip { border-style: dashed; border-color: var(--gray-400); color: var(--gray-600); cursor: default; }
 .contact-link--wip { color: var(--gray-600); cursor: default; padding-left: 26px; } /* 16px icon + 10px gap, so it lines up with the links above */
+
+/* Project type label above the tags on project cards (Professional / MSc project / Personal project) */
+.project-card__type { font-size: 12px; font-weight: 500; letter-spacing: 0.04em; color: var(--gray-600); margin-bottom: 8px; }
+
+/* Line under the footer call-to-action heading */
+.footer-cta__text { font-size: 17px; color: var(--gray-600); margin: -12px 0 28px; }

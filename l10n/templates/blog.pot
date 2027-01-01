@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 12:51+0100\n"
+"POT-Creation-Date: 2027-01-01 18:23+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -104,28 +104,32 @@ msgid "Read on Medium ↗"
 msgstr ""
 
 #: blog.html%2Bhtml.body.main.div.div.h2:146-9
-msgid "Let's create your<br>next big idea."
+msgid "Looking for a<br>UX designer?"
 msgstr ""
 
-#: blog.html%2Bhtml.body.main.div.div:146-76
+#: blog.html%2Bhtml.body.main.div.div.p:147-9
+msgid "I'm open to freelance projects and full-time roles."
+msgstr ""
+
+#: blog.html%2Bhtml.body.main.div.div:147-88
 msgid "Schedule a call →"
 msgstr ""
 
-#: blog.html%2Bhtml.body.footer.div.nav[aria-label]:155-7
+#: blog.html%2Bhtml.body.footer.div.nav[aria-label]:156-7
 msgid "Footer"
 msgstr ""
 
-#: blog.html%2Bhtml.body.footer.div.nav:155-7
+#: blog.html%2Bhtml.body.footer.div.nav:156-7
 msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
 "href=\"contact.html\">Contact</a>"
 msgstr ""
 
-#: blog.html%2Bhtml.body.footer.div.p:162-7
+#: blog.html%2Bhtml.body.footer.div.p:163-7
 msgid "© 2026 Erica Saffron"
 msgstr ""
 
-#: blog.html%2Bhtml.body.button[aria-label]:166-3
+#: blog.html%2Bhtml.body.button[aria-label]:167-3
 msgid "Back to top"
 msgstr ""
