@@ -1137,6 +1137,8 @@ footer {
   color: var(--gray-600);
 }
 
+.exp-company a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
 /* Why choose me grid */
 .why-grid {
   display: grid;
