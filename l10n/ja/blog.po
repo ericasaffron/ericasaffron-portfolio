@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 18:23+0100\n"
+"POT-Creation-Date: 2027-01-01 19:22+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,79 +17,97 @@ msgid "en"
 msgstr "ja"
 
 #: blog.html%2Bhtml.head.title:6-3
+msgctxt "blog.html+html.head.title:6-3"
 msgid "Blog | Erica Saffron"
 msgstr "ブログ | 和久井えりか"
 
 #: blog.html%2Bhtml.head.meta[content]:7-3
+msgctxt "blog.html+html.head.meta[content]:7-3"
 msgid "Articles by Erica Saffron, UX Designer and Researcher, on Medium."
 msgstr "Mediumで公開している記事の一覧です（英語）。"
 
-#: blog.html%2Bhtml.body.div:68-3
-msgid "Skip to main content"
-msgstr "メインコンテンツへ<wbr>スキップ"
-
-#: blog.html%2Bhtml.body.nav[aria-label]:70-3
-msgid "Main"
-msgstr "メイン"
-
-#: blog.html%2Bhtml.body.nav.div.a[aria-label]:72-7
-msgid "Erica Saffron home"
-msgstr "和久井えりかのホーム"
-
-#: blog.html%2Bhtml.body.nav.div.a.img[alt]:73-9
+#: blog.html%2Bhtml.head.meta[content]:13-3
+msgctxt "blog.html+html.head.meta[content]:13-3"
 msgid "Erica Saffron"
 msgstr "和久井えりか"
 
-#: blog.html%2Bhtml.body.nav.div.ul.li:76-9
+#: blog.html%2Bhtml.head.meta[content]:17-3
+msgctxt "blog.html+html.head.meta[content]:17-3"
+msgid "Blog | Erica Saffron"
+msgstr "ブログ | 和久井えりか"
+
+#: blog.html%2Bhtml.head.meta[content]:18-3
+msgctxt "blog.html+html.head.meta[content]:18-3"
+msgid "Articles by Erica Saffron, UX Designer and Researcher, on Medium."
+msgstr "Mediumで公開している記事の一覧です（英語）。"
+
+#: blog.html%2Bhtml.body.div:80-3
+msgid "Skip to main content"
+msgstr "メインコンテンツへ<wbr>スキップ"
+
+#: blog.html%2Bhtml.body.nav[aria-label]:82-3
+msgid "Main"
+msgstr "メイン"
+
+#: blog.html%2Bhtml.body.nav.div.a[aria-label]:84-7
+msgid "Erica Saffron home"
+msgstr "和久井えりかのホーム"
+
+#: blog.html%2Bhtml.body.nav.div.a.img[alt]:85-9
+msgctxt "blog.html+html.body.nav.div.a.img[alt]:85-9"
+msgid "Erica Saffron"
+msgstr "和久井えりか"
+
+#: blog.html%2Bhtml.body.nav.div.ul.li:88-9
 msgid "Home"
 msgstr "ホーム"
 
-#: blog.html%2Bhtml.body.nav.div.ul.li:77-9
+#: blog.html%2Bhtml.body.nav.div.ul.li:89-9
 msgid "Case studies"
 msgstr "ケーススタディ"
 
-#: blog.html%2Bhtml.body.nav.div.ul.li:78-9
+#: blog.html%2Bhtml.body.nav.div.ul.li:90-9
 msgctxt "blog.html+navLinks.li:3-2"
 msgid "Blog"
 msgstr "ブログ"
 
-#: blog.html%2Bhtml.body.nav.div.ul.li:79-9
+#: blog.html%2Bhtml.body.nav.div.ul.li:91-9
 msgid "About"
 msgstr "プロフィール"
 
-#: blog.html%2Bhtml.body.nav.div.ul.li:80-9
+#: blog.html%2Bhtml.body.nav.div.ul.li:92-9
 msgid "Contact"
 msgstr "お問い合わせ"
 
-#: blog.html%2Bhtml.body.nav.div.ul:80-47
+#: blog.html%2Bhtml.body.nav.div.ul:92-47
 msgid "日本語"
 msgstr ""
 
-#: blog.html%2Bhtml.body.nav.div.button[aria-label]:83-7
+#: blog.html%2Bhtml.body.nav.div.button[aria-label]:95-7
 msgid "Open navigation menu"
 msgstr "ナビゲーションメニューを開く"
 
-#: blog.html%2Bhtml.body.nav.div.button[data-label-close]:83-7
+#: blog.html%2Bhtml.body.nav.div.button[data-label-close]:95-7
 msgid "Close navigation menu"
 msgstr "ナビゲーションメニューを閉じる"
 
-#: blog.html%2Bhtml.body.main.section.div.h1:93-9
+#: blog.html%2Bhtml.body.main.section.div.h1:105-9
 msgctxt "blog.html+main.section.div.h1:4-6"
 msgid "Blog"
 msgstr "ブログ"
 
-#: blog.html%2Bhtml.body.main.section.div.p:94-9
+#: blog.html%2Bhtml.body.main.section.div.p:106-9
 msgid ""
 "Thoughts on UX, research, and design — cross-posted from my Medium page."
 msgstr ""
 "UX、<wbr>リサーチ、<wbr>デザインに<wbr>ついて<wbr>考えた<wbr>ことを<wbr>"
 "Mediumで<wbr>発信しています。"
 
-#: blog.html%2Bhtml.body.main.section.div.div:95-9
+#: blog.html%2Bhtml.body.main.section.div.div:107-9
 msgid "Read on Medium →"
 msgstr "Mediumで<wbr>読む →"
 
-#: blog.html%2Bhtml.body.main.section.div.p:131-9
+#: blog.html%2Bhtml.body.main.section.div.p:143-9
 msgid ""
 "Couldn't load articles right now — you can still read them directly on <a "
 "href=\"https://medium.com/@ericasaffron\" target=\"_blank\" rel=\"noopener\" "
@@ -99,34 +117,34 @@ msgstr ""
 "@ericasaffron\" target=\"_blank\" rel=\"noopener\" style=\"text-"
 "decoration:underline;\">Medium ↗</a>から<wbr>直接<wbr>お読みいただけます。"
 
-#: blog.html%2Bhtml.body.main.section.div.p:136-9
+#: blog.html%2Bhtml.body.main.section.div.p:148-9
 msgid "No articles published yet — check back soon."
 msgstr ""
 "まだ<wbr>記事は<wbr>公開されていません。<wbr>しばらくしてから<wbr>再度ご確認"
 "ください。"
 
 #. Link text on each article card. The articles themselves are in English.
-#: blog.html%2Bhtml.body.main.section.div.p:139-9
+#: blog.html%2Bhtml.body.main.section.div.p:151-9
 msgid "Read on Medium ↗"
 msgstr "Mediumで<wbr>読む ↗"
 
-#: blog.html%2Bhtml.body.main.div.div.h2:146-9
-msgid "Looking for a<br>UX designer?"
-msgstr "UXデザイナーを<br>お探しですか？"
+#: blog.html%2Bhtml.body.main.div.div.h2:158-9
+msgid "Looking for a UX designer or researcher?"
+msgstr "UXデザイナー・<wbr>リサーチャーを<br>お探しですか？"
 
-#: blog.html%2Bhtml.body.main.div.div.p:147-9
+#: blog.html%2Bhtml.body.main.div.div.p:159-9
 msgid "I'm open to freelance projects and full-time roles."
 msgstr "プロジェクトや<wbr>採用の<wbr>ご相談、<wbr>お待ちしています。"
 
-#: blog.html%2Bhtml.body.main.div.div:147-88
-msgid "Schedule a call →"
-msgstr "オンライン面談を<wbr>予約する<wbr> →"
+#: blog.html%2Bhtml.body.main.div.div:159-88
+msgid "Get in touch →"
+msgstr "お問い合わせ<wbr> →"
 
-#: blog.html%2Bhtml.body.footer.div.nav[aria-label]:156-7
+#: blog.html%2Bhtml.body.footer.div.nav[aria-label]:168-7
 msgid "Footer"
 msgstr "フッター"
 
-#: blog.html%2Bhtml.body.footer.div.nav:156-7
+#: blog.html%2Bhtml.body.footer.div.nav:168-7
 msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
@@ -136,10 +154,10 @@ msgstr ""
 "a><a href=\"blog.html\">ブログ</a><a href=\"about.html\">プロフィール</a><a "
 "href=\"contact.html\">お問い合わせ</a>"
 
-#: blog.html%2Bhtml.body.footer.div.p:163-7
-msgid "© 2026 Erica Saffron"
-msgstr "© 2026 和久井えりか"
+#: blog.html%2Bhtml.body.footer.div.p:175-7
+msgid "© 2027 Erica Saffron"
+msgstr "© 2027 和久井えりか"
 
-#: blog.html%2Bhtml.body.button[aria-label]:167-3
+#: blog.html%2Bhtml.body.button[aria-label]:179-3
 msgid "Back to top"
 msgstr "ページの先頭へ戻る"

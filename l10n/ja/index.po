@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 18:23+0100\n"
+"POT-Creation-Date: 2027-01-01 19:22+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,10 +17,12 @@ msgid "en"
 msgstr "ja"
 
 #: index.html%2Bhtml.head.title:6-3
+msgctxt "index.html+html.head.title:6-3"
 msgid "Erica Saffron | UX Designer & Researcher"
 msgstr "和久井えりか、UXデザイナー/リサーチャー"
 
 #: index.html%2Bhtml.head.meta[content]:7-3
+msgctxt "index.html+html.head.meta[content]:7-3"
 msgid ""
 "UX Designer and Researcher based in Brighton, specialising in human-centred "
 "design, interaction design, and user research."
@@ -30,59 +32,81 @@ msgstr ""
 "ヒューマンコンピューターインタラクションデザインの修士号を取得し、"
 "コンピューターサイエンスとAIのバックグラウンドを持っています。"
 
-#: index.html%2Bhtml.body.div:17-3
-msgid "Skip to main content"
-msgstr "メインコンテンツへ<wbr>スキップ"
-
-#: index.html%2Bhtml.body.nav[aria-label]:20-3
-msgid "Main"
-msgstr "メイン"
-
-#: index.html%2Bhtml.body.nav.div.a[aria-label]:22-7
-msgid "Erica Saffron home"
-msgstr "和久井えりかのホーム"
-
-#: index.html%2Bhtml.body.nav.div.a.img[alt]:23-9
+#: index.html%2Bhtml.head.meta[content]:13-3
+msgctxt "index.html+html.head.meta[content]:13-3"
 msgid "Erica Saffron"
 msgstr "和久井えりか"
 
-#: index.html%2Bhtml.body.nav.div.ul.li:26-9
+#: index.html%2Bhtml.head.meta[content]:17-3
+msgctxt "index.html+html.head.meta[content]:17-3"
+msgid "Erica Saffron | UX Designer & Researcher"
+msgstr "和久井えりか、UXデザイナー/リサーチャー"
+
+#: index.html%2Bhtml.head.meta[content]:18-3
+msgctxt "index.html+html.head.meta[content]:18-3"
+msgid ""
+"UX Designer and Researcher based in Brighton, specialising in human-centred "
+"design, interaction design, and user research."
+msgstr ""
+"ブライトンを拠点に活動するUXデザイナー/リサーチャーです。City St George's, "
+"University of London（ロンドン大学シティ・セントジョージズ校）で"
+"ヒューマンコンピューターインタラクションデザインの修士号を取得し、"
+"コンピューターサイエンスとAIのバックグラウンドを持っています。"
+
+#: index.html%2Bhtml.body.div:29-3
+msgid "Skip to main content"
+msgstr "メインコンテンツへ<wbr>スキップ"
+
+#: index.html%2Bhtml.body.nav[aria-label]:32-3
+msgid "Main"
+msgstr "メイン"
+
+#: index.html%2Bhtml.body.nav.div.a[aria-label]:34-7
+msgid "Erica Saffron home"
+msgstr "和久井えりかのホーム"
+
+#: index.html%2Bhtml.body.nav.div.a.img[alt]:35-9
+msgctxt "index.html+html.body.nav.div.a.img[alt]:35-9"
+msgid "Erica Saffron"
+msgstr "和久井えりか"
+
+#: index.html%2Bhtml.body.nav.div.ul.li:38-9
 msgid "Home"
 msgstr "ホーム"
 
-#: index.html%2Bhtml.body.nav.div.ul.li:27-9
+#: index.html%2Bhtml.body.nav.div.ul.li:39-9
 msgid "Case studies"
 msgstr "ケーススタディ"
 
-#: index.html%2Bhtml.body.nav.div.ul.li:28-9
+#: index.html%2Bhtml.body.nav.div.ul.li:40-9
 msgid "Blog"
 msgstr "ブログ"
 
-#: index.html%2Bhtml.body.nav.div.ul.li:29-9
+#: index.html%2Bhtml.body.nav.div.ul.li:41-9
 msgid "About"
 msgstr "プロフィール"
 
-#: index.html%2Bhtml.body.nav.div.ul.li:30-9
+#: index.html%2Bhtml.body.nav.div.ul.li:42-9
 msgid "Contact"
 msgstr "お問い合わせ"
 
-#: index.html%2Bhtml.body.nav.div.ul:30-47
+#: index.html%2Bhtml.body.nav.div.ul:42-47
 msgid "日本語"
 msgstr ""
 
-#: index.html%2Bhtml.body.nav.div.button[aria-label]:33-7
+#: index.html%2Bhtml.body.nav.div.button[aria-label]:45-7
 msgid "Open navigation menu"
 msgstr "ナビゲーションメニューを開く"
 
-#: index.html%2Bhtml.body.nav.div.button[data-label-close]:33-7
+#: index.html%2Bhtml.body.nav.div.button[data-label-close]:45-7
 msgid "Close navigation menu"
 msgstr "ナビゲーションメニューを閉じる"
 
-#: index.html%2Bhtml.body.main.section.div.p:44-9
+#: index.html%2Bhtml.body.main.section.div.p:56-9
 msgid "UX Designer & Researcher"
 msgstr "UXデザイナー/リサーチャー"
 
-#: index.html%2Bhtml.body.main.section.div.h1:45-9
+#: index.html%2Bhtml.body.main.section.div.h1:57-9
 msgid ""
 "<span class=\"home-hero__name\">Erica Saffron</span> <span class=\"home-"
 "hero__tagline\">Crafting<br><em>intuitive</em><br>experiences.</span>"
@@ -91,7 +115,7 @@ msgstr ""
 "hero__tagline\"><em>迷わず<wbr>使える<wbr></em><br>体験を<wbr><br>つくる。</"
 "span>"
 
-#: index.html%2Bhtml.body.main.section.div.p:49-9
+#: index.html%2Bhtml.body.main.section.div.p:61-9
 msgid ""
 "I combine my games industry experience in creating enjoyable products with a "
 "user-centred approach from Human-Computer Interaction Design, giving each "
@@ -103,11 +127,11 @@ msgstr ""
 "プロジェクトに</span><wbr><span class=\"jp-keep\">じっくり<wbr>向き合い"
 "、<wbr>使う<wbr>人の<wbr>心に<wbr>残る<wbr>体験を<wbr>つくります。</span>"
 
-#: index.html%2Bhtml.body.main.section.div.div:50-9
+#: index.html%2Bhtml.body.main.section.div.div:62-9
 msgid "View my work →"
 msgstr "作品を<wbr>見る<wbr> →"
 
-#: index.html%2Bhtml.body.main.section.div.div:53-9
+#: index.html%2Bhtml.body.main.section.div.div:65-9
 msgid ""
 "<a href=\"https://www.linkedin.com/in/erica-saffron\" target=\"_blank\" "
 "rel=\"noopener\">LinkedIn<span class=\"visually-hidden\"> (opens in new tab)"
@@ -126,7 +150,7 @@ msgstr ""
 "rel=\"noopener\">GitHub <wbr><span class=\"visually-hidden\">（新しい<wbr>"
 "タブで<wbr>開きます）</span></a>"
 
-#: index.html%2Bhtml.body.main.div.div:63-7
+#: index.html%2Bhtml.body.main.div.div:75-7
 msgid ""
 "<span class=\"dot\">User Research</span> <span class=\"dot\">Interaction "
 "Design</span> <span class=\"dot\">Information Architecture</span> <span "
@@ -141,21 +165,21 @@ msgstr ""
 "<span class=\"dot\">ユーザビリティテスト</span> <span class=\"dot\">"
 "プレイテスト</span>"
 
-#: index.html%2Bhtml.body.main.section.div.div:78-9
+#: index.html%2Bhtml.body.main.section.div.div:90-9
 msgid "Selected Works"
 msgstr "主な<wbr>作品"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:85-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:97-15
 msgctxt "index.html+main.section.div.div.a.div.img:46-12[alt]"
 msgid "Pusheen's Place"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:88-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:100-15
 msgctxt "index.html+main.section.div.div.a.div.div:49-12"
 msgid "Professional"
 msgstr "実務プロジェクト"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:89-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:101-15
 msgid ""
 "<span class=\"tag\">UX Design</span> <span class=\"tag\">UX Research</span> "
 "<span class=\"tag\">Playtesting</span>"
@@ -163,12 +187,12 @@ msgstr ""
 "<span class=\"tag\">UXデザイン</span> <span class=\"tag\">UXリサーチ</span> "
 "<span class=\"tag\">プレイテスト</span>"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:94-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:106-15
 msgctxt "index.html+main.section.div.div.a.div.div:55-12"
 msgid "Pusheen's Place"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.p:95-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:107-15
 msgid ""
 "A cosy Apple Arcade game where players collect over 100 Pusheens, decorate "
 "rooms and play puzzle minigames. I worked on its UX design."
@@ -176,7 +200,7 @@ msgstr ""
 "100匹以上の<wbr>プシーンを<wbr>集め、<wbr>お部屋の<wbr>デコレーションや<wbr>"
 "パズルミニゲームを<wbr>楽しむ<wbr>Apple Arcadeの<wbr>癒し系ゲーム。"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.p:96-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:108-15
 msgid ""
 "<span class=\"project-card__role-label\">My role:</span> Sole UX designer in "
 "early development: wireframes, flowcharts and internal playtests."
@@ -185,31 +209,31 @@ msgstr ""
 "唯一の<wbr>UXデザイナーとして、<wbr>ワイヤーフレームや<wbr>フローチャート"
 "の<wbr>作成、<wbr>社内プレイテストを<wbr>実施。"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:97-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:109-15
 msgctxt "index.html+main.section.div.div.a.div.div:58-12"
 msgid "View project ↗"
 msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:104-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:116-15
 msgctxt "index.html+main.section.div.div.a.div.img:65-12[alt]"
 msgid "FIFA Heroes"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:107-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:119-15
 msgctxt "index.html+main.section.div.div.a.div.div:68-12"
 msgid "Professional"
 msgstr "実務プロジェクト"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:108-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:120-15
 msgid "UI/UX"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:111-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:123-15
 msgctxt "index.html+main.section.div.div.a.div.div:72-12"
 msgid "FIFA Heroes"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.p:112-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:124-15
 msgid ""
 "UI/UX design for FIFA Heroes, the officially licensed FIFA 5v5 mobile "
 "football game."
@@ -217,7 +241,7 @@ msgstr ""
 "FIFA公式ライセンスを<wbr>取得した<wbr>5対5の<wbr>モバイルサッカーゲーム『FIFA"
 " Heroes』の<wbr>UI/UXデザイン。"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.p:113-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:125-15
 msgid ""
 "<span class=\"project-card__role-label\">My role:</span> Screen layouts, "
 "player profiles and usability improvements."
@@ -225,41 +249,43 @@ msgstr ""
 "<span class=\"project-card__role-label\">担当：</span>画面レイアウト、<wbr>"
 "プレイヤープロフィール、<wbr>ユーザビリティの<wbr>改善。"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:114-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:126-15
 msgctxt "index.html+main.section.div.div.a.div.div:75-12"
 msgid "View project ↗"
 msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
-#: index.html%2Bhtml.body.main.section.div.div.article.div.img[alt]:121-15
+#: index.html%2Bhtml.body.main.section.div.div.article.div.img[alt]:133-15
 msgctxt "index.html+main.section.div.div.article.div.img:82-12[alt]"
 msgid "Warped Kart Racers for Apple Vision Pro"
 msgstr "Warped Kart Racers（Apple Vision Pro版）"
 
-#: index.html%2Bhtml.body.main.section.div.div.article.div.div:124-15
+#: index.html%2Bhtml.body.main.section.div.div.article.div.div:136-15
 msgctxt "index.html+main.section.div.div.article.div.div:85-12"
 msgid "Professional"
 msgstr "実務プロジェクト"
 
-#: index.html%2Bhtml.body.main.section.div.div.article.div.div:125-15
+#: index.html%2Bhtml.body.main.section.div.div.article.div.div:137-15
 msgid ""
-"<span class=\"tag\">UI/UX</span> <span class=\"tag\">Mixed Reality</span>"
+"<span class=\"tag\">UI/UX</span> <span class=\"tag\">Mixed Reality</span> "
+"<span class=\"tag\">UX Research</span> <span class=\"tag\">Playtesting</span>"
 msgstr ""
 "<span class=\"tag\">UI/UX</span> <span class=\"tag\">ミックスドリアリティ</"
-"span>"
+"span> <span class=\"tag\">UXリサーチ</span> <span class=\"tag\">"
+"プレイテスト</span>"
 
-#: index.html%2Bhtml.body.main.section.div.div.article.div.div:129-15
-msgctxt "index.html+main.section.div.div.article.div.div:90-12"
+#: index.html%2Bhtml.body.main.section.div.div.article.div.div:143-15
+msgctxt "index.html+main.section.div.div.article.div.div:92-12"
 msgid "Warped Kart Racers for Apple Vision Pro"
 msgstr "Warped Kart Racers（Apple Vision Pro版）"
 
-#: index.html%2Bhtml.body.main.section.div.div.article.div.p:130-15
+#: index.html%2Bhtml.body.main.section.div.div.article.div.p:144-15
 msgid ""
 "UI/UX design for one of the first kart racing games on Apple Vision Pro."
 msgstr ""
 "Apple Vision Proの<wbr>発売当初に<wbr>登場した<wbr>カートレースゲームの<wbr>"
 "UI/UXデザイン。"
 
-#: index.html%2Bhtml.body.main.section.div.div.article.div.p:131-15
+#: index.html%2Bhtml.body.main.section.div.div.article.div.p:145-15
 msgid ""
 "<span class=\"project-card__role-label\">My role:</span> Custom spatial "
 "controls, front-end screens, HUD and FTUE tooltips."
@@ -269,7 +295,7 @@ msgstr ""
 "ヘッドアップディスプレイ）、<wbr>FTUE（初回プレイ時の<wbr>ガイド）の<wbr>"
 "ツールチップ。"
 
-#: index.html%2Bhtml.body.main.section.div.div.article.div.div:132-15
+#: index.html%2Bhtml.body.main.section.div.div.article.div.div:146-15
 msgid ""
 "<a href=\"warped-kart-racers.html\" class=\"project-card__arrow project-"
 "card__main\">View case study<span class=\"visually-hidden\">: Warped Kart "
@@ -288,28 +314,28 @@ msgstr ""
 "hidden\">：Livelyの<wbr>ウェブサイトの<wbr>記事<wbr>（新しい<wbr>タブで<wbr>"
 "開きます）<wbr></span> ↗</a>"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:139-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:153-15
 msgid "Warped Kart Racers for iOS"
 msgstr "Warped Kart Racers（iOS版）"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:142-15
-msgctxt "index.html+main.section.div.div.a.div.div:103-12"
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:156-15
+msgctxt "index.html+main.section.div.div.a.div.div:105-12"
 msgid "Professional"
 msgstr "実務プロジェクト"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:143-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:157-15
 msgid "<span class=\"tag\">UI/UX</span> <span class=\"tag\">iOS</span>"
 msgstr "<span class=\"tag\">UI/UX</span> <span class=\"tag\">iOS</span>"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:147-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:161-15
 msgid "Warped Kart Racers"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.p:148-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:162-15
 msgid "UI/UX design for the iOS kart racing game from Electric Square."
 msgstr "Electric Square社開発の<wbr>iOS向けカートレースゲームの<wbr>UI/UXデザイン。"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.p:149-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:163-15
 msgid ""
 "<span class=\"project-card__role-label\">My role:</span> Live-ops UX flows "
 "and screen layouts for Arcade and League, plus onboarding improvements and "
@@ -320,40 +346,40 @@ msgstr ""
 "オンボーディングの<wbr>改善と<wbr>FTUE（初回プレイ時の<wbr>ガイド）の<wbr>"
 "ツールチップ。"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:150-15
-msgctxt "index.html+main.section.div.div.a.div.div:111-12"
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:164-15
+msgctxt "index.html+main.section.div.div.a.div.div:113-12"
 msgid "View project ↗"
 msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:157-15
-msgctxt "index.html+main.section.div.div.a.div.img:118-12[alt]"
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:171-15
+msgctxt "index.html+main.section.div.div.a.div.img:120-12[alt]"
 msgid "Need for Speed Unbound"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:160-15
-msgctxt "index.html+main.section.div.div.a.div.div:121-12"
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:174-15
+msgctxt "index.html+main.section.div.div.a.div.div:123-12"
 msgid "Professional"
 msgstr "実務プロジェクト"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:161-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:175-15
 msgid ""
 "<span class=\"tag\">UI/UX</span> <span class=\"tag\">Vector Graphics</span>"
 msgstr ""
 "<span class=\"tag\">UI/UX</span> <span class=\"tag\">ベクターグラフィック</"
 "span>"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:165-15
-msgctxt "index.html+main.section.div.div.a.div.div:126-12"
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:179-15
+msgctxt "index.html+main.section.div.div.a.div.div:128-12"
 msgid "Need for Speed Unbound"
 msgstr ""
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.p:166-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:180-15
 msgid "UI/UX and vector graphics for EA's flagship racing franchise."
 msgstr ""
 "EAの<wbr>看板レーシングゲームシリーズの<wbr>UI/UXデザインと<wbr>"
 "グラフィックデザイン。"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.p:167-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:181-15
 msgid ""
 "<span class=\"project-card__role-label\">My role:</span> Designed in-game "
 "customisation icons, and helped refine screens in-engine."
@@ -361,24 +387,24 @@ msgstr ""
 "<span class=\"project-card__role-label\">担当：</span>ゲーム内の<wbr>"
 "カスタマイズ用アイコンの<wbr>デザインと、<wbr>エンジン上での<wbr>画面調整。"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:168-15
-msgctxt "index.html+main.section.div.div.a.div.div:129-12"
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:182-15
+msgctxt "index.html+main.section.div.div.a.div.div:131-12"
 msgid "View project ↗"
 msgstr "プロジェクトを<wbr>見る<wbr> ↗"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:176-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:190-15
 msgid ""
 "The Kindness Box — an iridescent vending machine installation at King's Cross"
 msgstr ""
 "The Kindness Box ― キングス・クロス駅に設置された、虹色に輝く自動販売機の"
 "インスタレーション"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:179-15
-msgctxt "index.html+main.section.div.div.a.div.div:140-12"
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:193-15
+msgctxt "index.html+main.section.div.div.a.div.div:142-12"
 msgid "MSc project"
 msgstr "大学院プロジェクト"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:180-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:194-15
 msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Interaction "
 "Design</span>"
@@ -386,11 +412,11 @@ msgstr ""
 "<span class=\"tag\">UXリサーチ</span> <span class=\"tag\">"
 "インタラクションデザイン</span>"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:184-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:198-15
 msgid "The Kindness Box"
 msgstr "親切ボックス"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.p:185-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:199-15
 msgid ""
 "Designing an interactive vending machine to promote acts of kindness at "
 "King's Cross Station."
@@ -398,21 +424,21 @@ msgstr ""
 "キングス・クロス駅で<wbr>親切な<wbr>行動を<wbr>促す、<wbr>インタラクティブ"
 "な<wbr>自動販売機の<wbr>デザイン。"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:186-15
-msgctxt "index.html+main.section.div.div.a.div.div:147-12"
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:200-15
+msgctxt "index.html+main.section.div.div.a.div.div:149-12"
 msgid "View case study →"
 msgstr "ケーススタディを<wbr>見る<wbr> →"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:193-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:207-15
 msgid "Information Architecture sitemap for a skincare website"
 msgstr "スキンケアウェブサイトの情報アーキテクチャサイトマップ"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:196-15
-msgctxt "index.html+main.section.div.div.a.div.div:157-12"
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:210-15
+msgctxt "index.html+main.section.div.div.a.div.div:159-12"
 msgid "MSc project"
 msgstr "大学院プロジェクト"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:197-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:211-15
 msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Information "
 "Architecture</span>"
@@ -420,11 +446,11 @@ msgstr ""
 "<span class=\"tag\">UXリサーチ</span> <span class=\"tag\">情報"
 "アーキテクチャ</span>"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:201-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:215-15
 msgid "Skincare Website Architecture"
 msgstr "スキンケアウェブサイトの<wbr>アーキテクチャ"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.p:202-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:216-15
 msgid ""
 "Full IA project — domain model, card sorting, sitemap, and wireframes for a "
 "skincare platform."
@@ -433,21 +459,21 @@ msgstr ""
 "設計 ― ドメインモデル、<wbr>カードソーティング、<wbr>サイトマップ、<wbr>"
 "ワイヤーフレームの<wbr>作成。"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:203-15
-msgctxt "index.html+main.section.div.div.a.div.div:164-12"
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:217-15
+msgctxt "index.html+main.section.div.div.a.div.div:166-12"
 msgid "View case study →"
 msgstr "ケーススタディを<wbr>見る<wbr> →"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:210-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:224-15
 msgid "Lego Serious Play workshop at Spitalfields City Farm"
 msgstr "スピタルフィールズ・シティファームでのLego Serious Playワークショップ"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:213-15
-msgctxt "index.html+main.section.div.div.a.div.div:174-12"
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:227-15
+msgctxt "index.html+main.section.div.div.a.div.div:176-12"
 msgid "MSc project"
 msgstr "大学院プロジェクト"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:214-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:228-15
 msgid ""
 "<span class=\"tag\">UX Research</span> <span class=\"tag\">Participatory "
 "Design</span>"
@@ -455,11 +481,11 @@ msgstr ""
 "<span class=\"tag\">UXリサーチ</span> <span class=\"tag\">参加型デザイン</"
 "span>"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:218-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:232-15
 msgid "Magical Farm Workshop"
 msgstr "マジカルファーム・ワークショップ"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.p:219-15
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:233-15
 msgid ""
 "Community co-design at Spitalfields City Farm using Lego Serious Play to "
 "surface insights."
@@ -467,21 +493,56 @@ msgstr ""
 "スピタルフィールズ・シティファームで、<wbr>Lego Serious Playを<wbr>活用し"
 "て<wbr>インサイトを<wbr>引き出す、<wbr>コミュニティとの<wbr>コ・デザイン。"
 
-#: index.html%2Bhtml.body.main.section.div.div.a.div.div:220-15
-msgctxt "index.html+main.section.div.div.a.div.div:181-12"
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:234-15
+msgctxt "index.html+main.section.div.div.a.div.div:183-12"
 msgid "View case study →"
 msgstr "ケーススタディを<wbr>見る<wbr> →"
 
-#: index.html%2Bhtml.body.main.section.div.div:226-9
+#: index.html%2Bhtml.body.main.section.div.div.a.div.img[alt]:240-15
+msgid "This site's homepage in English and Japanese side by side"
+msgstr "このサイトのトップページ。英語版と日本語版を並べたもの"
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:243-15
+msgid "Personal project"
+msgstr "個人プロジェクト"
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:244-15
+msgid ""
+"<span class=\"tag\">Localisation</span> <span class=\"tag\">Japanese "
+"Translation</span> <span class=\"tag\">MTPE</span>"
+msgstr ""
+"<span class=\"tag\">ローカライズ</span> <span class=\"tag\">日本語翻訳</"
+"span> <span class=\"tag\">MTPE</span>"
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:249-15
+msgid "Portfolio Website Localisation"
+msgstr "ポートフォリオサイトの<wbr>日本語ローカライズ"
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.p:250-15
+msgid ""
+"Localising this portfolio into Japanese, from a translation pipeline and "
+"glossary to post-edited machine translation and design changes for Japanese "
+"readers."
+msgstr ""
+"翻訳の<wbr>仕組みと<wbr>用語集づくりから、<wbr>機械翻訳の<wbr>"
+"ポストエディット、<wbr>日本語向けの<wbr>デザイン調整までを<wbr>カバーした"
+"、<wbr>この<wbr>ポートフォリオサイトの<wbr>日本語ローカライズ。"
+
+#: index.html%2Bhtml.body.main.section.div.div.a.div.div:251-15
+msgctxt "index.html+main.section.div.div.a.div.div:200-12"
+msgid "View case study →"
+msgstr "ケーススタディを<wbr>見る<wbr> →"
+
+#: index.html%2Bhtml.body.main.section.div.div:257-9
 msgid "View all work →"
 msgstr "すべての<wbr>作品を<wbr>見る<wbr> →"
 
-#: index.html%2Bhtml.body.main.section.div.div.div.img[alt]:237-13
-msgctxt "index.html+main.section.div.div.div.img:198-10[alt]"
+#: index.html%2Bhtml.body.main.section.div.div.div.img[alt]:268-13
+msgctxt "index.html+main.section.div.div.div.img:217-10[alt]"
 msgid "Erica Saffron"
 msgstr "和久井えりか"
 
-#: index.html%2Bhtml.body.main.section.div.div.div.p:240-13
+#: index.html%2Bhtml.body.main.section.div.div.div.p:271-13
 msgid ""
 "I'm a UX Designer and Researcher based in Brighton, with a background in the "
 "gaming industry and a Master's in Human-Computer Interaction Design. For me, "
@@ -494,19 +555,19 @@ msgstr ""
 "つこと。<wbr>リサーチを<wbr>もとに、<wbr>ユーザーに<wbr>寄り添った<wbr>体験"
 "を<wbr>つくっています。"
 
-#: index.html%2Bhtml.body.main.section.div.div.div:240-360
+#: index.html%2Bhtml.body.main.section.div.div.div:271-360
 msgid "More about me →"
 msgstr "プロフィールを<wbr>詳しく<wbr>見る<wbr> →"
 
-#: index.html%2Bhtml.body.main.section.div.div:250-9
+#: index.html%2Bhtml.body.main.section.div.div:281-9
 msgid "What I do"
 msgstr "専門領域"
 
-#: index.html%2Bhtml.body.main.section.div.div.div.div:257-13
+#: index.html%2Bhtml.body.main.section.div.div.div.div:288-13
 msgid "UX Design"
 msgstr "UXデザイン"
 
-#: index.html%2Bhtml.body.main.section.div.div.div.div:258-13
+#: index.html%2Bhtml.body.main.section.div.div.div.div:289-13
 msgid ""
 "Wireframes, prototypes, and interaction flows that are intuitive and "
 "enjoyable to use."
@@ -515,11 +576,11 @@ msgstr ""
 "ワイヤーフレームや<wbr>プロトタイプ、<wbr>インタラクションフローを<wbr>設計し"
 "ます。"
 
-#: index.html%2Bhtml.body.main.section.div.div.div.div:269-13
+#: index.html%2Bhtml.body.main.section.div.div.div.div:300-13
 msgid "UI Design"
 msgstr "UIデザイン"
 
-#: index.html%2Bhtml.body.main.section.div.div.div.div:270-13
+#: index.html%2Bhtml.body.main.section.div.div.div.div:301-13
 msgid ""
 "High-fidelity interfaces and design systems for web, mobile, and mixed "
 "reality platforms."
@@ -527,11 +588,11 @@ msgstr ""
 "ウェブ、<wbr>モバイル、<wbr>MR<wbr>（複合現実）<wbr>向けに、<wbr>完成度"
 "の<wbr>高い<wbr>画面と<wbr>デザインシステムを<wbr>つくります。"
 
-#: index.html%2Bhtml.body.main.section.div.div.div.div:279-13
+#: index.html%2Bhtml.body.main.section.div.div.div.div:310-13
 msgid "User Research"
 msgstr "ユーザーリサーチ"
 
-#: index.html%2Bhtml.body.main.section.div.div.div.div:280-13
+#: index.html%2Bhtml.body.main.section.div.div.div.div:311-13
 msgid ""
 "Interviews, card sorting, usability testing, and field observations to "
 "ground design in real needs."
@@ -540,11 +601,11 @@ msgstr ""
 "フィールド観察を<wbr>通じて、<wbr>使う<wbr>人の<wbr>本当の<wbr>ニーズを<wbr>"
 "捉え、<wbr>そこから<wbr>得た<wbr>インサイトを<wbr>デザインに<wbr>活かします。"
 
-#: index.html%2Bhtml.body.main.section.div.div.div.div:290-13
+#: index.html%2Bhtml.body.main.section.div.div.div.div:321-13
 msgid "Information Architecture"
 msgstr "情報アーキテクチャ"
 
-#: index.html%2Bhtml.body.main.section.div.div.div.div:291-13
+#: index.html%2Bhtml.body.main.section.div.div.div.div:322-13
 msgid ""
 "Sitemaps, navigation systems, and content structures that help users find "
 "what they need."
@@ -552,22 +613,22 @@ msgstr ""
 "使う<wbr>人が<wbr>必要な<wbr>情報に<wbr>すぐた<wbr>どり着けるよう、<wbr>"
 "サイトマップや<wbr>ナビゲーション、<wbr>コンテンツ構造を<wbr>設計します。"
 
-#: index.html%2Bhtml.body.main.section.div.div.div.div:298-13
+#: index.html%2Bhtml.body.main.section.div.div.div.div:329-13
 msgid "Web Accessibility Audit"
 msgstr "ウェブアクセシビリティ診断"
 
-#: index.html%2Bhtml.body.main.section.div.div.div.div:299-13
+#: index.html%2Bhtml.body.main.section.div.div.div.div:330-13
 msgid ""
 "Comprehensive audits to ensure digital products are accessible to all users."
 msgstr ""
 "誰もが<wbr>使いやすい<wbr>デジタルプロダクトを<wbr>目指して、<wbr>"
 "アクセシビリティを<wbr>総合的に<wbr>チェックします。"
 
-#: index.html%2Bhtml.body.main.section.div.div.div.div:308-13
+#: index.html%2Bhtml.body.main.section.div.div.div.div:339-13
 msgid "Web Design"
 msgstr "ウェブデザイン"
 
-#: index.html%2Bhtml.body.main.section.div.div.div.div:309-13
+#: index.html%2Bhtml.body.main.section.div.div.div.div:340-13
 msgid ""
 "Responsive and visually appealing websites designed to provide an excellent "
 "user experience."
@@ -575,23 +636,23 @@ msgstr ""
 "スマートフォンから<wbr>パソコンまで、<wbr>どの<wbr>画面でも<wbr>見やすく"
 "、<wbr>使い心地の<wbr>よい<wbr>ウェブサイトを<wbr>制作します。"
 
-#: index.html%2Bhtml.body.main.div.div.h2:318-9
-msgid "Looking for a<br>UX designer?"
-msgstr "UXデザイナーを<br>お探しですか？"
+#: index.html%2Bhtml.body.main.div.div.h2:349-9
+msgid "Looking for a UX designer or researcher?"
+msgstr "UXデザイナー・<wbr>リサーチャーを<br>お探しですか？"
 
-#: index.html%2Bhtml.body.main.div.div.p:319-9
+#: index.html%2Bhtml.body.main.div.div.p:350-9
 msgid "I'm open to freelance projects and full-time roles."
 msgstr "プロジェクトや<wbr>採用の<wbr>ご相談、<wbr>お待ちしています。"
 
-#: index.html%2Bhtml.body.main.div.div:319-88
-msgid "Schedule a call →"
-msgstr "オンライン面談を<wbr>予約する<wbr> →"
+#: index.html%2Bhtml.body.main.div.div:350-88
+msgid "Get in touch →"
+msgstr "お問い合わせ<wbr> →"
 
-#: index.html%2Bhtml.body.footer.div.nav[aria-label]:328-7
+#: index.html%2Bhtml.body.footer.div.nav[aria-label]:359-7
 msgid "Footer"
 msgstr "フッター"
 
-#: index.html%2Bhtml.body.footer.div.nav:328-7
+#: index.html%2Bhtml.body.footer.div.nav:359-7
 msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
@@ -601,13 +662,37 @@ msgstr ""
 "a><a href=\"blog.html\">ブログ</a><a href=\"about.html\">プロフィール</a><a "
 "href=\"contact.html\">お問い合わせ</a>"
 
-#: index.html%2Bhtml.body.footer.div.p:335-7
-msgid "© 2026 Erica Saffron"
-msgstr "© 2026 和久井えりか"
+#: index.html%2Bhtml.body.footer.div.p:366-7
+msgid "© 2027 Erica Saffron"
+msgstr "© 2027 和久井えりか"
 
-#: index.html%2Bhtml.body.button[aria-label]:339-3
+#: index.html%2Bhtml.body.button[aria-label]:370-3
 msgid "Back to top"
 msgstr "ページの先頭へ戻る"
+
+#~ msgctxt "index.html+main.section.div.div.article.div.div:90-12"
+#~ msgid "Warped Kart Racers for Apple Vision Pro"
+#~ msgstr "Warped Kart Racers（Apple Vision Pro版）"
+
+#~ msgctxt "index.html+main.section.div.div.a.div.div:111-12"
+#~ msgid "View project ↗"
+#~ msgstr "プロジェクトを<wbr>見る<wbr> ↗"
+
+#~ msgctxt "index.html+main.section.div.div.a.div.div:129-12"
+#~ msgid "View project ↗"
+#~ msgstr "プロジェクトを<wbr>見る<wbr> ↗"
+
+#~ msgctxt "index.html+main.section.div.div.a.div.div:164-12"
+#~ msgid "View case study →"
+#~ msgstr "ケーススタディを<wbr>見る<wbr> →"
+
+#~ msgctxt "index.html+main.section.div.div.a.div.div:181-12"
+#~ msgid "View case study →"
+#~ msgstr "ケーススタディを<wbr>見る<wbr> →"
+
+#~ msgctxt "index.html+main.section.div.div.div.img:198-10[alt]"
+#~ msgid "Erica Saffron"
+#~ msgstr "和久井えりか"
 
 #~ msgctxt "index.html+main.section.div.div.a.div.div:73-12"
 #~ msgid "View project ↗"

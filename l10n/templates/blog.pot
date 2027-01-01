@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 18:23+0100\n"
+"POT-Creation-Date: 2027-01-01 19:22+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,119 +17,137 @@ msgid "en"
 msgstr ""
 
 #: blog.html%2Bhtml.head.title:6-3
+msgctxt "blog.html+html.head.title:6-3"
 msgid "Blog | Erica Saffron"
 msgstr ""
 
 #: blog.html%2Bhtml.head.meta[content]:7-3
+msgctxt "blog.html+html.head.meta[content]:7-3"
 msgid "Articles by Erica Saffron, UX Designer and Researcher, on Medium."
 msgstr ""
 
-#: blog.html%2Bhtml.body.div:68-3
-msgid "Skip to main content"
-msgstr ""
-
-#: blog.html%2Bhtml.body.nav[aria-label]:70-3
-msgid "Main"
-msgstr ""
-
-#: blog.html%2Bhtml.body.nav.div.a[aria-label]:72-7
-msgid "Erica Saffron home"
-msgstr ""
-
-#: blog.html%2Bhtml.body.nav.div.a.img[alt]:73-9
+#: blog.html%2Bhtml.head.meta[content]:13-3
+msgctxt "blog.html+html.head.meta[content]:13-3"
 msgid "Erica Saffron"
 msgstr ""
 
-#: blog.html%2Bhtml.body.nav.div.ul.li:76-9
+#: blog.html%2Bhtml.head.meta[content]:17-3
+msgctxt "blog.html+html.head.meta[content]:17-3"
+msgid "Blog | Erica Saffron"
+msgstr ""
+
+#: blog.html%2Bhtml.head.meta[content]:18-3
+msgctxt "blog.html+html.head.meta[content]:18-3"
+msgid "Articles by Erica Saffron, UX Designer and Researcher, on Medium."
+msgstr ""
+
+#: blog.html%2Bhtml.body.div:80-3
+msgid "Skip to main content"
+msgstr ""
+
+#: blog.html%2Bhtml.body.nav[aria-label]:82-3
+msgid "Main"
+msgstr ""
+
+#: blog.html%2Bhtml.body.nav.div.a[aria-label]:84-7
+msgid "Erica Saffron home"
+msgstr ""
+
+#: blog.html%2Bhtml.body.nav.div.a.img[alt]:85-9
+msgctxt "blog.html+html.body.nav.div.a.img[alt]:85-9"
+msgid "Erica Saffron"
+msgstr ""
+
+#: blog.html%2Bhtml.body.nav.div.ul.li:88-9
 msgid "Home"
 msgstr ""
 
-#: blog.html%2Bhtml.body.nav.div.ul.li:77-9
+#: blog.html%2Bhtml.body.nav.div.ul.li:89-9
 msgid "Case studies"
 msgstr ""
 
-#: blog.html%2Bhtml.body.nav.div.ul.li:78-9
+#: blog.html%2Bhtml.body.nav.div.ul.li:90-9
 msgctxt "blog.html+navLinks.li:3-2"
 msgid "Blog"
 msgstr ""
 
-#: blog.html%2Bhtml.body.nav.div.ul.li:79-9
+#: blog.html%2Bhtml.body.nav.div.ul.li:91-9
 msgid "About"
 msgstr ""
 
-#: blog.html%2Bhtml.body.nav.div.ul.li:80-9
+#: blog.html%2Bhtml.body.nav.div.ul.li:92-9
 msgid "Contact"
 msgstr ""
 
-#: blog.html%2Bhtml.body.nav.div.ul:80-47
+#: blog.html%2Bhtml.body.nav.div.ul:92-47
 msgid "日本語"
 msgstr ""
 
-#: blog.html%2Bhtml.body.nav.div.button[aria-label]:83-7
+#: blog.html%2Bhtml.body.nav.div.button[aria-label]:95-7
 msgid "Open navigation menu"
 msgstr ""
 
-#: blog.html%2Bhtml.body.nav.div.button[data-label-close]:83-7
+#: blog.html%2Bhtml.body.nav.div.button[data-label-close]:95-7
 msgid "Close navigation menu"
 msgstr ""
 
-#: blog.html%2Bhtml.body.main.section.div.h1:93-9
+#: blog.html%2Bhtml.body.main.section.div.h1:105-9
 msgctxt "blog.html+main.section.div.h1:4-6"
 msgid "Blog"
 msgstr ""
 
-#: blog.html%2Bhtml.body.main.section.div.p:94-9
+#: blog.html%2Bhtml.body.main.section.div.p:106-9
 msgid ""
 "Thoughts on UX, research, and design — cross-posted from my Medium page."
 msgstr ""
 
-#: blog.html%2Bhtml.body.main.section.div.div:95-9
+#: blog.html%2Bhtml.body.main.section.div.div:107-9
 msgid "Read on Medium →"
 msgstr ""
 
-#: blog.html%2Bhtml.body.main.section.div.p:131-9
+#: blog.html%2Bhtml.body.main.section.div.p:143-9
 msgid ""
 "Couldn't load articles right now — you can still read them directly on <a "
 "href=\"https://medium.com/@ericasaffron\" target=\"_blank\" rel=\"noopener\" "
 "style=\"text-decoration:underline;\">Medium ↗</a>."
 msgstr ""
 
-#: blog.html%2Bhtml.body.main.section.div.p:136-9
+#: blog.html%2Bhtml.body.main.section.div.p:148-9
 msgid "No articles published yet — check back soon."
 msgstr ""
 
 #. Link text on each article card. The articles themselves are in English.
-#: blog.html%2Bhtml.body.main.section.div.p:139-9
+#: blog.html%2Bhtml.body.main.section.div.p:151-9
 msgid "Read on Medium ↗"
 msgstr ""
 
-#: blog.html%2Bhtml.body.main.div.div.h2:146-9
-msgid "Looking for a<br>UX designer?"
+#: blog.html%2Bhtml.body.main.div.div.h2:158-9
+msgid "Looking for a UX designer or researcher?"
 msgstr ""
 
-#: blog.html%2Bhtml.body.main.div.div.p:147-9
+#: blog.html%2Bhtml.body.main.div.div.p:159-9
 msgid "I'm open to freelance projects and full-time roles."
 msgstr ""
 
-#: blog.html%2Bhtml.body.main.div.div:147-88
-msgid "Schedule a call →"
+#: blog.html%2Bhtml.body.main.div.div:159-88
+msgid "Get in touch →"
 msgstr ""
 
-#: blog.html%2Bhtml.body.footer.div.nav[aria-label]:156-7
+#: blog.html%2Bhtml.body.footer.div.nav[aria-label]:168-7
 msgid "Footer"
 msgstr ""
 
-#: blog.html%2Bhtml.body.footer.div.nav:156-7
+#: blog.html%2Bhtml.body.footer.div.nav:168-7
 msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
 "href=\"contact.html\">Contact</a>"
 msgstr ""
 
-#: blog.html%2Bhtml.body.footer.div.p:163-7
-msgid "© 2026 Erica Saffron"
+#: blog.html%2Bhtml.body.footer.div.p:175-7
+msgid "© 2027 Erica Saffron"
 msgstr ""
 
-#: blog.html%2Bhtml.body.button[aria-label]:167-3
+#: blog.html%2Bhtml.body.button[aria-label]:179-3
 msgid "Back to top"
 msgstr ""

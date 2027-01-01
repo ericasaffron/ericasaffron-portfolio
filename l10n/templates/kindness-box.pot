@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 12:51+0100\n"
+"POT-Creation-Date: 2027-01-01 19:22+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,130 +17,150 @@ msgid "en"
 msgstr ""
 
 #: kindness-box.html%2Bhtml.head.title:6-1
+msgctxt "kindness-box.html+html.head.title:6-1"
 msgid "The Kindness Box | Erica Saffron"
 msgstr ""
 
 #: kindness-box.html%2Bhtml.head.meta[content]:7-1
+msgctxt "kindness-box.html+html.head.meta[content]:7-1"
 msgid ""
 "A team interaction design project designing an interactive vending machine "
 "for kindness at King's Cross Station."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.div:145-3
-msgid "Skip to main content"
-msgstr ""
-
-#: kindness-box.html%2Bhtml.body.nav[aria-label]:147-3
-msgid "Main"
-msgstr ""
-
-#: kindness-box.html%2Bhtml.body.nav.div.a[aria-label]:149-7
-msgid "Erica Saffron home"
-msgstr ""
-
-#: kindness-box.html%2Bhtml.body.nav.div.a.img[alt]:150-9
+#: kindness-box.html%2Bhtml.head.meta[content]:13-1
+msgctxt "kindness-box.html+html.head.meta[content]:13-1"
 msgid "Erica Saffron"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.nav.div.ul.li:153-9
+#: kindness-box.html%2Bhtml.head.meta[content]:17-1
+msgctxt "kindness-box.html+html.head.meta[content]:17-1"
+msgid "The Kindness Box | Erica Saffron"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.head.meta[content]:18-1
+msgctxt "kindness-box.html+html.head.meta[content]:18-1"
+msgid ""
+"A team interaction design project designing an interactive vending machine "
+"for kindness at King's Cross Station."
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.div:156-3
+msgid "Skip to main content"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.nav[aria-label]:158-3
+msgid "Main"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.nav.div.a[aria-label]:160-7
+msgid "Erica Saffron home"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.nav.div.a.img[alt]:161-9
+msgctxt "kindness-box.html+html.body.nav.div.a.img[alt]:161-9"
+msgid "Erica Saffron"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.nav.div.ul.li:164-9
 msgctxt "kindness-box.html+navLinks.li:1-2"
 msgid "Home"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.nav.div.ul.li:154-9
+#: kindness-box.html%2Bhtml.body.nav.div.ul.li:165-9
 msgctxt "kindness-box.html+navLinks.li:2-2"
 msgid "Case studies"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.nav.div.ul.li:155-9
+#: kindness-box.html%2Bhtml.body.nav.div.ul.li:166-9
 msgctxt "kindness-box.html+navLinks.li:3-2"
 msgid "Blog"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.nav.div.ul.li:156-9
+#: kindness-box.html%2Bhtml.body.nav.div.ul.li:167-9
 msgctxt "kindness-box.html+navLinks.li:4-2"
 msgid "About"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.nav.div.ul.li:157-9
+#: kindness-box.html%2Bhtml.body.nav.div.ul.li:168-9
 msgctxt "kindness-box.html+navLinks.li:5-2"
 msgid "Contact"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.nav.div.ul:157-47
+#: kindness-box.html%2Bhtml.body.nav.div.ul:168-47
 msgid "日本語"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.nav.div.button[aria-label]:160-7
+#: kindness-box.html%2Bhtml.body.nav.div.button[aria-label]:171-7
 msgid "Open navigation menu"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.nav.div.button[data-label-close]:160-7
+#: kindness-box.html%2Bhtml.body.nav.div.button[data-label-close]:171-7
 msgid "Close navigation menu"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div:168-3
+#: kindness-box.html%2Bhtml.body.main.div:179-3
 msgid "All case studies"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div:172-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:183-9
 msgid ""
 "<span class=\"tag\">Interaction Design</span> <span class=\"tag\">User "
 "Research</span> <span class=\"tag\">Prototyping</span> <span class=\"tag\">"
 "Service Design</span>"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.h1:178-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.h1:189-9
 msgid "The Kindness Box"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.p:179-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.p:190-9
 msgid ""
 "A team interaction design project exploring how King's Cross Station could "
 "become a site of human connection through field research, iterative "
 "prototyping, and a high-fidelity interactive vending machine concept."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.img[alt]:181-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.img[alt]:192-11
 msgctxt "kindness-box.html+main.div.div.div.div.img:15-10[alt]"
 msgid "Erica Saffron"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div:185-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:196-9
 msgid ""
 "<span class=\"meta-label\">Role</span><span class=\"meta-value\">UX "
 "Researcher</span>"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div:186-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:197-9
 msgid ""
 "<span class=\"meta-label\">Context</span><span class=\"meta-value\">INM452 "
 "MSc HCID, Interaction Design module</span>"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div:187-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:198-9
 msgid ""
 "<span class=\"meta-label\">Team</span><span class=\"meta-value\">Erica "
 "Saffron, Sriram Venkitachalam, Iriani Amirudin, Karen Leung</span>"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div:188-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:199-9
 msgid ""
 "<span class=\"meta-label\">Output</span><span class=\"meta-value\">High-"
 "fidelity prototype + poster</span>"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div:189-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:200-9
 msgid ""
 "<span class=\"meta-label\">Location</span><span class=\"meta-value\">King's "
 "Cross Station, London</span>"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.h2:197-7
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:208-7
 msgid "Overview"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.p:198-7
+#: kindness-box.html%2Bhtml.body.main.div.div.p:209-7
 msgid ""
 "We were tasked with designing a creative, interactive digital technology "
 "that enhances visitor experience in an open-air public space by enabling an "
@@ -150,105 +170,105 @@ msgid ""
 "meaningful context for kindness."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:200-27
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:211-27
 msgid "Interviews"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:200-67
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:211-67
 msgid "15"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:200-99
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:211-99
 msgid "Travellers, commuters, staff &amp; homeless individuals"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:201-27
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:212-27
 msgctxt "kindness-box.html+main.div.div.div.div.div:35-26"
 msgid "Personas"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:201-65
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:212-65
 msgctxt "kindness-box.html+main.div.div.div.div.div:35-64"
 msgid "2"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:201-96
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:212-96
 msgid "A giver and a receiver of kindness"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:202-27
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:213-27
 msgctxt "kindness-box.html+main.div.div.div.div.div:36-26"
 msgid "User journeys"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:202-70
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:213-70
 msgid "4"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:202-101
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:213-101
 msgid "Existing (×2) and future (×2) mapped"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:203-27
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:214-27
 msgid "Prototype stages"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:203-73
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:214-73
 msgctxt "kindness-box.html+main.div.div.div.div.div:37-72"
 msgid "2"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:203-104
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:214-104
 msgid "Cardboard → high-fidelity 3D"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:206-34
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:217-34
 msgid "Research report"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:206-86
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:217-86
 msgid "Full written report covering all phases"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:207-34
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:218-34
 msgctxt "kindness-box.html+main.div.div.div.div.div:41-33"
 msgid "Personas"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:207-79
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:218-79
 msgid "Helen (giver) and John (receiver)"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:208-34
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:219-34
 msgctxt "kindness-box.html+main.div.div.div.div.div:42-33"
 msgid "User journeys"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:208-84
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:219-84
 msgid "Before and after Kindness Box interaction"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:209-34
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:220-34
 msgid "Hi-fi prototype"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:209-86
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:220-86
 msgid "Full interaction flow for the vending machine"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:210-34
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:221-34
 msgid "Poster"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:210-77
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:221-77
 msgid "On-site communications piece"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.h2:215-7
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:226-7
 msgid "The research challenge"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.p:216-7
+#: kindness-box.html%2Bhtml.body.main.div.div.p:227-7
 msgid ""
 "King's Cross is one of London's busiest transport hubs, a place most people "
 "pass through rather than stay in. Our research question was: how can an "
@@ -256,18 +276,18 @@ msgid ""
 "a space defined by movement and anonymity?"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.p:217-7
+#: kindness-box.html%2Bhtml.body.main.div.div.p:228-7
 msgid ""
 "Before we could answer that, we needed to understand what kindness meant to "
 "the people who actually used this space, and whether they even associated "
 "King's Cross with it at all."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div:219-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:230-9
 msgid "Key finding from interviews"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.p:220-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.p:231-9
 msgid ""
 "Participants found it difficult to connect the concept of kindness to King's "
 "Cross specifically. The station felt cold and impersonal to many. This told "
@@ -276,11 +296,11 @@ msgid ""
 "context for it."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.h2:225-7
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:236-7
 msgid "User research &amp; personas"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.p:226-7
+#: kindness-box.html%2Bhtml.body.main.div.div.p:237-7
 msgid ""
 "We conducted observational visits to King's Cross at various times and days, "
 "then interviewed 15 people including travellers, commuters, station "
@@ -288,137 +308,137 @@ msgid ""
 "distinct user needs that shaped all subsequent design decisions."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:230-37
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:241-37
 msgid "Helen Sharpe persona portrait"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:231-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:242-11
 msgid "Helen Sharpe, 70"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:232-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:243-11
 msgid "Travel writer · London · the giver"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:235-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:246-11
 msgid ""
 "\"Kindness means the whole world. It's about being good to one another, and "
 "thinking about how other people feel.\""
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:237-38
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:248-38
 msgctxt "kindness-box.html+main.div.div.div.div.div.div.div:71-37"
 msgid "Goals"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:237-84
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:248-84
 msgid "Help someone in need"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:237-113
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:248-113
 msgid "Have a positive commute"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:237-145
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:248-145
 msgid "Brighten someone's day"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:238-38
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:249-38
 msgctxt "kindness-box.html+main.div.div.div.div.div.div.div:72-37"
 msgid "Frustrations"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:238-91
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:249-91
 msgid "People ignoring those in need"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:238-129
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:249-129
 msgid "Station feels cold &amp; impersonal"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:238-173
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:249-173
 msgid "Overwhelmed in rush hour"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div:243-7
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:254-7
 msgid "Opportunity: Helen"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.p:244-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.p:255-9
 msgid ""
 "People like Helen see someone in need of kindness but don't know how to "
 "engage. How can it be easier to give? How can kindness become a significant, "
 "visible presence in what feels like an impersonal, transitory place?"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:248-37
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:259-37
 msgid "John Heading persona portrait"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:249-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:260-11
 msgid "John Heading, 35"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:250-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:261-11
 msgid "Accounts manager · Brighton · the receiver"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:253-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:264-11
 msgid ""
 "\"There's not much kindness around King's Cross. Smiling isn't difficult, is "
 "it? Maybe a hello would be nice.\""
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:255-38
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:266-38
 msgctxt "kindness-box.html+main.div.div.div.div.div.div.div:89-37"
 msgid "Goals"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:255-84
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:266-84
 msgid "Stress-free journey home"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:255-117
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:266-117
 msgid "Decompress after work"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:255-147
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:266-147
 msgid "Memorable family visits"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:256-38
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.div:267-38
 msgctxt "kindness-box.html+main.div.div.div.div.div.div.div:90-37"
 msgid "Frustrations"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:256-91
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:267-91
 msgid "People rushing and being rude"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:256-129
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:267-129
 msgid "Feeling alone at the station"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:256-166
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div.div.ul.li:267-166
 msgid "King's Cross feeling transitory"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div:262-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:273-9
 msgid "Opportunity: John"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.p:263-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.p:274-9
 msgid ""
 "A large number of people would benefit from a warm presence at the station. "
 "How can warmth be spread outward? How can kindness become more than an "
 "occasional random act, and feel like part of the character of the space?"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.h2:268-7
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:279-7
 msgid "Existing user journeys"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.p:269-7
+#: kindness-box.html%2Bhtml.body.main.div.div.p:280-7
 msgid ""
 "Before designing any solution, we mapped the existing journeys of both "
 "personas through King's Cross, tracking not just tasks but emotions at each "
@@ -427,42 +447,42 @@ msgid ""
 "with a rude stranger."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.p:270-7
+#: kindness-box.html%2Bhtml.body.main.div.div.p:281-7
 msgid ""
 "These emotional arcs gave us concrete design targets: the Kindness Box "
 "needed to intervene at the \"waiting in King's Cross\" phase, the moment of "
 "emotional low, and transform it into a high point."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:274-62
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:285-62
 msgid "Helen's existing user journey through King's Cross"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:277-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:288-11
 msgid "Helen Sharpe, the giver"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:278-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:289-11
 msgid "Existing journey: wants to help, no outlet to do so"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:283-62
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:294-62
 msgid "John's existing user journey through King's Cross"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:286-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:297-11
 msgid "John Heading, the receiver"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:287-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:298-11
 msgid "Existing journey: deflated after a rude encounter at the station"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.h2:293-7
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:304-7
 msgid "Conceptual design: the cardboard prototype"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.p:294-7
+#: kindness-box.html%2Bhtml.body.main.div.div.p:305-7
 msgid ""
 "Rather than jumping straight to screens, we built a rough cardboard "
 "prototype from two corrugated boxes assembled to resemble a vending machine. "
@@ -471,30 +491,30 @@ msgid ""
 "writing:"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.p:296-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.p:307-9
 msgid ""
 "1. \"If there was a vending machine for kindness at King's Cross, what would "
 "you take from it?\""
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.p:297-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.p:308-9
 msgid ""
 "2. \"If there was a vending machine for kindness at King's Cross, what would "
 "you give to it?\""
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.p:299-7
+#: kindness-box.html%2Bhtml.body.main.div.div.p:310-7
 msgid ""
 "Responses included smiles and hugs, dancing, hot coffee, and favours, which "
 "directly seeded the four kindness categories in the final design: Positive "
 "Affirmations, Food &amp; Drink, Entertainment, and Donate to Charity."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div:301-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div:312-9
 msgid "What the prototype told us"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.p:302-9
+#: kindness-box.html%2Bhtml.body.main.div.div.div.p:313-9
 msgid ""
 "People engaged most readily when given a simple, low-commitment prompt. The "
 "cardboard box removed the social friction of approaching a stranger, since a "
@@ -502,206 +522,206 @@ msgid ""
 "vending machine format as the right interaction model."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.figure.img[alt]:305-9
+#: kindness-box.html%2Bhtml.body.main.div.div.figure.img[alt]:316-9
 msgid ""
 "Cardboard vending machine prototype for the Kindness Box, placed at King's "
 "Cross"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.h2:310-7
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:321-7
 msgid "Future user journeys"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.p:311-7
+#: kindness-box.html%2Bhtml.body.main.div.div.p:322-7
 msgid ""
 "With the concept validated, we mapped how Helen and John's journeys would "
 "change with the Kindness Box present. Both journeys now end with a rising "
 "emotional arc, a significant reversal from the existing journeys."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.h3:313-7
+#: kindness-box.html%2Bhtml.body.main.div.div.h3:324-7
 msgid "Helen's journey: giving kindness"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:315-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:326-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:149-32"
 msgid "Phase 1"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:315-69
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:326-69
 msgctxt "kindness-box.html+main.div.div.div.div.div:149-68"
 msgid "Approaching"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:315-111
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:326-111
 msgid ""
 "She spots the Box near tickets. The stickers about kindness make her curious."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:316-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:327-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:150-32"
 msgid "Phase 2"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:316-69
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:327-69
 msgctxt "kindness-box.html+main.div.div.div.div.div:150-68"
 msgid "Initial interaction"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:316-119
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:327-119
 msgid ""
 "The Box greets her and gives the option to give or take. She chooses to give."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:317-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:328-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:151-32"
 msgid "Phase 3"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:317-69
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:328-69
 msgid "Choosing a form"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:317-115
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:328-115
 msgid ""
 "Shown four types of kindness. She explores Positive Affirmations and "
 "Personal Postcard before choosing video."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:318-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:329-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:152-32"
 msgid "Phase 4"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:318-69
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:329-69
 msgid "Recording her message"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:318-121
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:329-121
 msgid "She records \"You are loved, take care of yourself\" and submits."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:319-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:330-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:153-32"
 msgid "Phase 5"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:319-69
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:330-69
 msgctxt "kindness-box.html+main.div.div.div.div.div:153-68"
 msgid "Final interaction"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:319-117
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:330-117
 msgid ""
 "A QR code is printed. The Box shows how many people have shared kindness "
 "today. She leaves happy."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:323-62
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:334-62
 msgid "Helen's future user journey with the Kindness Box"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:326-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:337-11
 msgid "Helen Sharpe, giving kindness"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:327-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:338-11
 msgid "Future journey: spots the Box, records a video message, leaves happy"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.h3:331-7
+#: kindness-box.html%2Bhtml.body.main.div.div.h3:342-7
 msgid "John's journey: receiving kindness"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:333-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:344-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:167-32"
 msgid "Phase 1"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:333-69
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:344-69
 msgctxt "kindness-box.html+main.div.div.div.div.div:167-68"
 msgid "Approaching"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:333-111
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:344-111
 msgid ""
 "The motion sensor detects him. Animations and quotes catch his eye as he "
 "walks toward the platform."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:334-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:345-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:168-32"
 msgid "Phase 2"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:334-69
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:345-69
 msgctxt "kindness-box.html+main.div.div.div.div.div:168-68"
 msgid "Initial interaction"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:334-119
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:345-119
 msgid "He chooses Entertainment, since he's not in the mood to give today."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:335-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:346-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:169-32"
 msgid "Phase 3"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:335-69
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:346-69
 msgid "Taking kindness"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:335-115
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:346-115
 msgid "Shown Song, Jokes, Book, Surprise me! He clicks \"Surprise me!\""
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:336-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:347-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:170-32"
 msgid "Phase 4"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:336-69
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:347-69
 msgid "Receiving a book"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:336-116
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:347-116
 msgid "He receives \"You, Me and Empathy\", donated by another user."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:337-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:348-33
 msgctxt "kindness-box.html+main.div.div.div.div.div:171-32"
 msgid "Phase 5"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:337-69
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:348-69
 msgctxt "kindness-box.html+main.div.div.div.div.div:171-68"
 msgid "Final interaction"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:337-117
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:348-117
 msgid ""
 "The Box tells him the book was donated by someone wanting to share kindness. "
 "He considers being a giver next time."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:341-62
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.figure.img[alt]:352-62
 msgid "John's future user journey with the Kindness Box"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:344-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:355-11
 msgid "John Heading, receiving kindness"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:345-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:356-11
 msgid "Future journey: receives a donated book, considers becoming a giver"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.h2:351-7
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:362-7
 msgid "Detailed design: the high-fidelity prototype"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.p:352-7
+#: kindness-box.html%2Bhtml.body.main.div.div.p:363-7
 msgid ""
 "Moving from cardboard to a fully realised concept, we created a high-"
 "fidelity prototype and 3D visualisation of the Kindness Box as it would "
@@ -710,89 +730,89 @@ msgid ""
 "station, but not intimidating."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.figure.img[alt]:354-9
+#: kindness-box.html%2Bhtml.body.main.div.div.figure.img[alt]:365-9
 msgctxt "kindness-box.html+main.div.div.figure.img:188-8[alt]"
 msgid "High-fidelity prototype visualisation of the Kindness Box"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:357-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:368-33
 msgid "Large display screen"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:357-84
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:368-84
 msgid ""
 "Shows animated content, quotes, and affirmations. Motion-sensor triggered to "
 "engage passers-by before they approach."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:358-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:369-33
 msgid "Give or take kindness"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:358-85
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:369-85
 msgid ""
 "The core binary choice that branches into four categories: Positive "
 "Affirmations, Food &amp; Drink, Entertainment, Donate to Charity."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:359-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:370-33
 msgid "Multi-format input"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:359-82
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:370-82
 msgid ""
 "Givers can share kindness as text, audio, video, or a personal postcard, "
 "lowering the barrier to participation."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:360-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:371-33
 msgid "QR code sharing"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:360-79
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:371-79
 msgid ""
 "Messages are printed as a QR code to take home and share. Community impact "
 "counter shows how many people have engaged."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:361-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:372-33
 msgid "Floor stickers"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:361-78
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:372-78
 msgid ""
 "\"Hey.\" \"How are you?\" \"Do you have some time for kindness?\" Physical "
 "stickers lead people toward the Box and prime them before they arrive."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:362-33
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:373-33
 msgid "On-site poster"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:362-78
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:373-78
 msgid ""
 "An illustrative poster explaining the concept, how to interact, and what "
 "kinds of kindness are available."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.figure.img[alt]:365-9
+#: kindness-box.html%2Bhtml.body.main.div.div.figure.img[alt]:376-9
 msgctxt "kindness-box.html+main.div.div.figure.img:199-8[alt]"
 msgid "High-fidelity prototype visualisation of the Kindness Box"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div:367-7
+#: kindness-box.html%2Bhtml.body.main.div.div.div:378-7
 msgid "View interactive Figma prototype ↗"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.h2:373-7
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:384-7
 msgid "What I learned"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:376-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:387-11
 msgid "On designing for emotional context, not just task completion"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:377-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:388-11
 msgid ""
 "The most important insight from our user journeys wasn't about features. It "
 "was about timing. The Kindness Box needed to appear at a moment of emotional "
@@ -800,11 +820,11 @@ msgid ""
 "exist to intercept people before they've fully disengaged from the space."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:380-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:391-11
 msgid "On the value of low-fidelity field prototyping"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:381-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:392-11
 msgid ""
 "The cardboard box placed at King's Cross generated more actionable data than "
 "any interview question could have. Real people in the real space, reacting "
@@ -814,11 +834,11 @@ msgid ""
 "about the exchange."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:384-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:395-11
 msgid "On designing for both sides of an interaction"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:385-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:396-11
 msgid ""
 "Designing for a \"giver\" and a \"receiver\" simultaneously created "
 "productive tension throughout the project. Every feature had to work for "
@@ -827,11 +847,11 @@ msgid ""
 "categories emerged directly from holding both user needs in parallel."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:388-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.div:399-11
 msgid "On making kindness feel appropriate in a public space"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:389-11
+#: kindness-box.html%2Bhtml.body.main.div.div.div.div.p:400-11
 msgid ""
 "Participants struggled to associate kindness with King's Cross. The design "
 "response was to create an artefact that physically embodies warmth: the "
@@ -840,11 +860,11 @@ msgid ""
 "emotional character of the space before anyone even touched it."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.h2:395-7
+#: kindness-box.html%2Bhtml.body.main.div.div.h2:406-7
 msgid "Skills demonstrated"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.main.div.div.div:396-7
+#: kindness-box.html%2Bhtml.body.main.div.div.div:407-7
 msgid ""
 "<span class=\"skill-tag\">Field observation</span> <span class=\"skill-tag\">"
 "User interviews</span> <span class=\"skill-tag\">Persona creation</span> "
@@ -855,59 +875,63 @@ msgid ""
 "Research synthesis</span> <span class=\"skill-tag\">Team collaboration</span>"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.div.div[aria-label]:414-3
+#: kindness-box.html%2Bhtml.body.div.div[aria-label]:425-3
 msgid "Expanded image preview"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.div.div.div:418-5
+#: kindness-box.html%2Bhtml.body.div.div.div:429-5
 msgid "Tap to zoom · Pinch to zoom · Drag to pan · Esc to close"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.div.div.div.button[aria-label]:420-7
+#: kindness-box.html%2Bhtml.body.div.div.div.button[aria-label]:431-7
 msgid "Close image preview"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.div.div.div.button:420-7
+#: kindness-box.html%2Bhtml.body.div.div.div.button:431-7
 msgid "Close"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.footer.div.div.h2:428-7
-msgid "Let's create your next big idea."
+#: kindness-box.html%2Bhtml.body.footer.div.div.h2:439-7
+msgid "Looking for a UX designer or researcher?"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.footer.div.div:428-43
-msgid "Schedule a call →"
+#: kindness-box.html%2Bhtml.body.footer.div.div.p:440-7
+msgid "I'm open to freelance projects and full-time roles."
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.footer.div.ul.li:432-7
-msgctxt "kindness-box.html+main.div.ul.li:266-6"
+#: kindness-box.html%2Bhtml.body.footer.div.div:440-86
+msgid "Get in touch →"
+msgstr ""
+
+#: kindness-box.html%2Bhtml.body.footer.div.ul.li:444-7
+msgctxt "kindness-box.html+main.div.ul.li:267-6"
 msgid "Home"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.footer.div.ul.li:433-7
-msgctxt "kindness-box.html+main.div.ul.li:267-6"
+#: kindness-box.html%2Bhtml.body.footer.div.ul.li:445-7
+msgctxt "kindness-box.html+main.div.ul.li:268-6"
 msgid "Case studies"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.footer.div.ul.li:434-7
-msgctxt "kindness-box.html+main.div.ul.li:268-6"
+#: kindness-box.html%2Bhtml.body.footer.div.ul.li:446-7
+msgctxt "kindness-box.html+main.div.ul.li:269-6"
 msgid "Blog"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.footer.div.ul.li:435-7
-msgctxt "kindness-box.html+main.div.ul.li:269-6"
+#: kindness-box.html%2Bhtml.body.footer.div.ul.li:447-7
+msgctxt "kindness-box.html+main.div.ul.li:270-6"
 msgid "About"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.footer.div.ul.li:436-7
-msgctxt "kindness-box.html+main.div.ul.li:270-6"
+#: kindness-box.html%2Bhtml.body.footer.div.ul.li:448-7
+msgctxt "kindness-box.html+main.div.ul.li:271-6"
 msgid "Contact"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.footer.div.p:438-5
-msgid "© 2026 Erica Saffron"
+#: kindness-box.html%2Bhtml.body.footer.div.p:450-5
+msgid "© 2027 Erica Saffron"
 msgstr ""
 
-#: kindness-box.html%2Bhtml.body.button[aria-label]:441-1
+#: kindness-box.html%2Bhtml.body.button[aria-label]:453-1
 msgid "Back to top"
 msgstr ""

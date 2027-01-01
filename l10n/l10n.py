@@ -10,6 +10,7 @@ OmegaT, Phrase, Smartcat, Poedit, Lokalise, Crowdin.
 """
 
 import os
+from html import escape as html_escape, unescape as html_unescape
 import re
 import sys
 from pathlib import Path
@@ -106,6 +107,22 @@ def localise_paths(html, page, locale):
     # Shared assets live at the site root.
     html = re.sub(r'((?:href|src)=")((?:css|images|js)/)', r"\1../\2", html)
     html = re.sub(r"(url\(['\"]?)(images/)", r"\1../\2", html)
+    # Canonical and og:url name this page's own /ja/ address, and the link preview
+    # (Open Graph) reuses the translated <title> and meta description.
+    html = re.sub(
+        r'(<link rel="canonical" href="|<meta property="og:url" content=")https://ericasaffron\.com/',
+        r"\1https://ericasaffron.com/ja/",
+        html,
+    )
+    html = html.replace('property="og:locale" content="en_GB"', 'property="og:locale" content="ja_JP"')
+    html = html.replace('property="og:locale:alternate" content="ja_JP"', 'property="og:locale:alternate" content="en_GB"')
+    title = re.search(r"<title>(.*?)</title>", html, re.S)
+    desc = re.search(r'<meta name="description" content="([^"]*)"', html)
+    if title:
+        t = html_escape(html_unescape(title.group(1)), quote=True)
+        html = re.sub(r'(<meta property="og:title" content=")[^"]*"', lambda m: m.group(1) + t + '"', html)
+    if desc:
+        html = re.sub(r'(<meta property="og:description" content=")[^"]*"', lambda m: m.group(1) + desc.group(1) + '"', html)
     # The language switcher points back to the English page.
     html = re.sub(
         r'<a class="lang-switch"[^>]*>.*?</a>',

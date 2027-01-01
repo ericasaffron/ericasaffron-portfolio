@@ -1775,3 +1775,9 @@ main.page { width: 100%; min-width: 0; }
 
 /* Line under the footer call-to-action heading */
 .footer-cta__text { font-size: 17px; color: var(--gray-600); margin: -12px 0 28px; }
+
+/* Case study sidebar (.meta-table, styled on each page): values wrap only between words, so
+   names like "Apple Vision Pro" never break mid-word. A value too long to sit beside its
+   label moves to its own line, still right-aligned. */
+.meta-row { flex-wrap: wrap; column-gap: 16px; row-gap: 2px; }
+.meta-value { margin-left: auto; overflow-wrap: break-word; }

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 18:38+0100\n"
+"POT-Creation-Date: 2027-01-01 19:22+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,10 +17,12 @@ msgid "en"
 msgstr "ja"
 
 #: about.html%2Bhtml.head.title:6-3
+msgctxt "about.html+html.head.title:6-3"
 msgid "About | Erica Saffron"
 msgstr "プロフィール | 和久井えりか"
 
 #: about.html%2Bhtml.head.meta[content]:7-3
+msgctxt "about.html+html.head.meta[content]:7-3"
 msgid ""
 "What draws me to design is how it turns everyday interactions into seamless, "
 "frustration-free experiences."
@@ -28,64 +30,79 @@ msgstr ""
 "日常的なやり取りをスムーズでストレスのない体験に変える、そんなデザインの力に"
 "惹かれています。"
 
-#: about.html%2Bhtml.body.div:17-3
+#: about.html%2Bhtml.head.meta[content]:13-3
+msgctxt "about.html+html.head.meta[content]:13-3"
+msgid "Erica Saffron"
+msgstr "和久井えりか"
+
+#: about.html%2Bhtml.head.meta[content]:17-3
+msgctxt "about.html+html.head.meta[content]:17-3"
+msgid "About | Erica Saffron"
+msgstr "プロフィール | 和久井えりか"
+
+#: about.html%2Bhtml.head.meta[content]:18-3
+msgctxt "about.html+html.head.meta[content]:18-3"
+msgid ""
+"What draws me to design is how it turns everyday interactions into seamless, "
+"frustration-free experiences."
+msgstr ""
+"日常的なやり取りをスムーズでストレスのない体験に変える、そんなデザインの力に"
+"惹かれています。"
+
+#: about.html%2Bhtml.body.div:29-3
 msgid "Skip to main content"
 msgstr "メインコンテンツへ<wbr>スキップ"
 
-#: about.html%2Bhtml.body.nav[aria-label]:19-3
+#: about.html%2Bhtml.body.nav[aria-label]:31-3
 msgid "Main"
 msgstr "メイン"
 
-#: about.html%2Bhtml.body.nav.div.a[aria-label]:21-7
+#: about.html%2Bhtml.body.nav.div.a[aria-label]:33-7
 msgid "Erica Saffron home"
 msgstr "和久井えりかのホーム"
 
-#: about.html%2Bhtml.body.nav.div.a.img[alt]:22-9
+#: about.html%2Bhtml.body.nav.div.a.img[alt]:34-9
+msgctxt "about.html+html.body.nav.div.a.img[alt]:34-9"
 msgid "Erica Saffron"
 msgstr "和久井えりか"
 
-#: about.html%2Bhtml.body.nav.div.ul.li:25-9
+#: about.html%2Bhtml.body.nav.div.ul.li:37-9
 msgid "Home"
 msgstr "ホーム"
 
-#: about.html%2Bhtml.body.nav.div.ul.li:26-9
+#: about.html%2Bhtml.body.nav.div.ul.li:38-9
 msgid "Case studies"
 msgstr "ケーススタディ"
 
-#: about.html%2Bhtml.body.nav.div.ul.li:27-9
+#: about.html%2Bhtml.body.nav.div.ul.li:39-9
 msgid "Blog"
 msgstr "ブログ"
 
-#: about.html%2Bhtml.body.nav.div.ul.li:28-9
+#: about.html%2Bhtml.body.nav.div.ul.li:40-9
 msgid "About"
 msgstr "プロフィール"
 
-#: about.html%2Bhtml.body.nav.div.ul.li:29-9
+#: about.html%2Bhtml.body.nav.div.ul.li:41-9
 msgid "Contact"
 msgstr "お問い合わせ"
 
-#: about.html%2Bhtml.body.nav.div.ul:29-47
+#: about.html%2Bhtml.body.nav.div.ul:41-47
 msgid "日本語"
 msgstr ""
 
-#: about.html%2Bhtml.body.nav.div.button[aria-label]:32-7
+#: about.html%2Bhtml.body.nav.div.button[aria-label]:44-7
 msgid "Open navigation menu"
 msgstr "ナビゲーションメニューを開く"
 
-#: about.html%2Bhtml.body.nav.div.button[data-label-close]:32-7
+#: about.html%2Bhtml.body.nav.div.button[data-label-close]:44-7
 msgid "Close navigation menu"
 msgstr "ナビゲーションメニューを閉じる"
 
-#: about.html%2Bhtml.body.main.section.div.h1:42-9
+#: about.html%2Bhtml.body.main.section.div.h1:54-9
 msgid "Crafting intuitive experiences, one pixel at a time."
 msgstr "迷わず使える体験を、<br>ひとつひとつの<wbr>ピクセルから。"
 
-#: about.html%2Bhtml.body.main.section.div.div.img[alt]:44-11
-msgctxt "about.html+main.section.div.div.img:6-8[alt]"
-msgid "Erica Saffron"
-msgstr "和久井えりか"
-
-#: about.html%2Bhtml.body.main.section.div.blockquote.p:47-11
+#: about.html%2Bhtml.body.main.section.div.blockquote.p:59-11
 msgid ""
 "What draws me to design is how it turns everyday interactions into <span "
 "class=\"about-hero__note-hl\">seamless, frustration-free experiences.</span>"
@@ -94,7 +111,7 @@ msgstr ""
 "で<wbr>ストレスの<wbr>ない<wbr>体験</span>に<wbr>変える、<wbr>そんな<wbr>"
 "デザインの<wbr>力に<wbr>惹かれています。"
 
-#: about.html%2Bhtml.body.main.section.div.blockquote.p:47-195
+#: about.html%2Bhtml.body.main.section.div.blockquote.p:59-195
 msgid ""
 "My goal is to create user-friendly products that are not only functional but "
 "also genuinely enjoyable to use."
@@ -102,11 +119,11 @@ msgstr ""
 "機能的で<wbr>使いやすいだけでなく、<wbr>心から<wbr>楽しめる<wbr>プロダクト"
 "を<wbr>つくることが<wbr>目標です。"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.img[alt]:58-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.img[alt]:70-15
 msgid "Erica Saffron, UX Designer and Researcher"
 msgstr "和久井えりか、UXデザイナー/リサーチャー"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.p:62-13
+#: about.html%2Bhtml.body.main.section.div.div.div.p:74-13
 msgid ""
 "UX Designer and Researcher based in Brighton, with an MSc in Human-Computer "
 "Interaction Design from City St George's, University of London, and a BSc in "
@@ -119,7 +136,7 @@ msgstr ""
 "で<wbr>コンピューターサイエンスと<wbr>人工知能の<wbr>学士号を<wbr>取得しまし"
 "た。"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.p:63-13
+#: about.html%2Bhtml.body.main.section.div.div.div.p:75-13
 msgid ""
 "I have professional experience in UX and UI design, shipping interfaces for "
 "titles like FIFA Heroes, Warped Kart Racers on both iOS and Apple Vision "
@@ -139,7 +156,7 @@ msgstr ""
 "行い、<wbr>その<wbr>結果を<wbr>まとめた<wbr>クライアント向けの<wbr>資料"
 "を<wbr>英語と<wbr>日本語の<wbr>両方で<wbr>作成しました。"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.p:63-539
+#: about.html%2Bhtml.body.main.section.div.div.div.p:75-539
 msgid ""
 "Most recently, I worked as a Research Assistant at Player Research, a games "
 "user research studio, where I moderated playtests, observed players, "
@@ -150,7 +167,7 @@ msgstr ""
 "の<wbr>進行や<wbr>プレイヤーの<wbr>観察、<wbr>データ分析を<wbr>行い、<wbr>"
 "クライアント向けリサーチレポートの<wbr>作成に<wbr>携わりました。"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.p:64-13
+#: about.html%2Bhtml.body.main.section.div.div.div.p:76-13
 msgid ""
 "During my postgraduate studies I conducted user research across "
 "participatory design, information architecture, and interaction design."
@@ -159,7 +176,7 @@ msgstr ""
 "インタラクションデザインと<wbr>いった<wbr>分野に<wbr>わたる<wbr>"
 "ユーザーリサーチを<wbr>実施しました。"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.p:64-155
+#: about.html%2Bhtml.body.main.section.div.div.div.p:76-155
 msgid ""
 "I'm eligible to work in both the UK and Japan, and I'm open to opportunities "
 "in either country or remote."
@@ -167,7 +184,7 @@ msgstr ""
 "イギリスと<wbr>日本の<wbr>両方で<wbr>就労資格が<wbr>あり、<wbr>両国での<wbr>"
 "お仕事やリモートワークの<wbr>機会を<wbr>探しています。"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:65-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:77-13
 msgctxt "about.html+main.section.div.div.div.div:27-10"
 msgid ""
 "<a href=\"https://drive.google.com/file/d/12uPx04TxaGbDtDjp97G-N8EeiYUukvZS/"
@@ -182,32 +199,32 @@ msgstr ""
 "履歴書（準備中）</span> <span class=\"btn btn--outline btn--wip\">職務経歴書"
 "（準備中）</span>"
 
-#: about.html%2Bhtml.body.main.section.div.div:76-9
+#: about.html%2Bhtml.body.main.section.div.div:88-9
 msgid "Professional Experience"
 msgstr "職務経歴"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:79-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:91-13
 msgid "Dec 2026 – Present"
 msgstr "2026年12月～<wbr>現在"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:81-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:93-15
 msgid "Freelance UX Designer"
 msgstr "フリーランスUXデザイナー"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:82-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:94-15
 msgctxt "about.html+main.section.div.div.div.div.div:44-12"
 msgid "Independent"
 msgstr "個人事業"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:86-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:98-13
 msgid "Aug 2026 – Dec 2026"
 msgstr "2026年8月～<wbr>2026年12月"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:88-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:100-15
 msgid "Research Assistant (Contract)"
 msgstr "リサーチアシスタント<wbr>（契約）"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:89-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:101-15
 msgid ""
 "<a href=\"https://www.playerresearch.com/\" target=\"_blank\" "
 "rel=\"noopener\">Player Research</a> <span class=\"exp-group\">· Keywords "
@@ -217,11 +234,11 @@ msgstr ""
 "rel=\"noopener\">Player Research</a><span class=\"exp-group\">（Keywords "
 "Studiosグループ）</span>"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:93-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:105-13
 msgid "Feb 2023 – Jun 2025"
 msgstr "2023年2月～<wbr>2025年6月"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:95-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:107-15
 msgid ""
 "<a href=\"https://livelystudio.com/\" target=\"_blank\" rel=\"noopener\">"
 "Lively Studio</a> <span class=\"exp-group\">· Keywords Studios</span>"
@@ -230,7 +247,7 @@ msgstr ""
 "Lively Studio</a><span class=\"exp-group\">（Keywords Studiosグループ）</"
 "span>"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.ol.li:97-17
+#: about.html%2Bhtml.body.main.section.div.div.div.div.ol.li:109-17
 msgid ""
 "<span class=\"exp-timeline__role\">UX Designer</span> <span class=\"exp-"
 "timeline__dates\">Aug 2024 – Jun 2025</span>"
@@ -238,7 +255,7 @@ msgstr ""
 "<span class=\"exp-timeline__role\">UXデザイナー</span><span class=\"exp-"
 "timeline__dates\">2024年8月～<wbr>2025年6月</span>"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.ol.li:98-17
+#: about.html%2Bhtml.body.main.section.div.div.div.div.ol.li:110-17
 msgid ""
 "<span class=\"exp-timeline__role\">UX/UI Designer</span> <span class=\"exp-"
 "timeline__dates\">Jan 2024 – Jul 2024</span>"
@@ -246,7 +263,7 @@ msgstr ""
 "<span class=\"exp-timeline__role\">UX/UIデザイナー</span><span class=\"exp-"
 "timeline__dates\">2024年1月～<wbr>2024年7月</span>"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.ol.li:99-17
+#: about.html%2Bhtml.body.main.section.div.div.div.div.ol.li:111-17
 msgid ""
 "<span class=\"exp-timeline__role\">UX/UI Designer (Part-time)</span> <span "
 "class=\"exp-timeline__dates\">Feb 2023 – Jan 2024</span>"
@@ -254,15 +271,15 @@ msgstr ""
 "<span class=\"exp-timeline__role\">UX/UIデザイナー<wbr>（パートタイム）</"
 "span><span class=\"exp-timeline__dates\">2023年2月～<wbr>2024年1月</span>"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:104-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:116-13
 msgid "May 2022 – Jan 2023"
 msgstr "2022年5月～<wbr>2023年1月"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:106-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:118-15
 msgid "UX/UI Designer (Contract)"
 msgstr "UX/UIデザイナー<wbr>（契約）"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:107-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:119-15
 msgid ""
 "<a href=\"https://electricsquare.com/\" target=\"_blank\" rel=\"noopener\">"
 "Electric Square</a> <span class=\"exp-group\">· Keywords Studios</span>"
@@ -271,34 +288,34 @@ msgstr ""
 "Electric Square</a><span class=\"exp-group\">（Keywords Studiosグループ）</"
 "span>"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:111-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:123-13
 msgid "Nov 2017 – Aug 2026"
 msgstr "2017年11月～<wbr>2026年8月"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:113-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:125-15
 msgid "Freelance Designer (Project-based)"
 msgstr "フリーランスデザイナー<wbr>（案件ベース）"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:114-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:126-15
 msgctxt "about.html+main.section.div.div.div.div.div:76-12"
 msgid "Independent"
 msgstr "個人事業"
 
-#: about.html%2Bhtml.body.main.section.div.div:124-9
+#: about.html%2Bhtml.body.main.section.div.div:136-9
 msgid "Why choose me"
 msgstr "私の<wbr>強み"
 
-#: about.html%2Bhtml.body.main.section.div.p:125-9
+#: about.html%2Bhtml.body.main.section.div.p:137-9
 msgid "I want to use design to make people's lives a little better."
 msgstr ""
 "デザインの<wbr>力で、<wbr>人の<wbr>暮らしを<wbr><br>少しでも<wbr>よく<wbr>し"
 "たいと<wbr>思っています。"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:128-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:140-13
 msgid "Working globally"
 msgstr "国際的な<wbr>チーム経験"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:132-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:144-13
 msgid ""
 "Fluent in English and Japanese, I've worked with clients and teams across "
 "the United States, Australia, and Singapore, enabling me to collaborate "
@@ -311,11 +328,11 @@ msgstr ""
 "、<wbr>タイムゾーンの<wbr>異なる<wbr>国際的な<wbr>チームや<wbr>"
 "ステークホルダーとも、<wbr>スムーズに<wbr>連携できます。"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:135-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:147-13
 msgid "Latest technology"
 msgstr "最新技術の<wbr>活用"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:139-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:151-13
 msgid ""
 "I believe in continuous learning, keeping up with evolving design practices, "
 "emerging technologies and AI-powered tools that improve the design process "
@@ -326,11 +343,11 @@ msgstr ""
 "、<wbr>仕事の<wbr>質を<wbr>高める<wbr>ために<wbr>積極的に<wbr>取り入れていま"
 "す。"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:142-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:154-13
 msgid "Human-centred design"
 msgstr "人間中心設計"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:146-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:158-13
 msgid ""
 "With a Master’s in Human-Computer Interaction Design and a background in "
 "Computer Science and Artificial Intelligence, I bridge the gap between user "
@@ -341,11 +358,11 @@ msgstr ""
 "、<wbr>ユーザーの<wbr>ニーズ、<wbr>デザイン、<wbr>テクノロジーを<wbr>つな"
 "ぐ<wbr>橋渡しを<wbr>しています。"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:149-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:161-13
 msgid "Project quality"
 msgstr "品質への<wbr>こだわり"
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:153-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:165-13
 msgid ""
 "I am committed to delivering high-quality work and building strong client "
 "relationships through clear communication, collaboration, and attention to "
@@ -356,11 +373,11 @@ msgstr ""
 "通して、<wbr>クライアントとの<wbr>信頼関係を<wbr>築く<wbr>ことを<wbr>心がけて"
 "います。"
 
-#: about.html%2Bhtml.body.main.div.div.h2:161-9
+#: about.html%2Bhtml.body.main.div.div.h2:173-9
 msgid "Interested in my<br>experience?"
 msgstr "経歴に<wbr><br>ご興味の<wbr>ある<wbr>方へ"
 
-#: about.html%2Bhtml.body.main.div.div.div:162-9
+#: about.html%2Bhtml.body.main.div.div.div:174-9
 msgctxt "about.html+main.div.div.div:124-6"
 msgid ""
 "<a href=\"https://drive.google.com/file/d/12uPx04TxaGbDtDjp97G-N8EeiYUukvZS/"
@@ -375,11 +392,11 @@ msgstr ""
 "履歴書（準備中）</span> <span class=\"btn btn--outline btn--wip\">職務経歴書"
 "（準備中）</span>"
 
-#: about.html%2Bhtml.body.footer.div.nav[aria-label]:172-7
+#: about.html%2Bhtml.body.footer.div.nav[aria-label]:184-7
 msgid "Footer"
 msgstr "フッター"
 
-#: about.html%2Bhtml.body.footer.div.nav:172-7
+#: about.html%2Bhtml.body.footer.div.nav:184-7
 msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
@@ -389,11 +406,11 @@ msgstr ""
 "a><a href=\"blog.html\">ブログ</a><a href=\"about.html\">プロフィール</a><a "
 "href=\"contact.html\">お問い合わせ</a>"
 
-#: about.html%2Bhtml.body.footer.div.p:179-7
-msgid "© 2026 Erica Saffron"
-msgstr "© 2026 和久井えりか"
+#: about.html%2Bhtml.body.footer.div.p:191-7
+msgid "© 2027 Erica Saffron"
+msgstr "© 2027 和久井えりか"
 
-#: about.html%2Bhtml.body.button[aria-label]:183-3
+#: about.html%2Bhtml.body.button[aria-label]:195-3
 msgid "Back to top"
 msgstr "ページの先頭へ戻る"
 

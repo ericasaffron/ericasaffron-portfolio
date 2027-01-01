@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 20:01+0100\n"
+"POT-Creation-Date: 2027-01-01 19:22+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,10 +17,12 @@ msgid "en"
 msgstr "ja"
 
 #: warped-kart-racers.html%2Bhtml.head.title:6-1
+msgctxt "warped-kart-racers.html+html.head.title:6-1"
 msgid "Warped Kart Racers on Apple Vision Pro | Erica Saffron"
 msgstr "Warped Kart Racers（Apple Vision Pro版）｜和久井えりか"
 
 #: warped-kart-racers.html%2Bhtml.head.meta[content]:7-1
+msgctxt "warped-kart-racers.html+html.head.meta[content]:7-1"
 msgid ""
 "Researching and designing gesture controls and spatial UI for Warped Kart "
 "Racers on Apple Vision Pro."
@@ -28,64 +30,84 @@ msgstr ""
 "Apple Vision Pro版『Warped Kart Racers』のジェスチャー操作と空間UIのリサーチ"
 "とデザイン。"
 
-#: warped-kart-racers.html%2Bhtml.body.div:161-3
-msgid "Skip to main content"
-msgstr "メインコンテンツへ<wbr>スキップ"
-
-#: warped-kart-racers.html%2Bhtml.body.nav[aria-label]:163-3
-msgid "Main"
-msgstr "メイン"
-
-#: warped-kart-racers.html%2Bhtml.body.nav.div.a[aria-label]:165-7
-msgid "Erica Saffron home"
-msgstr "和久井えりかのホーム"
-
-#: warped-kart-racers.html%2Bhtml.body.nav.div.a.img[alt]:166-9
+#: warped-kart-racers.html%2Bhtml.head.meta[content]:13-1
+msgctxt "warped-kart-racers.html+html.head.meta[content]:13-1"
 msgid "Erica Saffron"
 msgstr "和久井えりか"
 
-#: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:169-9
+#: warped-kart-racers.html%2Bhtml.head.meta[content]:17-1
+msgctxt "warped-kart-racers.html+html.head.meta[content]:17-1"
+msgid "Warped Kart Racers on Apple Vision Pro | Erica Saffron"
+msgstr "Warped Kart Racers（Apple Vision Pro版）｜和久井えりか"
+
+#: warped-kart-racers.html%2Bhtml.head.meta[content]:18-1
+msgctxt "warped-kart-racers.html+html.head.meta[content]:18-1"
+msgid ""
+"Researching and designing gesture controls and spatial UI for Warped Kart "
+"Racers on Apple Vision Pro."
+msgstr ""
+"Apple Vision Pro版『Warped Kart Racers』のジェスチャー操作と空間UIのリサーチ"
+"とデザイン。"
+
+#: warped-kart-racers.html%2Bhtml.body.div:173-3
+msgid "Skip to main content"
+msgstr "メインコンテンツへ<wbr>スキップ"
+
+#: warped-kart-racers.html%2Bhtml.body.nav[aria-label]:175-3
+msgid "Main"
+msgstr "メイン"
+
+#: warped-kart-racers.html%2Bhtml.body.nav.div.a[aria-label]:177-7
+msgid "Erica Saffron home"
+msgstr "和久井えりかのホーム"
+
+#: warped-kart-racers.html%2Bhtml.body.nav.div.a.img[alt]:178-9
+msgctxt "warped-kart-racers.html+html.body.nav.div.a.img[alt]:178-9"
+msgid "Erica Saffron"
+msgstr "和久井えりか"
+
+#: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:181-9
 msgctxt "warped-kart-racers.html+navLinks.li:1-2"
 msgid "Home"
 msgstr "ホーム"
 
-#: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:170-9
+#: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:182-9
 msgctxt "warped-kart-racers.html+navLinks.li:2-2"
 msgid "Case studies"
 msgstr "ケーススタディ"
 
-#: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:171-9
+#: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:183-9
 msgctxt "warped-kart-racers.html+navLinks.li:3-2"
 msgid "Blog"
 msgstr "ブログ"
 
-#: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:172-9
+#: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:184-9
 msgctxt "warped-kart-racers.html+navLinks.li:4-2"
 msgid "About"
 msgstr "プロフィール"
 
-#: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:173-9
+#: warped-kart-racers.html%2Bhtml.body.nav.div.ul.li:185-9
 msgctxt "warped-kart-racers.html+navLinks.li:5-2"
 msgid "Contact"
 msgstr "お問い合わせ"
 
-#: warped-kart-racers.html%2Bhtml.body.nav.div.ul:173-47
+#: warped-kart-racers.html%2Bhtml.body.nav.div.ul:185-47
 msgid "日本語"
 msgstr "日本語"
 
-#: warped-kart-racers.html%2Bhtml.body.nav.div.button[aria-label]:176-7
+#: warped-kart-racers.html%2Bhtml.body.nav.div.button[aria-label]:188-7
 msgid "Open navigation menu"
 msgstr "ナビゲーションメニューを開く"
 
-#: warped-kart-racers.html%2Bhtml.body.nav.div.button[data-label-close]:176-7
+#: warped-kart-racers.html%2Bhtml.body.nav.div.button[data-label-close]:188-7
 msgid "Close navigation menu"
 msgstr "ナビゲーションメニューを閉じる"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div:184-3
+#: warped-kart-racers.html%2Bhtml.body.main.div:196-3
 msgid "All case studies"
 msgstr "すべての<wbr>ケーススタディ"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:188-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:200-9
 msgid ""
 "<span class=\"tag\">Interaction Design</span> <span class=\"tag\">Spatial "
 "Computing</span> <span class=\"tag\">Playtesting</span> <span class=\"tag\">"
@@ -95,11 +117,11 @@ msgstr ""
 "コンピューティング</span> <span class=\"tag\">プレイテスト</span> <span "
 "class=\"tag\">ユーザーリサーチ</span>"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.h1:194-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.h1:206-9
 msgid "Warped Kart Racers on Apple Vision Pro"
 msgstr "Warped Kart Racers<wbr>（Apple Vision Pro版）"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.p:195-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.p:207-9
 msgid ""
 "Taking a fast-paced kart racer from touch screens to hands and eyes. I "
 "worked on the research and design of the gesture controls and spatial UI for "
@@ -112,7 +134,7 @@ msgstr ""
 "リサーチと<wbr>デザインに<wbr>携わりました。<wbr>まだ<wbr>お手本となる<wbr>前"
 "例が<wbr>ほとんどない<wbr>プラットフォームでの<wbr>取り組みでした。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.img[alt]:197-11
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.img[alt]:209-11
 msgid ""
 "Warped Kart Racers playing on a floating spatial screen in a living room, "
 "with an item button in the corner"
@@ -120,7 +142,7 @@ msgstr ""
 "リビングに浮かぶ空間スクリーンに映ったWarped Kart Racersのプレイ画面。画面の"
 "隅にアイテムボタンがある。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:201-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:213-9
 msgid ""
 "<span class=\"meta-label\">Role</span><span class=\"meta-value\">UX "
 "Designer</span>"
@@ -128,7 +150,7 @@ msgstr ""
 "<span class=\"meta-label\">役割</span><span class=\"meta-value\">UX"
 "デザイナー</span>"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:202-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:214-9
 msgid ""
 "<span class=\"meta-label\">Studio</span><span class=\"meta-value\">Lively</"
 "span>"
@@ -136,7 +158,7 @@ msgstr ""
 "<span class=\"meta-label\">スタジオ</span><span class=\"meta-value\">Lively</"
 "span>"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:203-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:215-9
 msgid ""
 "<span class=\"meta-label\">Platform</span><span class=\"meta-value\">Apple "
 "Vision Pro, Apple Arcade</span>"
@@ -144,7 +166,7 @@ msgstr ""
 "<span class=\"meta-label\">プラットフォーム</span><span class=\"meta-value\">"
 "Apple Vision Pro、<wbr>Apple Arcade</span>"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:204-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:216-9
 msgid ""
 "<span class=\"meta-label\">Methods</span><span class=\"meta-value\">"
 "Competitor review, playtesting</span>"
@@ -152,7 +174,7 @@ msgstr ""
 "<span class=\"meta-label\">手法</span><span class=\"meta-value\">競合調査"
 "、<wbr>プレイテスト</span>"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:205-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:217-9
 msgid ""
 "<span class=\"meta-label\">Launched</span><span class=\"meta-value\">June "
 "2024</span>"
@@ -160,11 +182,11 @@ msgstr ""
 "<span class=\"meta-label\">リリース</span><span class=\"meta-value\">2024年6"
 "月</span>"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:213-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:225-7
 msgid "Overview"
 msgstr "概要"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:214-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:226-7
 msgid ""
 "Warped Kart Racers is a fast-paced kart racing game on Apple Arcade. For its "
 "Apple Vision Pro version, players steer, drift and use items with their "
@@ -175,7 +197,7 @@ msgstr ""
 "プレイヤーは<wbr>タッチ操作や<wbr>ゲームパッドを<wbr>使わず、<wbr>ハンドル操"
 "作や<wbr>ドリフト、<wbr>アイテムの<wbr>使用を<wbr>手で<wbr>行います。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:215-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:227-7
 msgid ""
 "As part of the design team, I worked on gesture controls and spatial UI, "
 "helped run playtests and worked closely with engineering to iterate on the "
@@ -186,49 +208,49 @@ msgstr ""
 "した。<wbr>また、<wbr>エンジニアと<wbr>密に<wbr>連携しながら、<wbr>"
 "インタラクションデザインの<wbr>改善を<wbr>重ねました。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:217-27
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:229-27
 msgid "Input methods"
 msgstr "操作方法"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:217-70
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:229-70
 msgid "2"
 msgstr ""
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:217-101
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:229-101
 msgid "Gaze-and-pinch and direct touch, side by side"
 msgstr "「視線＋ピンチ」と<wbr>「ダイレクトタッチ」の<wbr>比較"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:218-27
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:230-27
 msgid "Race gestures"
 msgstr "レース中の<wbr>ジェスチャー"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:218-70
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:230-70
 msgid "6"
 msgstr ""
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:218-101
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:230-101
 msgid "Steer, drift, brake, jump, use item, pause"
 msgstr ""
 "ハンドル操作、<wbr>ドリフト、<wbr>ブレーキ、<wbr>ジャンプ、<wbr>アイテム使用"
 "、<wbr>一時停止"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:219-27
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:231-27
 msgid "Launch"
 msgstr "リリース"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:219-63
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:231-63
 msgid "2024"
 msgstr ""
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:219-97
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:231-97
 msgid "Released on Apple Arcade in June"
 msgstr "6月に<wbr>Apple Arcadeで<wbr>配信開始"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:224-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:236-7
 msgid "The challenge"
 msgstr "課題"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:225-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:237-7
 msgid ""
 "There were no established conventions for kart racing in spatial computing. "
 "Other spatial games showed how menus and UI could work in a 3D space, but "
@@ -242,7 +264,7 @@ msgstr ""
 "、<wbr>既存の<wbr>パターンを<wbr>応用しながら、<wbr>新しい<wbr>パターン"
 "も<wbr>ゼロから<wbr>考える<wbr>必要が<wbr>ありました。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:226-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:238-7
 msgid ""
 "Most players would be new to spatial gaming. They had no experience with "
 "interfaces controlled only by eyes and hands, and many were coming from "
@@ -255,11 +277,11 @@ msgstr ""
 "る<wbr>ため、<wbr>その<wbr>操作の<wbr>クセを<wbr>そのまま<wbr>持ち込むこと"
 "が<wbr>予想されました。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:228-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:240-9
 msgid "What this meant"
 msgstr "デザインへの<wbr>影響"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.p:229-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.p:241-9
 msgid ""
 "We couldn't assume what would feel intuitive. We needed to watch how people "
 "actually behaved before committing to any interaction pattern."
@@ -269,11 +291,11 @@ msgstr ""
 "プレイヤーが<wbr>実際に<wbr>どう<wbr>動くのかを<wbr>観察する<wbr>必要が<wbr>"
 "ありました。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:234-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:246-7
 msgid "The research question"
 msgstr "リサーチの<wbr>問い"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:235-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:247-7
 msgid ""
 "The central question was: <strong>how do players expect to interact with "
 "menus, items and controls in a spatial environment?</strong> We broke it "
@@ -284,21 +306,21 @@ msgstr ""
 "strong>でした。<wbr>私たちは<wbr>これを、<wbr>実際に<wbr>観察して<wbr>確かめ"
 "られる<wbr>4つの<wbr>問いに<wbr>分けました。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:237-33
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:249-33
 msgid "Unprompted gestures"
 msgstr "自発的な<wbr>ジェスチャー"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:237-83
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:249-83
 msgid "Which gestures do players try without being told?"
 msgstr ""
 "教えられなくても、<wbr>プレイヤーは<wbr>どんな<wbr>ジェスチャーを<wbr>試すの"
 "か？"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:238-33
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:250-33
 msgid "Hesitation"
 msgstr "ためらい"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:238-74
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:250-74
 msgid ""
 "Where do players hesitate, and what does that tell us about their mental "
 "model?"
@@ -306,31 +328,31 @@ msgstr ""
 "プレイヤーは<wbr>どこで<wbr>ためらうのか？　<wbr>そこから、<wbr>プレイヤー"
 "の<wbr>メンタルモデルに<wbr>ついて<wbr>何が<wbr>わかるのか？"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:239-33
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:251-33
 msgid "Failure"
 msgstr "失敗"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:239-71
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:251-71
 msgid "Which interactions cause visible confusion or repeated failure?"
 msgstr ""
 "どの<wbr>操作で、<wbr>プレイヤーが<wbr>はっきりと<wbr>戸惑ったり、<wbr>何度"
 "も<wbr>失敗したりするのか？"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:240-33
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:252-33
 msgid "Carried-over habits"
 msgstr "持ち込まれた<wbr>操作の<wbr>クセ"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:240-83
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:252-83
 msgid "What are players bringing with them from mobile and console games?"
 msgstr ""
 "モバイルや<wbr>コンソールの<wbr>ゲームから、<wbr>プレイヤーは<wbr>どんな<wbr>"
 "操作の<wbr>クセを<wbr>持ち込んでいるのか？"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:245-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:257-7
 msgid "How we approached it"
 msgstr "アプローチ"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:246-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:258-7
 msgid ""
 "We started by reviewing spatial games already on the platform to see how "
 "they handled menus and UI layout. With no kart racing equivalent, this gave "
@@ -342,7 +364,7 @@ msgstr ""
 "た<wbr>ため、<wbr>そのまま<wbr>使える<wbr>お手本ではなく、<wbr>考え<wbr>始め"
 "る<wbr>ための<wbr>出発点に<wbr>なりました。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:247-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:259-7
 msgid ""
 "From there we playtested early and often, watching where players hesitated, "
 "what they tried without being told, and where they got stuck. We kept the "
@@ -357,44 +379,44 @@ msgstr ""
 "時間を<wbr>かける<wbr>前に、<wbr>問題を<wbr>早く<wbr>見つけられるようにしまし"
 "た。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.figure.div:249-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.figure.div:261-9
 msgid "Reviewed existing spatial games"
 msgstr "既存の空間型ゲームを調査"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.figure.ol.li:251-11
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.figure.ol.li:263-11
 msgid "Test"
 msgstr "テスト"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.figure.ol.li:252-11
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.figure.ol.li:264-11
 msgid "Share"
 msgstr "共有"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.figure.ol.li:253-11
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.figure.ol.li:265-11
 msgid "Prototype"
 msgstr "プロトタイプ作成"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.figure.ol.li:254-11
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.figure.ol.li:266-11
 msgid "Test again"
 msgstr "再テスト"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.figure.figcaption:256-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.figure.figcaption:268-9
 msgid "Our playtesting loop."
 msgstr "プレイテストのサイクル"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:261-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:273-7
 msgid "From what players did to what we designed"
 msgstr "プレイヤーの<wbr>行動から、<wbr>デザインへ"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:263-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:275-7
 msgid "Players reached for the UI"
 msgstr "プレイヤーは、<wbr>UIに<wbr>直接<wbr>触ろうとした"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:265-33
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:277-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:83-32"
 msgid "What we saw"
 msgstr "プレイヤーの<wbr>行動"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:265-75
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:277-75
 msgid ""
 "Apple's guidelines recommend gaze-and-pinch on Vision Pro, but players "
 "instinctively reached out to touch menus and buttons in the space around "
@@ -405,12 +427,12 @@ msgstr ""
 "メニューや<wbr>ボタンに、<wbr>思わず<wbr>手を<wbr>伸ばして<wbr>触ろうと<wbr>"
 "していました。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:266-33
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:278-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:84-32"
 msgid "What we designed"
 msgstr "デザインへの<wbr>反映"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:266-80
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:278-80
 msgid ""
 "Direct touch alongside gaze-and-pinch, so players can use whichever feels "
 "natural."
@@ -419,16 +441,16 @@ msgstr ""
 "作にも<wbr>対応しました。<wbr>プレイヤーは、<wbr>どちらの<wbr>方法でも<wbr>操"
 "作できます。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:269-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:281-7
 msgid "Gestures had to be learned"
 msgstr "ジェスチャーには<wbr>慣れが<wbr>必要だった"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:271-33
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:283-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:89-32"
 msgid "What we saw"
 msgstr "プレイヤーの<wbr>行動"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:271-75
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:283-75
 msgid ""
 "Hesitation came from the gap between the gesture players expected and the "
 "one they had to perform."
@@ -436,12 +458,12 @@ msgstr ""
 "プレイヤーが<wbr>迷っていたのは、<wbr>思っていた<wbr>ジェスチャーと、<wbr>実"
 "際に<wbr>必要な<wbr>ジェスチャーが<wbr>違っていたからでした。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:272-33
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:284-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:90-32"
 msgid "What we designed"
 msgstr "デザインへの<wbr>反映"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:272-80
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:284-80
 msgid ""
 "Tooltips tied to first-time actions, a progressive tutorial, and a controls "
 "screen players can check at any time."
@@ -451,16 +473,16 @@ msgstr ""
 "を<wbr>用意し、<wbr>ジェスチャーを<wbr>少しずつ<wbr>覚えられるようにしました"
 "。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:275-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:287-7
 msgid "Actions needed to feel physical"
 msgstr "操作には<wbr>手ごたえが<wbr>必要だった"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:277-33
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:289-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:95-32"
 msgid "What we saw"
 msgstr "プレイヤーの<wbr>行動"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:277-75
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:289-75
 msgid ""
 "Items are thrown with an animation in the game, so the gesture needed to "
 "feel connected to what was happening in the game."
@@ -469,12 +491,12 @@ msgstr ""
 "ます。<wbr>そのため、<wbr>手の<wbr>動きと<wbr>画面の<wbr>動きが<wbr>つながっ"
 "ていると<wbr>感じられることが<wbr>大切でした。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:278-33
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:290-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:96-32"
 msgid "What we designed"
 msgstr "デザインへの<wbr>反映"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:278-80
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:290-80
 msgid ""
 "A forward punch to use an item, mapping the action to a natural physical "
 "movement."
@@ -483,16 +505,16 @@ msgstr ""
 "画面の<wbr>中で<wbr>アイテムを<wbr>投げる<wbr>動きと、<wbr>手の<wbr>動き"
 "が<wbr>重なるようにしました。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:281-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h3:293-7
 msgid "Controls had to fit every player"
 msgstr "誰でも<wbr>同じように<wbr>操作できるように"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:283-33
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:295-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:101-32"
 msgid "What we saw"
 msgstr "プレイヤーの<wbr>行動"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:283-75
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:295-75
 msgid ""
 "Hand-tracked gestures depend on each player's hands and reach, and people "
 "vary a lot."
@@ -501,12 +523,12 @@ msgstr ""
 "や<wbr>腕の<wbr>長さに<wbr>左右されます。<wbr>そして、<wbr>その<wbr>差は<wbr>"
 "人に<wbr>よって<wbr>かなり<wbr>大きいものでした。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:284-33
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:296-33
 msgctxt "warped-kart-racers.html+main.div.div.div.div.div:102-32"
 msgid "What we designed"
 msgstr "デザインへの<wbr>反映"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:284-80
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:296-80
 msgid ""
 "Gesture recognition tested across a range of hand sizes, so the controls "
 "feel consistent whoever is playing."
@@ -515,15 +537,15 @@ msgstr ""
 "を<wbr>テストし、<wbr>誰が<wbr>プレイしても<wbr>同じ<wbr>操作感に<wbr>なるよ"
 "うに<wbr>調整しました。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:289-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:301-7
 msgid "Working with engineering"
 msgstr "エンジニアとの<wbr>連携"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:291-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:303-9
 msgid "What I enjoyed most"
 msgstr "一番<wbr>楽しかった<wbr>こと"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.p:292-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.p:304-9
 msgid ""
 "Working closely with engineers. Some interactions weren't technically "
 "feasible in the first iteration, so we found solutions together that "
@@ -534,11 +556,11 @@ msgstr ""
 "ため、<wbr>使いやすさと<wbr>実装できる<wbr>範囲の<wbr>バランスが<wbr>取れ"
 "る<wbr>解決策を、<wbr>エンジニアと<wbr>一緒に<wbr>見つけていきました。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:297-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:309-7
 msgid "Outcome"
 msgstr "結果"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:298-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:310-7
 msgid ""
 "The Vision Pro version launched on Apple Arcade in June 2024, announced in "
 "<a href=\"https://www.apple.com/newsroom/2024/06/apple-arcade-launches-two-"
@@ -555,15 +577,15 @@ msgstr ""
 "、<wbr>アイテムを<wbr>投げる<wbr>動きと<wbr>いった<wbr>手に<wbr>よる<wbr>操作"
 "は、<wbr>リリース時の<wbr>記事で<wbr>特に<wbr>注目された<wbr>ポイントでした。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:302-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:314-7
 msgid "Reflection"
 msgstr "振り返り"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:305-11
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:317-11
 msgid "Broader participant recruitment"
 msgstr "より<wbr>幅広い<wbr>参加者の<wbr>募集"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.p:306-11
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.p:318-11
 msgid ""
 "Testing earlier with a more diverse group of players would have strengthened "
 "the findings, particularly in understanding the expectations of people new "
@@ -575,11 +597,11 @@ msgstr ""
 "初めて<wbr>触れる<wbr>人が<wbr>何を<wbr>期待しているのかは、<wbr>もっと<wbr>"
 "掘り下げたかった<wbr>部分です。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:309-11
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.div:321-11
 msgid "Accessibility beyond the core gesture set"
 msgstr "もっと<wbr>幅広い<wbr>アクセシビリティへ"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.p:310-11
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div.p:322-11
 msgid ""
 "Given more time, I would explore alternative input options for players with "
 "limited mobility, including one-handed play."
@@ -588,11 +610,11 @@ msgstr ""
 "しにくい<wbr>プレイヤーに<wbr>向けた<wbr>操作方法までは<wbr>検討できませんで"
 "した。<wbr>今後<wbr>取り組みたい<wbr>課題の<wbr>ひとつです。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:314-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.div:326-9
 msgid "What I'm taking forward"
 msgstr "これからに<wbr>活かしたい<wbr>こと"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.p:315-9
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div.p:327-9
 msgid ""
 "On a new platform with no established conventions, research isn't a phase "
 "you complete. It runs through every decision."
@@ -601,17 +623,17 @@ msgstr ""
 "度<wbr>やって<wbr>終わりの<wbr>工程ではなく、<wbr>すべての<wbr>判断を<wbr>支"
 "えるものです。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:317-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.p:329-7
 msgid "A more detailed walkthrough of this project is available on request."
 msgstr ""
 "この<wbr>プロジェクトに<wbr>ついて、<wbr>さらに<wbr>詳しく<wbr>お話しす"
 "る<wbr>ことも<wbr>できます。<br>お気軽に<wbr>お問い合わせください。"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:321-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.h2:333-7
 msgid "Skills demonstrated"
 msgstr "活かした<wbr>スキル"
 
-#: warped-kart-racers.html%2Bhtml.body.main.div.div.div:322-7
+#: warped-kart-racers.html%2Bhtml.body.main.div.div.div:334-7
 msgid ""
 "<span class=\"skill-tag\">Interaction design</span> <span class=\"skill-"
 "tag\">Spatial UI</span> <span class=\"skill-tag\">Gesture design</span> "
@@ -628,61 +650,65 @@ msgstr ""
 "インクルーシブデザイン</span> <span class=\"skill-tag\">エンジニアとの<wbr>連"
 "携</span>"
 
-#: warped-kart-racers.html%2Bhtml.body.div.div[aria-label]:338-3
+#: warped-kart-racers.html%2Bhtml.body.div.div[aria-label]:350-3
 msgid "Expanded image preview"
 msgstr "拡大画像のプレビュー"
 
-#: warped-kart-racers.html%2Bhtml.body.div.div.div:342-5
+#: warped-kart-racers.html%2Bhtml.body.div.div.div:354-5
 msgid "Tap to zoom · Pinch to zoom · Drag to pan · Esc to close"
 msgstr ""
 "タップで<wbr>拡大 · ピンチで<wbr>拡大縮小 · ドラッグで<wbr>移動 · Escで<wbr>"
 "閉じる"
 
-#: warped-kart-racers.html%2Bhtml.body.div.div.div.button[aria-label]:344-7
+#: warped-kart-racers.html%2Bhtml.body.div.div.div.button[aria-label]:356-7
 msgid "Close image preview"
 msgstr "拡大表示を閉じる"
 
-#: warped-kart-racers.html%2Bhtml.body.div.div.div.button:344-7
+#: warped-kart-racers.html%2Bhtml.body.div.div.div.button:356-7
 msgid "Close"
 msgstr "閉じる"
 
-#: warped-kart-racers.html%2Bhtml.body.footer.div.div.h2:352-7
-msgid "Let's create your next big idea."
-msgstr "次の<wbr>大きな<wbr>アイデアを、<wbr>一緒にかたちに<wbr>しましょう。"
+#: warped-kart-racers.html%2Bhtml.body.footer.div.div.h2:364-7
+msgid "Looking for a UX designer or researcher?"
+msgstr "UXデザイナー・<wbr>リサーチャーを<br>お探しですか？"
 
-#: warped-kart-racers.html%2Bhtml.body.footer.div.div:352-43
-msgid "Schedule a call →"
-msgstr "オンライン面談を<wbr>予約する<wbr> →"
+#: warped-kart-racers.html%2Bhtml.body.footer.div.div.p:365-7
+msgid "I'm open to freelance projects and full-time roles."
+msgstr "プロジェクトや<wbr>採用の<wbr>ご相談、<wbr>お待ちしています。"
 
-#: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:356-7
-msgctxt "warped-kart-racers.html+main.div.ul.li:174-6"
+#: warped-kart-racers.html%2Bhtml.body.footer.div.div:365-86
+msgid "Get in touch →"
+msgstr "お問い合わせ<wbr> →"
+
+#: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:369-7
+msgctxt "warped-kart-racers.html+main.div.ul.li:175-6"
 msgid "Home"
 msgstr "ホーム"
 
-#: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:357-7
-msgctxt "warped-kart-racers.html+main.div.ul.li:175-6"
+#: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:370-7
+msgctxt "warped-kart-racers.html+main.div.ul.li:176-6"
 msgid "Case studies"
 msgstr "ケーススタディ"
 
-#: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:358-7
-msgctxt "warped-kart-racers.html+main.div.ul.li:176-6"
+#: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:371-7
+msgctxt "warped-kart-racers.html+main.div.ul.li:177-6"
 msgid "Blog"
 msgstr "ブログ"
 
-#: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:359-7
-msgctxt "warped-kart-racers.html+main.div.ul.li:177-6"
+#: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:372-7
+msgctxt "warped-kart-racers.html+main.div.ul.li:178-6"
 msgid "About"
 msgstr "プロフィール"
 
-#: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:360-7
-msgctxt "warped-kart-racers.html+main.div.ul.li:178-6"
+#: warped-kart-racers.html%2Bhtml.body.footer.div.ul.li:373-7
+msgctxt "warped-kart-racers.html+main.div.ul.li:179-6"
 msgid "Contact"
 msgstr "お問い合わせ"
 
-#: warped-kart-racers.html%2Bhtml.body.footer.div.p:362-5
-msgid "© 2026 Erica Saffron"
-msgstr "© 2026 和久井えりか"
+#: warped-kart-racers.html%2Bhtml.body.footer.div.p:375-5
+msgid "© 2027 Erica Saffron"
+msgstr "© 2027 和久井えりか"
 
-#: warped-kart-racers.html%2Bhtml.body.button[aria-label]:365-1
+#: warped-kart-racers.html%2Bhtml.body.button[aria-label]:378-1
 msgid "Back to top"
 msgstr "ページの先頭へ戻る"

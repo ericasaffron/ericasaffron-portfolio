@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 18:28+0100\n"
+"POT-Creation-Date: 2027-01-01 19:22+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,102 +17,120 @@ msgid "en"
 msgstr ""
 
 #: contact.html%2Bhtml.head.title:6-3
+msgctxt "contact.html+html.head.title:6-3"
 msgid "Contact | Erica Saffron"
 msgstr ""
 
 #: contact.html%2Bhtml.head.meta[content]:7-3
+msgctxt "contact.html+html.head.meta[content]:7-3"
 msgid ""
 "Get in touch with Erica Saffron, UX Designer and Researcher based in "
 "Brighton."
 msgstr ""
 
-#: contact.html%2Bhtml.body.div:45-3
-msgid "Skip to main content"
-msgstr ""
-
-#: contact.html%2Bhtml.body.nav[aria-label]:47-3
-msgid "Main"
-msgstr ""
-
-#: contact.html%2Bhtml.body.nav.div.a[aria-label]:49-12
-msgid "Erica Saffron home"
-msgstr ""
-
-#: contact.html%2Bhtml.body.nav.div.a.img[alt]:50-9
+#: contact.html%2Bhtml.head.meta[content]:13-3
+msgctxt "contact.html+html.head.meta[content]:13-3"
 msgid "Erica Saffron"
 msgstr ""
 
-#: contact.html%2Bhtml.body.nav.div.ul.li:53-9
+#: contact.html%2Bhtml.head.meta[content]:17-3
+msgctxt "contact.html+html.head.meta[content]:17-3"
+msgid "Contact | Erica Saffron"
+msgstr ""
+
+#: contact.html%2Bhtml.head.meta[content]:18-3
+msgctxt "contact.html+html.head.meta[content]:18-3"
+msgid ""
+"Get in touch with Erica Saffron, UX Designer and Researcher based in "
+"Brighton."
+msgstr ""
+
+#: contact.html%2Bhtml.body.div:57-3
+msgid "Skip to main content"
+msgstr ""
+
+#: contact.html%2Bhtml.body.nav[aria-label]:59-3
+msgid "Main"
+msgstr ""
+
+#: contact.html%2Bhtml.body.nav.div.a[aria-label]:61-12
+msgid "Erica Saffron home"
+msgstr ""
+
+#: contact.html%2Bhtml.body.nav.div.a.img[alt]:62-9
+msgctxt "contact.html+html.body.nav.div.a.img[alt]:62-9"
+msgid "Erica Saffron"
+msgstr ""
+
+#: contact.html%2Bhtml.body.nav.div.ul.li:65-9
 msgid "Home"
 msgstr ""
 
-#: contact.html%2Bhtml.body.nav.div.ul.li:54-9
+#: contact.html%2Bhtml.body.nav.div.ul.li:66-9
 msgid "Case studies"
 msgstr ""
 
-#: contact.html%2Bhtml.body.nav.div.ul.li:55-9
+#: contact.html%2Bhtml.body.nav.div.ul.li:67-9
 msgid "Blog"
 msgstr ""
 
-#: contact.html%2Bhtml.body.nav.div.ul.li:56-9
+#: contact.html%2Bhtml.body.nav.div.ul.li:68-9
 msgid "About"
 msgstr ""
 
-#: contact.html%2Bhtml.body.nav.div.ul.li:57-9
+#: contact.html%2Bhtml.body.nav.div.ul.li:69-9
 msgid "Contact"
 msgstr ""
 
-#: contact.html%2Bhtml.body.nav.div.ul:57-62
+#: contact.html%2Bhtml.body.nav.div.ul:69-62
 msgid "日本語"
 msgstr ""
 
-#: contact.html%2Bhtml.body.nav.div.button[aria-label]:60-7
+#: contact.html%2Bhtml.body.nav.div.button[aria-label]:72-7
 msgid "Open navigation menu"
 msgstr ""
 
-#: contact.html%2Bhtml.body.nav.div.button[data-label-close]:60-7
+#: contact.html%2Bhtml.body.nav.div.button[data-label-close]:72-7
 msgid "Close navigation menu"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.h1:70-9
+#: contact.html%2Bhtml.body.main.section.div.h1:82-9
 msgid "Have an idea?<br>Let's connect."
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.p:71-9
+#: contact.html%2Bhtml.body.main.section.div.p:83-9
 msgid ""
 "I'd love to discuss how my experience in UX design and user research can "
 "help support your project, team, or business goals."
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.p:72-9
+#: contact.html%2Bhtml.body.main.section.div.p:84-9
 msgid "Feel free to get in touch to start a conversation."
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.h2:84-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.h2:96-15
 msgid "Schedule a call"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:85-15
-msgid ""
-"Book a free 30-minute consultation via Calendly. I'll reply to booking "
-"requests within 12 hours."
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:97-15
+msgid "Book a free 30-minute consultation via Calendly."
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.div:85-114
+#: contact.html%2Bhtml.body.main.section.div.div.div.div:97-66
 msgid "Book a meeting →"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.h2:90-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.h2:102-15
 msgid "Find me online"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:91-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:103-15
 msgid ""
 "Connect with me on LinkedIn or see my graphic design and illustration work "
 "on ArtStation."
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.div:92-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.div:104-15
 msgid ""
 "<a href=\"https://www.linkedin.com/in/ericasaffron\" target=\"_blank\" "
 "rel=\"noopener\" class=\"contact-link\"> <svg viewbox=\"0 0 24 24\" "
@@ -134,126 +152,126 @@ msgid ""
 "work history (coming soon)</span>"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.h2:114-13
+#: contact.html%2Bhtml.body.main.section.div.div.div.h2:126-13
 msgid "Send a message"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.p:115-13
-msgid "Prefer to write? Send me a message and I'll reply within 12 hours."
+#: contact.html%2Bhtml.body.main.section.div.div.div.p:127-13
+msgid "Prefer to write? Send me a message."
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.input[value]:117-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.input[value]:129-15
 msgid "0bf2b426-7b29-4762-b055-c6d1f517f14d"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.input[value]:118-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.input[value]:130-15
 msgid "Erica Saffron Portfolio"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:121-17
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:133-17
 msgid "Name"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.input[placeholder]:122-17
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.input[placeholder]:134-17
 msgid "Your name"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div:121-39
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div:133-39
 msgid "Please enter your name."
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:126-17
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:138-17
 msgid "Email"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.input[placeholder]:127-17
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.input[placeholder]:139-17
 msgid "your@email.com"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div:126-41
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div:138-41
 msgid "Please enter a valid email address."
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:131-17
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:143-17
 msgid "Subject"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.input[placeholder]:132-17
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.input[placeholder]:144-17
 msgid "What's this about?"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div:131-45
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div:143-45
 msgid "Please enter a subject."
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:136-17
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.label:148-17
 msgid "Message"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.textarea[placeholder]:137-17
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div.textarea[placeholder]:149-17
 msgid "Tell me about your project..."
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.div:136-45
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.div:148-45
 msgid "Please enter a message."
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.form.button:141-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.form.button:153-15
 msgid "Send message →"
 msgstr ""
 
 #. Shown if the visitor submits without completing hCaptcha. Use the wording of the checkbox as the visitor sees it in their language.
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:146-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:158-15
 msgid "Please tick the \"I'm not a robot\" box before sending."
 msgstr ""
 
 #. Button text while the message is being sent.
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:147-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:159-15
 msgid "Sending…"
 msgstr ""
 
 #. Button text after sending. {n} is replaced by the seconds left (30 down to 1). Keep {n} exactly as it is.
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:148-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:160-15
 msgid "Send another in {n}s"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:149-15
-msgid "✓ Message sent! I'll reply within 12 hours."
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:161-15
+msgid "✓ Message sent! Thank you for getting in touch."
 msgstr ""
 
 #. Shown if sending fails. Do not change the email address.
-#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:150-15
+#: contact.html%2Bhtml.body.main.section.div.div.div.div.p:162-15
 msgid ""
 "Something went wrong — please email me directly at ericasaffron@outlook.com"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.div.div.h2:160-9
-msgid "Looking for a<br>UX designer?"
+#: contact.html%2Bhtml.body.main.div.div.h2:172-9
+msgid "Looking for a UX designer or researcher?"
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.div.div.p:161-9
+#: contact.html%2Bhtml.body.main.div.div.p:173-9
 msgid "I'm open to freelance projects and full-time roles."
 msgstr ""
 
-#: contact.html%2Bhtml.body.main.div.div:161-88
+#: contact.html%2Bhtml.body.main.div.div:173-88
 msgid "Schedule a call →"
 msgstr ""
 
-#: contact.html%2Bhtml.body.footer.div.nav[aria-label]:170-7
+#: contact.html%2Bhtml.body.footer.div.nav[aria-label]:182-7
 msgid "Footer"
 msgstr ""
 
-#: contact.html%2Bhtml.body.footer.div.nav:170-7
+#: contact.html%2Bhtml.body.footer.div.nav:182-7
 msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
 "href=\"contact.html\">Contact</a>"
 msgstr ""
 
-#: contact.html%2Bhtml.body.footer.div.p:177-7
-msgid "© 2026 Erica Saffron"
+#: contact.html%2Bhtml.body.footer.div.p:189-7
+msgid "© 2027 Erica Saffron"
 msgstr ""
 
-#: contact.html%2Bhtml.body.button[aria-label]:181-3
+#: contact.html%2Bhtml.body.button[aria-label]:193-3
 msgid "Back to top"
 msgstr ""
