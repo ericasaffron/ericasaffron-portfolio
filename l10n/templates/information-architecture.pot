@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 18:04+0100\n"
+"POT-Creation-Date: 2027-01-01 18:14+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -99,6 +99,12 @@ msgid ""
 "A full IA project for a skincare e-commerce and community platform, from "
 "domain research and card sorting to sitemap, user journey, and annotated "
 "wireframes for four key page types."
+msgstr ""
+
+#: information-architecture.html%2Bhtml.body.main.div.div.div.div.img[alt]:180-11
+msgid ""
+"Wireframe of the product detail page, showing customer reviews and star "
+"ratings"
 msgstr ""
 
 #: information-architecture.html%2Bhtml.body.main.div.div.div.div:184-9
