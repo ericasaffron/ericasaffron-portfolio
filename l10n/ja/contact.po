@@ -100,7 +100,7 @@ msgstr "ナビゲーションメニューを閉じる"
 
 #: contact.html%2Bhtml.body.main.section.div.h1:82-9
 msgid "Have an idea?<br>Let's connect."
-msgstr "アイデアを<wbr>お持ちですか？<wbr><br>お気軽に<wbr>ご連絡ください。"
+msgstr "お仕事・採用に関する<wbr>お問い合わせ"
 
 #: contact.html%2Bhtml.body.main.section.div.p:83-9
 msgid ""
@@ -113,7 +113,9 @@ msgstr ""
 
 #: contact.html%2Bhtml.body.main.section.div.p:84-9
 msgid "Feel free to get in touch to start a conversation."
-msgstr "まずは<wbr>お気軽に<wbr>ご連絡ください。"
+msgstr ""
+"お仕事や<wbr>採用、<wbr>その他の<wbr>ご相談も、<wbr>お気軽に<wbr>お問い合わせ"
+"ください。"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.h2:96-15
 msgid "Schedule a call"
