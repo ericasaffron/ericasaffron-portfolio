@@ -1753,9 +1753,7 @@ main.page { width: 100%; min-width: 0; }
   .contact-card { padding: 24px 20px; }
 }
 
-/* Japanese-only CV items (履歴書・職務経歴書, not ready yet): hidden in the HTML, shown only on the Japanese site */
-.ja-only[hidden] { display: none !important; }
-html:lang(ja) .ja-only[hidden] { display: inline-flex !important; }
+/* Japanese CV items (履歴書・職務経歴書), not ready yet: shown greyed out with a dashed outline */
 .btn--wip { border-style: dashed; border-color: var(--gray-400); color: var(--gray-600); cursor: default; }
 .contact-link--wip { color: var(--gray-600); cursor: default; padding-left: 26px; } /* 16px icon + 10px gap, so it lines up with the links above */
 
