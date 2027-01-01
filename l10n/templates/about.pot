@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 19:35+0100\n"
+"POT-Creation-Date: 2027-01-01 19:39+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -116,43 +116,51 @@ msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.p:74-13
 msgid ""
-"UX Designer and Researcher based in Brighton, with an MSc in Human-Computer "
-"Interaction Design from City St George's, University of London, and a BSc in "
-"Computer Science and Artificial Intelligence from the University of Sussex."
+"I'm a UX Designer and Researcher based in Brighton, with an MSc in Human-"
+"Computer Interaction Design from City St George's, University of London, and "
+"a BSc in Computer Science and Artificial Intelligence from the University of "
+"Sussex."
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.p:75-13
 msgid ""
-"I have professional experience in UX and UI design, shipping interfaces for "
-"titles like FIFA Heroes, Warped Kart Racers on both iOS and Apple Vision "
-"Pro, and Need for Speed Unbound. I was also the sole UX designer during the "
-"early development of Pusheen's Place for Apple Arcade, creating wireframes "
-"and flowcharts and running internal playtests. Alongside design, I carried "
-"out market and UX research on leading games and turned the findings into a "
-"presentation deck for clients, which I also translated into Japanese."
-msgstr ""
-
-#: about.html%2Bhtml.body.main.section.div.div.div.p:75-539
-msgid ""
-"Most recently, I worked as a Research Assistant at Player Research, a games "
-"user research studio, where I moderated playtests, observed players, "
-"analysed data, and contributed to client-facing research reports."
+"My professional experience spans UX/UI design and user research in the games "
+"industry. I've contributed to titles including FIFA Heroes, Warped Kart "
+"Racers (iOS and Apple Vision Pro), and Need for Speed Unbound. As the sole "
+"UX designer during the early development of Pusheen's Place for Apple "
+"Arcade, I created wireframes and user flows and conducted internal playtests."
 msgstr ""
 
 #: about.html%2Bhtml.body.main.section.div.div.div.p:76-13
 msgid ""
-"During my postgraduate studies I conducted user research across "
-"participatory design, information architecture, and interaction design."
+"Alongside my design work, I've carried out market and UX research and "
+"communicated findings to clients in both English and Japanese. At Player "
+"Research, I gained further hands-on research experience through moderating "
+"playtests, observing player behaviour, analysing data and contributing to "
+"client-facing research reports."
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.p:76-155
+#: about.html%2Bhtml.body.main.section.div.div.div.p:77-13
 msgid ""
-"I'm eligible to work in both the UK and Japan, and I'm open to opportunities "
-"in either country or remote."
+"My academic background complements this professional experience, with "
+"postgraduate projects spanning participatory design, information "
+"architecture and interaction design."
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:77-13
-msgctxt "about.html+main.section.div.div.div.div:27-10"
+#: about.html%2Bhtml.body.main.section.div.div.div.p:78-13
+msgid ""
+"I'd like to bring this experience to a wide range of fields beyond games, "
+"helping to build digital products that are easy to use and engaging."
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.p:79-13
+msgid ""
+"I'm eligible to work in both the UK and Japan and open to opportunities in "
+"either country, as well as remote roles."
+msgstr ""
+
+#: about.html%2Bhtml.body.main.section.div.div.div.div:80-13
+msgctxt "about.html+main.section.div.div.div.div:30-10"
 msgid ""
 "<a href=\"https://drive.google.com/file/d/12uPx04TxaGbDtDjp97G-N8EeiYUukvZS/"
 "view?usp=drive_link\" target=\"_blank\" rel=\"noopener\" class=\"btn btn--"
@@ -161,106 +169,106 @@ msgid ""
 "work history (coming soon)</span>"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div:88-9
+#: about.html%2Bhtml.body.main.section.div.div:91-9
 msgid "Professional Experience"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:91-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:94-13
 msgid "Dec 2026 – Present"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:93-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:96-15
 msgid "Freelance UX Designer"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:94-15
-msgctxt "about.html+main.section.div.div.div.div.div:44-12"
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:97-15
+msgctxt "about.html+main.section.div.div.div.div.div:47-12"
 msgid "Independent"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:98-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:101-13
 msgid "Aug 2026 – Dec 2026"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:100-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:103-15
 msgid "Research Assistant (Contract)"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:101-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:104-15
 msgid ""
 "<a href=\"https://www.playerresearch.com/\" target=\"_blank\" "
 "rel=\"noopener\">Player Research</a> <span class=\"exp-group\">· Keywords "
 "Studios</span>"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:105-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:108-13
 msgid "Feb 2023 – Jun 2025"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:107-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:110-15
 msgid ""
 "<a href=\"https://livelystudio.com/\" target=\"_blank\" rel=\"noopener\">"
 "Lively Studio</a> <span class=\"exp-group\">· Keywords Studios</span>"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.ol.li:109-17
+#: about.html%2Bhtml.body.main.section.div.div.div.div.ol.li:112-17
 msgid ""
 "<span class=\"exp-timeline__role\">UX Designer</span> <span class=\"exp-"
 "timeline__dates\">Aug 2024 – Jun 2025</span>"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.ol.li:110-17
+#: about.html%2Bhtml.body.main.section.div.div.div.div.ol.li:113-17
 msgid ""
 "<span class=\"exp-timeline__role\">UX/UI Designer</span> <span class=\"exp-"
 "timeline__dates\">Jan 2024 – Jul 2024</span>"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.ol.li:111-17
+#: about.html%2Bhtml.body.main.section.div.div.div.div.ol.li:114-17
 msgid ""
 "<span class=\"exp-timeline__role\">UX/UI Designer (Part-time)</span> <span "
 "class=\"exp-timeline__dates\">Feb 2023 – Jan 2024</span>"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:116-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:119-13
 msgid "May 2022 – Jan 2023"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:118-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:121-15
 msgid "UX/UI Designer (Contract)"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:119-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:122-15
 msgid ""
 "<a href=\"https://electricsquare.com/\" target=\"_blank\" rel=\"noopener\">"
 "Electric Square</a> <span class=\"exp-group\">· Keywords Studios</span>"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:123-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:126-13
 msgid "Nov 2017 – Aug 2026"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:125-15
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:128-15
 msgid "Freelance Designer (Project-based)"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div.div:126-15
-msgctxt "about.html+main.section.div.div.div.div.div:76-12"
+#: about.html%2Bhtml.body.main.section.div.div.div.div.div:129-15
+msgctxt "about.html+main.section.div.div.div.div.div:79-12"
 msgid "Independent"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div:136-9
+#: about.html%2Bhtml.body.main.section.div.div:139-9
 msgid "Why choose me"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.p:137-9
+#: about.html%2Bhtml.body.main.section.div.p:140-9
 msgid "I want to use design to make people's lives a little better."
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:140-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:143-13
 msgid "Working globally"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:144-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:147-13
 msgid ""
 "Fluent in English and Japanese, I've worked with clients and teams across "
 "the United States, Australia, and Singapore, enabling me to collaborate "
@@ -268,45 +276,45 @@ msgid ""
 "zones."
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:147-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:150-13
 msgid "Latest technology"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:151-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:154-13
 msgid ""
 "I believe in continuous learning, keeping up with evolving design practices, "
 "emerging technologies and AI-powered tools that improve the design process "
 "and its outcomes."
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:154-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:157-13
 msgid "Human-centred design"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:158-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:161-13
 msgid ""
 "With a Master’s in Human-Computer Interaction Design and a background in "
 "Computer Science and Artificial Intelligence, I bridge the gap between user "
 "needs, design, and technology."
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:161-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:164-13
 msgid "Project quality"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.section.div.div.div.div:165-13
+#: about.html%2Bhtml.body.main.section.div.div.div.div:168-13
 msgid ""
 "I am committed to delivering high-quality work and building strong client "
 "relationships through clear communication, collaboration, and attention to "
 "detail."
 msgstr ""
 
-#: about.html%2Bhtml.body.main.div.div.h2:173-9
+#: about.html%2Bhtml.body.main.div.div.h2:176-9
 msgid "Interested in my<br>experience?"
 msgstr ""
 
-#: about.html%2Bhtml.body.main.div.div.div:174-9
-msgctxt "about.html+main.div.div.div:124-6"
+#: about.html%2Bhtml.body.main.div.div.div:177-9
+msgctxt "about.html+main.div.div.div:127-6"
 msgid ""
 "<a href=\"https://drive.google.com/file/d/12uPx04TxaGbDtDjp97G-N8EeiYUukvZS/"
 "view?usp=drive_link\" target=\"_blank\" rel=\"noopener\" class=\"btn btn--"
@@ -315,21 +323,21 @@ msgid ""
 "work history (coming soon)</span>"
 msgstr ""
 
-#: about.html%2Bhtml.body.footer.div.nav[aria-label]:184-7
+#: about.html%2Bhtml.body.footer.div.nav[aria-label]:187-7
 msgid "Footer"
 msgstr ""
 
-#: about.html%2Bhtml.body.footer.div.nav:184-7
+#: about.html%2Bhtml.body.footer.div.nav:187-7
 msgid ""
 "<a href=\"index.html\">Home</a> <a href=\"portfolio.html\">Case studies</a> "
 "<a href=\"blog.html\">Blog</a> <a href=\"about.html\">About</a> <a "
 "href=\"contact.html\">Contact</a>"
 msgstr ""
 
-#: about.html%2Bhtml.body.footer.div.p:191-7
+#: about.html%2Bhtml.body.footer.div.p:194-7
 msgid "© 2027 Erica Saffron"
 msgstr ""
 
-#: about.html%2Bhtml.body.button[aria-label]:195-3
+#: about.html%2Bhtml.body.button[aria-label]:198-3
 msgid "Back to top"
 msgstr ""

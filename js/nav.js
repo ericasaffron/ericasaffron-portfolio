@@ -30,9 +30,13 @@
     setHamburger(false);
   }
 
+  // On scroll the links fold into the menu button, but only below 1024px:
+  // on wide screens there is room, so the links stay visible.
   function updateNavMode() {
     if (!nav) return;
-    nav.classList.toggle('nav--compact', window.scrollY > 32);
+    var compact = window.scrollY > 32 && window.innerWidth < 1024;
+    if (!compact && nav.classList.contains('nav--compact')) closeMenu();
+    nav.classList.toggle('nav--compact', compact);
   }
 
   toggle.type = 'button';

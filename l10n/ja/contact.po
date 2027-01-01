@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ericasaffron.com\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 19:35+0100\n"
+"POT-Creation-Date: 2027-01-01 19:39+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -99,20 +99,20 @@ msgid "Close navigation menu"
 msgstr "ナビゲーションメニューを閉じる"
 
 #: contact.html%2Bhtml.body.main.section.div.h1:82-9
-msgid "Have an idea?<br>Let's connect."
+msgid "Let's get in touch."
 msgstr "お仕事・採用に関する<wbr>お問い合わせ"
 
 #: contact.html%2Bhtml.body.main.section.div.p:83-9
 msgid ""
-"I'd love to discuss how my experience in UX design and user research can "
-"help support your project, team, or business goals."
+"I'm open to freelance projects, employment opportunities and collaborations "
+"in UX design and user research."
 msgstr ""
 "UXデザインと<wbr>ユーザーリサーチの<wbr>経験を、<wbr>プロジェクトや<wbr>"
 "チーム、<wbr><span class=\"jp-keep\">ビジネスの<wbr>目標達成に<wbr>どう<wbr>"
 "活かせるか、<wbr>ぜひお話しできればうれしいです。</span>"
 
 #: contact.html%2Bhtml.body.main.section.div.p:84-9
-msgid "Feel free to get in touch to start a conversation."
+msgid "Feel free to get in touch to discuss how we could work together."
 msgstr ""
 "お仕事や<wbr>採用、<wbr>その他の<wbr>ご相談も、<wbr>お気軽に<wbr>お問い合わせ"
 "ください。"
@@ -126,7 +126,7 @@ msgid "Book a free 30-minute consultation via Calendly."
 msgstr "Calendlyから<wbr>30分の<wbr>無料相談を<wbr>ご予約いただけます。"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.div:97-66
-msgid "Book a meeting →"
+msgid "Book an introductory meeting →"
 msgstr "無料相談を<wbr>予約する<wbr> →"
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.h2:102-15

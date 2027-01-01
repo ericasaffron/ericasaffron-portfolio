@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-01 19:35+0100\n"
+"POT-Creation-Date: 2027-01-01 19:39+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -95,17 +95,17 @@ msgid "Close navigation menu"
 msgstr ""
 
 #: contact.html%2Bhtml.body.main.section.div.h1:82-9
-msgid "Have an idea?<br>Let's connect."
+msgid "Let's get in touch."
 msgstr ""
 
 #: contact.html%2Bhtml.body.main.section.div.p:83-9
 msgid ""
-"I'd love to discuss how my experience in UX design and user research can "
-"help support your project, team, or business goals."
+"I'm open to freelance projects, employment opportunities and collaborations "
+"in UX design and user research."
 msgstr ""
 
 #: contact.html%2Bhtml.body.main.section.div.p:84-9
-msgid "Feel free to get in touch to start a conversation."
+msgid "Feel free to get in touch to discuss how we could work together."
 msgstr ""
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.h2:96-15
@@ -117,7 +117,7 @@ msgid "Book a free 30-minute consultation via Calendly."
 msgstr ""
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.div:97-66
-msgid "Book a meeting →"
+msgid "Book an introductory meeting →"
 msgstr ""
 
 #: contact.html%2Bhtml.body.main.section.div.div.div.div.h2:102-15
